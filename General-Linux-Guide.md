@@ -1,5 +1,3 @@
-## General Linux Guide
-
 If you're looking to run a modlist on a general Linux system and not a SteamDeck, these steps should hopefully get you up and running. The steps for your specific distro may vary slightly, but should be largely the same. I have tested these steps on Arch (Garuda Linux) and Fedora 36.
 
 **Step 1 - Create the directory**
