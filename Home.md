@@ -34,6 +34,6 @@ Finally, if you're a modlist developer and you want me to test your modlist, let
 > * [Septimus 4](#septimus4)  
 > * [Journey](#journey)  
 > * [Wildlander](#wildlander)  
-> * [General Linux (Non-SteamDeck)](#general-linux)  
+> * [General Linux (Non-SteamDeck)](#general-linux-guide)  
 
 ***
