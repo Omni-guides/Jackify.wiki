@@ -351,25 +351,25 @@ Enjoy!
 
 ## Troubleshooting
 
-#### The mo-redirect.exe terminal window flicks up for a second, then vanishes!
+**The mo-redirect.exe terminal window flicks up for a second, then vanishes!**
 
 This is usually caused by either incorrect paths in the instance_path.txt and instance_download_path.txt files, or by the path to the Modlist containing a space. For example '/home/deck/Games/Skyrim/LostLegacy' is fine, but '/home/deck/Games/Skyrim/Lost Legacy' is not, even if you escape the space with a backslash.
 
 ---
 
-#### Skyrim crashes on startup after a short black flicker on the screen!
+**Skyrim crashes on startup after a short black flicker on the screen!**
 
 Make sure you definitely disabled ENB - either by renaming the d3d11.dll file, or by disabling the mods, depending on your Modlist.
 
 ---
 
-#### My shell is messed up after using protontricks and I cant see anything I type!
+**My shell is messed up after using protontricks and I cant see anything I type!**
 
 This is just something that happens when dealing with wine prefixes in a terminal. You can regain control of your terminal by typing 'reset' end hitting return, even if you can't see the characters you type.
 
 ---
 
-#### My ModList requires a vc_redist dependency
+**My ModList requires a vc_redist dependency**
 
 VC Redist versions up to 2019 can be installed easily with protontricks, e.g. protontricks <APPID> vcredist2019 
 
@@ -402,7 +402,7 @@ protontricks -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/3595949
 
 ---
 
-#### binkw64.dll error when clicking play in MO2
+**binkw64.dll error when clicking play in MO2**
 
 This is a known issue and happens on both Windows and Linux. Apparently it can be safely ignored. So far I can only attribute it to something in the 'Game Root' mechanism, but I do not yet have a way to fix or suppress the error, you can just close the window.
 
@@ -410,7 +410,7 @@ This is a known issue and happens on both Windows and Linux. Apparently it can b
 
 ---
 
-#### My Modlist uses 'Game Root' and keeps crashing
+**My Modlist uses 'Game Root' and keeps crashing**
 
 I have seen instances of Game Root being built when starting the game, but it doesn't get 'unbuilt' if the game crashes. This can range from an error about not being able to find SkyrimSE.exe, all the way to continually loading the ENB binary even if you have disabled it in MO2.
 
