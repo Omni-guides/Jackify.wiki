@@ -1,6 +1,4 @@
-<p align="center">
-  <img width="600" height="200" src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackModlistsBanner.png">
-</p>
+[![Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackModlistsBanner2.png)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux)
 
 ## Welcome to the Wabbajack-Modlist-Linux wiki! 
 
