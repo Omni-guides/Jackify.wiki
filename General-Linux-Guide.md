@@ -1,6 +1,8 @@
 If you're looking to run a modlist on a general Linux system and not a SteamDeck, these steps should hopefully get you up and running. The steps for your specific distro may vary slightly, but should be largely the same. I have tested these steps on Arch (Garuda Linux) and Fedora 36.
 
-**Step 1 - Create the directory**
+---
+
+## Step 1 - Create the directory
 
 Once Wabbajack has successfully completed the download and installation of the modlist on your Windows system, create a new directory on the Linux system to house the required files:
 
@@ -24,7 +26,9 @@ and then change the permissions of the directory:
 sudo chmod -R 755 /home/omni/Games/Skyrim/Journey/Journey-WJ
 ```
 
-**Step 2 - Disable ENB**
+---
+
+## Step 2 - Disable ENB
 
 While ENB will work under Linux, it is outside the scope of this guide. You can visit [the ENB Website](http://enbdev.com/download_mod_tesskyrimse.htm) to download the latest version of ENB, which will include a 'LinuxVersion' folder inside the zip file you download. It contains a replacement d3d11.dll file to use under Linux. However, for the purposes of this guide, I still suggest you disable ENB until you are happy with the stability of the modlist under Linux. 
 
@@ -36,7 +40,9 @@ mv /home/omni/Games/Skyrim/Journey/Journey-WJ/Stock\ Game/d3d11.dll /home/omni/G
 
 For other modlists, such as Septimus 4, you may need to disable the ENB - Binaries mod in MO2. See the SteamDeck instructions for that modlist for  more information.
 
-**Step 3 - Steam Redirector**
+---
+
+## Step 3 - Steam Redirector
 
 Next we need a nifty little program called steam-redirector. Information about this program can be found on the same github page as the more general [Linux Mod Organizer 2 installation](https://github.com/rockerbacon/modorganizer2-linux-installer). You can download a version I have pre-compiled from here (tested on Arch or Fedora) using one of the commands below. If you prefer, you can choose to build from source yourself following the instructions provided on the [steam-redirector](https://github.com/rockerbacon/modorganizer2-linux-installer/tree/master/steam-redirector) github page.
 
@@ -79,13 +85,17 @@ instance_path.txt
 instance_download_path.txt
 ```
 
-**Step 4 - Add the redirector as a Non-Steam Game**
+---
+
+## Step 4 - Add the redirector as a Non-Steam Game
 
 The next step is to add mo-redirect.exe to Steam as a non-steam game. Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name, I used "Skyrim - Journey",  and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-4 which was the latest stable Proton version at time of writing.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SteamCompatibilityProton.png)
 
-**Step 5 - Start and Configure ModOrganizer2**
+---
+
+## Step 5 - Start and Configure ModOrganizer2
 
 Click play on this new entry, "Skyrim - Journey" (or whatever you renamed it to) in Steam, and all being well a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/Septimus4/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-4 (or whatever the latest Steam-supplied stable version is), and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
 
@@ -131,7 +141,9 @@ With the example ModList of Journey, the executable that needs edited is simply 
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/JourneyExecutablePaths.png)
 
-**Step 6 - Required Fixes**
+---
+
+## Step 6 - Required Fixes
 
 Now on to required fixes. The following have been required for each of the modlists I have managed to get running. There is an issue with missing NPC Voices -  apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton, without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Skyrim - Journey" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks. If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak, or perhaps via your chosen distro's package manager:
 
@@ -173,7 +185,9 @@ protontricks 3595949753 xact xact_x64
 
 This may take a little time to complete, but just let it run the course.
 
-**Step 7 - Modlist Specific Steps - Journey**
+---
+
+## Step 7 - Modlist Specific Steps - Journey
 
 At this stage, the steps required may differ depending on the modlist you have chosen, and the mods that the modlist includes. S
 
@@ -189,7 +203,7 @@ With the above NPC Voice fix in place, I didn't need to carry out any more steps
 
 ---
 
-### Conclusion
+## Conclusion
 
 At last!
 
@@ -206,76 +220,3 @@ If you need help with any of the above, or better yet have another fix, tweak or
 Enjoy!
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4-GoodLuck.png)
-
-
-## Troubleshooting
-
-#### The mo-redirect.exe terminal window flicks up for a second, then vanishes!
-
-This is usually caused by either incorrect paths in the instance_path.txt and instance_download_path.txt files, or by the path to the modlist containing a space. For example '/home/deck/Games/Skyrim/LostLegacy' is fine, but '/home/deck/Games/Skyrim/Lost Legacy' is not, even if you escape the space with a backslash.
-
----
-
-#### Skyrim crashes on startup after a short black flicker on the screen!
-
-Make sure you definitely disabled ENB - either by renaming the d3d11.dll file, or by disabling the mods, depending on your modlist.
-
----
-
-#### My shell is messed up after using protontricks and I cant see anything I type!
-
-This is just something that happens when dealing with wine prefixes in a terminal. You can regain control of your terminal by typing 'reset' end hitting return, even if you can't see the characters you type.
-
----
-
-#### My ModList requires a vc_redist dependency
-
-VC Redist versions up to 2019 can be installed easily with protontricks, e.g. protontricks <APPID> vcredist2019 
-
-However, some newer lists also now require VC Redist 2022 and that has to be manually installed into the Proton prefix.
-
-You can find it here for a manual download : https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
-
-At the time of writing this, the latest redistributable bundles all versions from 2015 up to 2022. You can run the following one-liner to install vcredist2022, or follow the steps below it to do so manually:
-
-```
-APPID': APPID=`protontricks -l | grep "Journey" | awk {'print $6'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x86.exe -O '/home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/dosdevices/c:/vc_redist.x86.exe' ; protontricks -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/dosdevices/c:/vc_redist.x86.exe' $APPID
-```
-
-To install it manually, download the vc_redist.x64.exe file to your linux system, then jump into a protontricks shell and run `wine vc_redist.x64.exe` at the file's location to install it. Replace the APPID 3595949753 below with your APPID from protontricks -l
-
-```
-wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O /home/omni/.local/share/Steam/steamapps/compatdata/3595949753/pfx/drives/c/vc_redist.x64.exe
-```
-If running it directly via terminal, run:
-
-```
-protontricks -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/3595949753/pfx/dosdevices/c:/VC_redist.x64.exe'
-```
-
-If you are running it via ssh, you will have to run it 'headless':
-
-```
-protontricks -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/3595949753/pfx/dosdevices/c:/VC_redist.x64.exe  -q -norestart'
-```
-
----
-
-#### binkw64.dll error when clicking play in MO2
-
-This is a known issue and happens on both Windows and Linux. Apparently it can be safely ignored. So far I can only attribute it to something in the 'Game Root' mechanism, but I do not yet have a way to fix or suppress the error, you can just close the window.
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4-binkError.png)
-
----
-
-#### My modlist uses 'Game Root' and keeps crashing
-
-I have seen instances of Game Root being built when starting the game, but it doesn't get 'unbuilt' if the game crashes. This can range from an error about not being able to find SkyrimSE.exe, all the way to continually loading the ENB binary even if you have disabled it in MO2.
-
-To clean things up, you can go to the Tools menu in MO2, then Tool Plugins -> Root Builder -> clear
-
-Than launch the game again, and it should rebuild the Game Root cleanly.
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4CleanGameRoot.png)
-
