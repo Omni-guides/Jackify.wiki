@@ -26,8 +26,8 @@ Finally, if you're a Modlist developer and you want me to test your Modlist, let
 * [Introduction](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki)  
 > * [Dragonborn](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Dragonborn)  
 > * [Septimus 4](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus-4)  
-> * [Journey](#journey)  
-> * [Wildlander](#wildlander)  
+> * [Journey](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Journey)  
+> * [Wildlander (Coming Soon)](#wildlander)  
 > * [General Linux (Non-SteamDeck)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide)  
 
 ***
