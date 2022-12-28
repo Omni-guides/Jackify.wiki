@@ -150,7 +150,7 @@ Depending on the path on Windows that you copied the ModList files from, you may
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
 
 ```
-sed -i "/download_directory*=/c\download_directory =" /home/deck/Games/Skyrim/Septimus4/Septimus4-WJ/ModOrganizer.ini
+sed -i "/download_directory =/c\download_directory =" /home/deck/Games/Skyrim/Septimus4/Septimus4-WJ/ModOrganizer.ini
 ```
 
 If you had this error, fix as above and then re-run "Skyrim - Septimus 4" from Steam.
