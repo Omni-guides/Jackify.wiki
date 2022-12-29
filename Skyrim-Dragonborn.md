@@ -332,7 +332,7 @@ Check the box to agree, and then click install. It should complete quickly.
 
 ---
 
-### Step 9 - Increase SteamDeck Swap Space **Optional**
+### Step 9 - Optional: Increase SteamDeck Swap Space, Swappiness and adjust SteamDeck VRAM
 
 This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. This is an optional step, but if you are experiencing stability issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
 
