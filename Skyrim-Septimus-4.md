@@ -15,7 +15,7 @@ Create Directory on **Internal Storage**:
 mkdir -p /home/deck/Games/Skyrim/Septimus4
 ```
 
-**OR**
+OR
 
 Create Directory on **SD Card**:
 ```
@@ -34,7 +34,7 @@ sudo chown -R deck:deck /home/deck/Games/Skyrim/Septimus4/Septimus4-WJ
 sudo chmod -R 755 /home/deck/Games/Skyrim/Septimus4/Septimus4-WJ
 ```
 
-**OR**
+OR
 
 Change the owner and permissions of the directory on **SD Card**:
 ```
@@ -55,7 +55,7 @@ Download the pre-built mo-redirect.exe to **Internal Storage**:
 wget https://github.com/Omni-guides/Wabbajack-Modlist-Linux/raw/main/mo-redirect.exe -O /home/deck/Games/Skyrim/Septimus4/mo-redirect.exe
 ```
 
-**OR**
+OR
 
 Download the pre-built mo-redirect.exe to **SDCard**:
 ```
@@ -71,7 +71,7 @@ Create the Directory on **Internal Storage**:
 mkdir /home/deck/Games/Skyrim/Septimus4/modorganizer2
 ```
 
-**OR**
+OR
 
 Create the Directory on **SD Card**:
 ```
@@ -85,7 +85,7 @@ Create the two required files, firstly ModOrganizer.exe. Run **only one** of the
 echo "/home/deck/Games/Skyrim/Septimus4/Septimus4-WJ/ModOrganizer.exe" > /home/deck/Games/Skyrim/Septimus4/modorganizer2/instance_path.txt
 ```
 
-**OR**
+OR
 
 **SD Card**:
 ```
@@ -99,7 +99,7 @@ and then nxmhandler.exe. Again, only **run one** of the following:
 echo "/home/deck/Games/Skyrim/Septimus4/Septimus4-WJ/nxmhandler.exe" > /home/deck/Games/Skyrim/Septimus4/modorganizer2/instance_download_path.txt
 ```
 
-**OR**
+OR
 
 **SD Card**:
 ```
@@ -143,7 +143,7 @@ Click play on this new entry "Skyrim - Septimus 4" (or whatever you renamed it t
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4MORedirectTerminal.png)
 
-Depending on the path on Windows that you copied the ModList files from, you may see an error pop-up about yout account lacking permission:
+Depending on the path on Windows that you copied the ModList files from, you may see an error pop-up about your account lacking permission:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/MO2DownloadsError.png)
 
@@ -256,7 +256,7 @@ This may take a little time to complete, but just let it run the course.
 At this stage, the steps required may differ depending on the modlist you have chosen, and the mods that the modlist includes. For Septimus 4, we should only need to install vcredist2022. Unfortunately this isn't available directly through protontricks, so we will have to install it manually. The following one-liner should do everything you need (replace "Septimus" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep "Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/dosdevices/c:/vc_redist.x64.exe' ; protontricks -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/dosdevices/c:/vc_redist.x64.exe' $APPID
+APPID=`protontricks -l | grep "Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
 However, if you aren't keen on that giant command, or just want to do the steps one by one, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
@@ -289,11 +289,10 @@ Check the box to agree, and then click install. It should complete quickly.
 
 ---
 
-### Step 8 - Increase SteamDeck Swap Space **Optional**
-
+### Step 8 - Optional: Increase SteamDeck Swap Space, Swappiness and adjust SteamDeck VRAM
 This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. This is an optional step, but if you are experiencing stability issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
 
-TODO - Add links for Deck Swap Size Guide
+Personally I have increased the VRAM in the deck bios to 4GB (see [here](https://www.youtube.com/watch?v=od9_a1QQQns&t=1377s) for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities. In fact, the [full video](https://www.youtube.com/watch?v=od9_a1QQQns) of Cryobyte33 explaining what this all means, is definitely worth a watch!
 
 ### Conclusion
 
