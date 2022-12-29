@@ -181,7 +181,7 @@ I usually just hit "No, don't ask again" as I wont be downloading any new mods v
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some modlists that use custom icon sets):
 
-![image](https://user-images.githubusercontent.com/110171124/181569435-99b953ff-bb0a-4da7-aab8-4e76b5d0f3d6.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4/Septimus4ExecutablesCog.png)
 
 For Septimus 4, the executable that needs edited is simply called 'Septimus'.  We need to change the "Binary" and "Start In" locations to point to the directory inside our Septimus4-WJ directory that houses the skse64_loader.exe application. Due to running this through proton, it will be referenced by being the Z: drive location. So for example, the executable paths we need for the Septimus entry should be:
 
