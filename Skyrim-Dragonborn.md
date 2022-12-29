@@ -212,7 +212,7 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 /home/deck/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocal.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
 
 The splash screen for Dragonborn should hopefully now disaply:
 
