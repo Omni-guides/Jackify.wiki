@@ -1,6 +1,8 @@
-![Dragonborn Banner](https://github.com/Lost-Outpost/dragonborn/raw/main/images/banner.webp)
+![Dragonborn Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBanner.png)
 
-This is a relatively new list that developer GuitarNinja has created with a specific focus on creating a SteamDeck-friendly Modlist! Huge thanks to them for their work and providing a list designed for the deck! \o/
+[Dragonborn](https://github.com/Lost-Outpost/dragonborn/#readme) is a relatively new list that developer GuitarNinja has created with a specific focus on creating a SteamDeck-friendly Modlist! Huge thanks to them for their work and providing a list with the SteamDeck in mind!  \o/
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
 ---
 
@@ -17,16 +19,18 @@ Create Directory on **Internal Storage**:
 mkdir -p /home/deck/Games/Skyrim/Dragonborn
 ```
 
-**OR**
+OR
 
 Create Directory on **SD Card**:
 ```
 mkdir -p /run/media/mmcblk0p1/Games/Skyrim/Dragonborn
 ```
 
-(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that chance is in place)
+(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that change is in place)
 
-Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the modlist directory to /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ - the reason for this structure should hopefully become clear as we go through the steps, but it helps if you want to have multiple Modlists installed at the same time. **Do not include any spaces in the directory path at this level** - it does not play well with the Proton/mo-redirect/MO2 combination even with the spaces being escaped, for whatever reason..
+Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the modlist directory to /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ - the reason for this structure is that it helps if you want to have multiple Modlists installed at the same time. 
+
+**Do not include any spaces in the directory path at this level** - it does not play well with the Proton/mo-redirect/MO2 combination even with the spaces being escaped, for whatever reason..
 
 Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following for each action (owner and permissions), depending on where you want to store the ModList:
 
@@ -36,7 +40,7 @@ sudo chown -R deck:deck /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ
 sudo chmod -R 755 /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ
 ```
 
-**OR**
+OR
 
 Change the owner and permissions of the directory on **SD Card**:
 ```
@@ -57,14 +61,14 @@ Download the pre-built mo-redirect.exe to **Internal Storage**:
 wget https://github.com/Omni-guides/Wabbajack-Modlist-Linux/raw/main/mo-redirect.exe -O /home/deck/Games/Skyrim/Dragonborn/mo-redirect.exe
 ```
 
-**OR**
+OR
 
 Download the pre-built mo-redirect.exe to **SDCard**:
 ```
 wget https://github.com/Omni-guides/Wabbajack-Modlist-Linux/raw/main/mo-redirect.exe -O /run/media/mmcblk0p1/Games/Skyrim/Dragonborn/mo-redirect.exe
 ```
 
-This mo-redirect.exe is a wrapper app that basically points to the real location of your Modlist's ModOrganizer.exe and nxmhandler.exe. It does this based on the contents of two files that have to live inside a specific directory called modorganizer2. This directory has to exist in the same directory mo-redirect.exe lives. So we need to create a directory, and then create the two files mo-redirect.exe is expecting.
+This mo-redirect.exe is a wrapper app that basically points to the real location of your Modlist's ModOrganizer.exe and nxmhandler.exe. It does this based on the contents of two files that have to live inside a specific directory called modorganizer2. This directory has to exist at the same directory level as mo-redirect.exe. So we need to create a directory, and then create the two files mo-redirect.exe is expecting.
 
 Run **only one** of the following commands in Konsole, depending on where you are storing the Modlist.
 
@@ -73,7 +77,7 @@ Create the Directory on **Internal Storage**:
 mkdir /home/deck/Games/Skyrim/Dragonborn/modorganizer2
 ```
 
-**OR**
+OR
 
 Create the Directory on **SD Card**:
 ```
@@ -87,7 +91,7 @@ Create the two required files, firstly ModOrganizer.exe. Run **only one** of the
 echo "/home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ/ModOrganizer.exe" > /home/deck/Games/Skyrim/Dragonborn/modorganizer2/instance_path.txt
 ```
 
-**OR**
+OR
 
 **SD Card**:
 ```
@@ -101,7 +105,7 @@ and then nxmhandler.exe. Again, only **run one** of the following:
 echo "/home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ/nxmhandler.exe" > /home/deck/Games/Skyrim/Dragonborn/modorganizer2/instance_download_path.txt
 ```
 
-**OR**
+OR
 
 **SD Card**:
 ```
@@ -124,9 +128,9 @@ instance_download_path.txt
 
 ### Step 3 - Add the redirector as a Non-Steam Game
 
-Next step is to add mo-redirect.exe to Steam as a non-steam game. Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Skyrim - Dragonborn" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-4 which was the latest stable Proton version at time of writing..
+Next step is to add mo-redirect.exe to Steam as a non-steam game. Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Skyrim - Dragonborn" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-5 which was the latest stable Proton version at time of writing..
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SteamCompatibilityProton.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornProtonCompat.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the mo-redirect.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -141,7 +145,7 @@ Like so:
 
 ### Step 4 - Enable Visibility of dot(.) files and folders
 
-Due to Dragonborn not including a GameRoot or Stock Game directory (with good reason), we need to perform an extra few steps to be able to point MO2 to our Vanilla Skyrim directory which will probably exist in your /home/deck/.local directory. By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
+Due to Dragonborn not including a GameRoot or Stock Game directory (to save disk space), we need to perform an extra few steps to be able to point MO2 to our Vanilla Skyrim directory which will probably exist in your /home/deck/.local directory. By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
@@ -160,7 +164,7 @@ then close and reopen Konsole. We can now invoke protontricks from the command l
 To add the ability to see dot files and folders inside the Proton prefix, open up the Protontricks gui for our Dragonborn instance (replace "Dragonborn" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep "Dragonborn" | awk {'print $6'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks $APPID --gui
+APPID=`protontricks -l | grep "Dragonborn" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks $APPID --gui
 
 ```
 
@@ -184,7 +188,7 @@ With this setting in place, MO2 will have visibility of the required .local dire
 
 Click play on this new entry "Skyrim - Dragonborn" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/Dragonborn/modorganizer2/instances_path.txt. Check that the Proton version you have selected is 7.0-4 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4MORedirectTerminal.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornMORedirectTerm.png)
 
 Depending on the path on Windows that you copied the ModList files from, you may see an error pop-up about your account lacking permission:
 
@@ -193,14 +197,14 @@ Depending on the path on Windows that you copied the ModList files from, you may
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
 
 ```
-sed -i "/download_directory*=/c\download_directory =" /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ/ModOrganizer.ini
+sed -i "/download_directory =/c\download_directory =" /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ/ModOrganizer.ini
 ```
 
 If you had this error, fix as above and then re-run "Skyrim - Dragonborn" (mo-redirect.exe) from Steam.
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the ModList directory (inclusive of the built-in MO2) from Windows, so the path has changed now we are on deck:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4PortableError.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornMO2PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
@@ -208,11 +212,11 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 /home/deck/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
 ```
 
-**TODO IMAGE OF "BROWSE TO .LOCAL"**
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocal.png)
 
 The splash screen for Dragonborn should hopefully now disaply:
 
-**TODO DRAGONBORN SPLASH**
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornMO2Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
@@ -220,9 +224,9 @@ You may also get a pop-up asking if you want to Register for handling nxm links,
 
 I usually just hit "No, don't ask again" as I wont be downloading any new mods via this version of MO2.
 
-Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
+Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window:
 
-![image](https://user-images.githubusercontent.com/110171124/181569435-99b953ff-bb0a-4da7-aab8-4e76b5d0f3d6.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornExecutablesCog.png)
 
 For the Dragonborn executable, we need to point MO2 at a file that doesn't actually exist (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
  
@@ -238,31 +242,35 @@ with a 'start in' path of:
 Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/raw/main/images/Dragonborn_Executables_skse.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornModifyExecutables.png)
 
-If you installed vanilla Skyrim to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1. With these paths in place, Dragonborn should now start successfully.
+If you installed vanilla Skyrim to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1.
 
 ---
 
 ### Step 6 - Disable ENB
 
-Depending on the Modlist you are trying to run, the method for disabling ENB will differ. While ENB can work under Linux, it is likely going to badly impact performance on the Deck so I would advise you just disable it. To do that for Dragonborn, we just need to disable the mods under the 'ENB - Options' category in MO2
+While ENB can work under Linux, it is likely going to badly impact performance on the Deck so I would advise you just disable it. To do that for Dragonborn, we just need to disable the mods under the 'ENB - Options' category in MO2:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn-DisableENB.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornDisableMods.png)
+
+It's also a good plan to make sure that there are no Game Root leftovers. Click the Tools menu at the top of MO2, then select Tool Plugins, Root Builder, then Clear:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornClearRootBuilder.png)
 
 ---
 
 ### Step 7 - Required Fixes
 
-Now on to required fixes. The following have been required for each of the Modlists I have managed to get running. There is an issue with missing NPC Voices - apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton, without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Skyrim - Dragonborn" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks, which should be installed already from an earlier step in this guide. 
+Now on to required fixes. There is an issue with missing NPC Voices - apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Skyrim - Dragonborn" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks, which should be installed already from Step 4 earlier in this guide. 
 
 Adding the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Dragonborn" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep "Dragonborn" | awk {'print $6'} | sed 's:^.\(.*\).$:\1:'` ; echo $APPID ; protontricks $APPID xact xact_x64
+APPID=`protontricks -l | grep "Dragonborn" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks $APPID xact xact_x64
 ```
 
-If you prefer to run this manually, first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:f
+Then you can move on to Step 8. Alternatively, **If you prefer to run this manually**, first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
 
 ```
 protontricks -l | grep mo-redirect
@@ -289,13 +297,15 @@ This may take a little time to complete, but just let it run the course.
 At this stage, the steps required may differ depending on the Modlist you have chosen, and the mods that the Modlist includes. For Dragonborn we should only need to install vcredist2022. Unfortunately this isn't available directly through protontricks, so we will have to install it manually. The following one-liner should do everything you need (replace "Dragonborn" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep "mo-redirect.exe" | awk {'print $6'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/dosdevices/c:/vc_redist.x64.exe' ; protontricks -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/dosdevices/c:/vc_redist.x64.exe' $APPID
+APPID=`protontricks -l | grep "Dragonborn" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
+
+Then move on to Step 9.
 
 However, if you aren't keen on that giant command, or just want to do the steps one by one, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
 ```
-wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O /home/deck/.local/share/Steam/steamapps/compatdata/3595949753/pfx/drives/c/vc_redist.x64.exe
+wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O /home/deck/.local/share/Steam/steamapps/compatdata/3595949753/pfx/drive_c/vc_redist.x64.exe
 ```
 
 Then we can enter the shell of our Proton environment:
@@ -326,24 +336,24 @@ Check the box to agree, and then click install. It should complete quickly.
 
 This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. This is an optional step, but if you are experiencing stability issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
 
+Personally I have increased the VRAM in the deck bios to 4GB (see [here]() for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities.
+
 ## Conclusion
 
 At last!
 
-If you've read this far, then well done! I'd appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
+If you've read this far, then well done! I'd very much appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
 
-With NPC Voices fixed, and any ModList-specific fixes from above applied, we should now be ready! Click the Play button in Mod Organizer, and wait. This took quite a bit of time on my laptop. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my laptop a full 2 minutes for the Skyrim window to appear, and then another 30-40 seconds for the main menu choices to appear. On SteamDeck, it took approximately 3 minutes and 45 seconds before I could interact with the in-game menu. Once it had loaded though, performance was good in the menus, and in-game performance will depend on the Modlist chosen. 
+With NPC Voices fixed, and any ModList-specific fixes from above applied, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my SteamDeck approximately 3 minutes and 45 seconds before I could interact with the in-game menu. Once it had loaded though, performance was as expected in the menus.
 
-On SteamDeck, I limit FPS and Refresh rate to 40, and it does a pretty good job at maintaining that in the Dragonborn Modlist, though I am still testing more performance tweaks. Other lists may vary, and I do plan to test more as my time allows. Some users have reported that increasing the size of the swap space available to the deck can aid stability, but that is outside the scope of this guide. I would love to hear your feedback on performance of various lists, and any tweaks that you made!
-
-Once you have started a new game, please follow any additional steps that the wiki for your chosen Modlist asks you to carry out, in terms of mod configuration from inside the game.
+On SteamDeck, I limit FPS and Refresh rate to 40, and it does a pretty good job at maintaining that in the Dragonborn Modlist, though I am still testing more performance tweaks. Other lists may vary, and I do plan to test more as my time allows. Increasing the size of the swap space available to the deck can definitely help with this. I would love to hear your feedback on performance of various lists, and any tweaks that you made!
 
 As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so save often, and maybe even make backups of your save-games, just in case ;) 
 
-If you need help with any of the above, or better yet have another fix, tweak or workaround to help get these Modlists running on Linux, then please do stop by the channel on the Wabbajack Discord, I should be around so just @ me (@omni) on the Wabbajack Discord.
+If you need help with any of the above, or better yet have another fix, tweak or workaround to help get these Modlists running on Linux, then please do stop by the #unofficial-linux-help channel on the Wabbajack Discord, I should be around so just @ me (@omni) on there!
 
 Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-**TODO - DRAGONBORN MAIN MENU IMAGE**
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornMainMenu.png)
