@@ -1,5 +1,7 @@
 ![Journey Banner]()
 
+[![Star!]https://github.com/Omni-guides/Wabbajack-Modlist-Linux" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star Omni-guides/Wabbajack-Modlist-Linux on GitHub">Star</a>
+
 ## Instructions
 
 These steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. Journey is designed and made for Skyrim: Special Edition with full support for players with only the free Creation Club content or those who have the full Anniversary Edition content. If you wish to use the full Anniversary contant, then you will need to have launched the vanilla Skyrim game and download the Creation Club content.
