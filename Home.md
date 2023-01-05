@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki">Home</a> ·
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Dragonborn">Dragonborn</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus-4">Septimus 4</a> ·
+  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus">Septimus /a> ·
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Journey">Journey</a> ·
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide">General Linux</a> ·
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Troubleshooting">Troubleshooting</a> ·
@@ -34,7 +34,7 @@ Finally, if you're a Modlist developer and you want me to test your Modlist, let
 #### Navigation
 * [Introduction](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki)  
 > * [Dragonborn](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Dragonborn)  
-> * [Septimus 4](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus-4)  
+> * [Septimus](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus)  
 > * [Journey](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Journey)  
 > * [Wildlander (Coming Soon)](#wildlander)  
 > * [General Linux (Non-SteamDeck)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide)  
