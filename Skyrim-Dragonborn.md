@@ -141,6 +141,8 @@ Like so:
 
 ![Screenshot_20220816_221418](https://user-images.githubusercontent.com/110171124/184987838-3688c045-551d-499a-ac2c-cba4b84255ed.png)
 
+It will fail, but click Start on this new Non-Steam Game entry once - this is needed to register it fully in Steam and allow Protontricks to interact with it in the next Step. Close any error windows, or MO2 if it launched, and move on to the next step.
+
 ---
 
 ### Step 4 - Enable Visibility of dot(.) files and folders
