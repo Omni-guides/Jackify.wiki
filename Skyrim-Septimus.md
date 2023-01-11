@@ -88,7 +88,7 @@ Create the two required files, firstly ModOrganizer.exe. Run **only one** of the
 
 **Internal Storage**:
 ```
-echo "/home/deck/Games/Skyrim/Septimus4/Septimus-WJ/ModOrganizer.exe" > /home/deck/Games/Skyrim/Septimus/modorganizer2/instance_path.txt
+echo "/home/deck/Games/Skyrim/Septimus/Septimus-WJ/ModOrganizer.exe" > /home/deck/Games/Skyrim/Septimus/modorganizer2/instance_path.txt
 ```
 
 OR
@@ -115,7 +115,7 @@ echo "/run/media/mmcblk0p1/Games/Skyrim/Septimus/Septimus-WJ/nxmhandler.exe" > /
 At this stage, the /home/deck/Games/Skyrim/Septimus directory (or SD Card equivalent) should contain the following two directories and one .exe file:
 
 ```
-modorganizer2  mo-redirect.exe  Septimus4-WJ
+modorganizer2  mo-redirect.exe  Septimus-WJ
 ```
 
 with the modorganizer2 directory containing the two created files:
