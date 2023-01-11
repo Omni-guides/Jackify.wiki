@@ -1,0 +1,355 @@
+![Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/Fallout-4-banner.png)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+
+[Welcome to Paradise (WTP)](https://thephoenixflavour.com/fo4/wtp/introduction/) _is a lightweight Wabbajack mod list for Fallout 4. Mods were selected to improve existing parts of the game rather than outright replacing them, although some aspects were edited more heavily than others. The setup was built with gameplay-friendly performance in mind and can run at a stable 60FPS @1440p on reasonably modern hardware._
+
+## Instructions
+
+**The following has been tested with Welcome to Paradise v2.7**
+
+These steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. For Welcome to Paradise, you will need to own All the official DLC (or Game of the Year Edition), and have launched the vanilla Fallout 4 game at least once. I also assume that you have set a user password on the Steam Deck.
+
+---
+
+### Step 1 - Create the directory
+
+Once Wabbajack has successfully completed the download and installation of the Modlist on your Windows system, create a new directory on the SteamDeck to house the required files - this can either be on the internal storage, or with the use of a specific launch parameter described below, can live on the SD Card. Open up a Konsole terminal and run **only one** of the following, depending on where you want to store the Modlist:
+
+Create Directory on **Internal Storage**:
+```
+mkdir -p /home/deck/Games/Fallout/WelcomeToParadise
+```
+
+OR
+
+Create Directory on **SD Card**:
+```
+mkdir -p /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise
+```
+(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that chance is in place)
+
+Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist directory to /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ - the reason for this structure is that it helps if you want to have multiple Modlists installed at the same time. 
+
+**Do not include any spaces in the directory path at this level** - it does not play well with the Proton/mo-redirect/MO2 combination even with the spaces being escaped, for whatever reason..
+
+Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following for each action (owner and permissions), depending on where you want to store the Modlist:
+
+Change the owner and permissions of the directory on **Internal Storage**:
+```
+sudo chown -R deck:deck /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
+sudo chmod -R 755 /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
+```
+
+OR
+
+Change the owner and permissions of the directory on **SD Card**:
+```
+sudo chown -R deck:deck /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
+sudo chmod -R 755 /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
+```
+
+---
+
+### Step 2 - Steam Redirector
+
+Next we need a nifty little program called steam-redirector. Information about this program can be found on the github page for the more general [Linux Mod Organizer 2 installation](https://github.com/rockerbacon/modorganizer2-linux-installer) by rockerbacon. You can download a version I have pre-compiled from here (tested on SteamOS/Arch and Fedora but should work on others) using one of the commands below. If you prefer, you can choose to build from source yourself following the instructions provided on the on the [steam-redirector](https://github.com/rockerbacon/modorganizer2-linux-installer/tree/master/steam-redirector) github page.
+
+To download the version I have pre-built, run **only one** of the following commands in Konsole, depending on your storage location.
+
+Download the pre-built mo-redirect.exe to **Internal Storage**:
+```
+wget https://github.com/Omni-guides/Wabbajack-Modlist-Linux/raw/main/mo-redirect.exe -O /home/deck/Games/Fallout/WelcomeToParadise/mo-redirect.exe
+```
+
+OR
+
+Download the pre-built mo-redirect.exe to **SDCard**:
+```
+wget https://github.com/Omni-guides/Wabbajack-Modlist-Linux/raw/main/mo-redirect.exe -O /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/mo-redirect.exe
+```
+
+This mo-redirect.exe is a wrapper app that basically points to the real location of your Modlist's ModOrganizer.exe and nxmhandler.exe. It does this based on the contents of two files that have to live inside a specific directory called modorganizer2. This directory has to exist in the same directory mo-redirect.exe lives. So we need to create a directory, and then create the two files mo-redirect.exe is expecting.
+
+Run **only one** of the following commands in Konsole, depending on where you are storing the Modlist.
+
+Create the Directory on **Internal Storage**:
+```
+mkdir /home/deck/Games/Fallout/WelcomeToParadise/modorganizer2
+```
+
+OR
+
+Create the Directory on **SD Card**:
+```
+mkdir /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/modorganizer2
+```
+
+Create the two required files, firstly ModOrganizer.exe. Run **only one** of the following:
+
+**Internal Storage**:
+```
+echo "/home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ/ModOrganizer.exe" > /home/deck/Games/Fallout/WelcomeToParadise/modorganizer2/instance_path.txt
+```
+
+OR
+
+**SD Card**:
+```
+echo "/run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ/ModOrganizer.exe" > /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/modorganizer2/instance_path.txt
+```
+
+and then nxmhandler.exe. Again, only **run one** of the following:
+
+**Internal Storage**:
+```
+echo "/home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ/nxmhandler.exe" > /home/deck/Games/Fallout/WelcomeToParadise/modorganizer2/instance_download_path.txt
+```
+
+OR
+
+**SD Card**:
+```
+echo "/run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ/nxmhandler.exe" > /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/modorganizer2/instance_download_path.txt
+```
+
+At this stage, the /home/deck/Games/Fallout/WelcomeToParadise directory (or SD Card equivalent) should contain the following two directories and one .exe file:
+
+```
+modorganizer2  mo-redirect.exe  WelcomeToParadise-WJ
+```
+
+with the modorganizer2 directory containing the two created files:
+
+```
+instance_path.txt
+instance_download_path.txt
+```
+---
+
+### Step 3 - Add the redirector as a Non-Steam Game
+
+Next step is to add mo-redirect.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library".
+
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/AddNonSteamGame.png)
+
+Click Browse, and then adjust the "Look in" and "File type" drop-down menus as in the image below, then click Open:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_AddNonSteamGameBrowse.png)
+
+Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Fallout - Welcome to Paradise" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-5 which was the latest stable Proton version at time of writing..
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_ProtonCompatibility.png)
+
+**IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the mo-redirect.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
+
+```
+STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
+```
+Like so:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/STEAM_COMPAT_MOUNTS.png)
+
+It will fail, but click Start on this new Non-Steam Game entry once - this is needed to register it fully in Steam and allow Protontricks to interact with it in the next Step. Close any error windows, or MO2 if it launched, and move on to the next step.
+
+---
+
+### Step 4 - Enable Visibility of dot(.) files and folders
+
+Welcome to Paradise requires MO2 to point to the vanilla Fallout 4 install in Steam. To enable this, we need to perform a few steps to allow MO2 visibility of our Vanilla Fallout 4, directory which will probably exist in your /home/deck/.local directory. By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
+
+If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtontricksDiscover.png)
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtontricksDiscoverInstall.png)
+
+To enable the use of protontricks via the command line, open Konsole if it isn't open already, and run the following command to add an alias:
+
+```
+echo "alias protontricks='flatpak run com.github.Matoking.protontricks'" >> ~/.bashrc
+```
+
+then close and reopen Konsole. We can now invoke protontricks from the command line. Next, we need to allow protontricks access to the filesystem location (adjust as needed if you used a different path):
+
+```
+sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/deck/Games
+```
+
+
+To add the ability to see dot files and folders inside the Proton prefix, open up the Protontricks gui for our "Welcome to Paradise instance" (replace "Welcome to Paradise" with the name of your Non-steam game entry, if you called it something else):
+
+```
+APPID=`protontricks -l | grep "Welcome to Paradise" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks $APPID --gui
+
+```
+
+Keep the 'default' selection highlighted, and click Next:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtonTricks_wincfg_select_default.png)
+ 
+Select the 'winecfg' entry, and click Next. 
+ 
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtonTricks_GUI_winecfg.png)
+       
+This should open up a little windows style Properties box. From there, click the Drives tab at the top, and then check the box for showing 'dot files':
+ 
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Protontricks_GUI-dotfiles.png)
+ 
+Click Apply and then OK. To exit winecfg, click Cancel, and then cancel again. With this setting now in place, MO2 will have visibility of the required .local directory path to point MO2 at when you first launch it.
+
+---
+
+### Step 5 - Start and Configure ModOrganizer2
+
+Click play on this new entry "Welcome to Paradise" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Fallout/WelcomeToParadise/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-5 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_MOTerminal.png)
+
+Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/MO2DownloadsError.png)
+
+To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
+
+```
+sed -i "/download_directory =/c\download_directory =" /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ/ModOrganizer.ini
+```
+
+If you had this error, fix as above and then re-run "Welcome to Paradise" from Steam.
+
+Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_MO2PortableError.png)
+
+To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
+
+```
+/home/deck/.local/share/Steam/steamapps/common/Fallout\ 4
+```
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_BrowseToLocalBlur.png)
+
+The splash screen for "Welcome to Paradise" should hopefully now display:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_MO2Splash.png)
+
+You may also get a pop-up asking if you want to Register for handling nxm links, like so:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/MO2RegisterNXMLinks.png)
+
+I usually just hit "No, don't ask again" as I wont be downloading any new mods via this version of MO2.
+
+Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_ExecutablesCog.png)
+
+For the "Welcome to Paradise" executable, we need to point MO2 at a file that may not actually exist (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
+ 
+The path you need for the "Welcome to Paradise" application will be:
+
+```
+Z:\home\deck\.local\share\Steam\steamapps\common\Fallout 4\f4se_loader.exe
+```
+ 
+with a 'start in' path of:
+
+```
+Z:\home\deck\.local\share\Steam\steamapps\common\Fallout 4
+```
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_ModifyExecutables.png)
+
+If you installed vanilla Fallout 4 to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1.
+
+---
+
+### Step 6 - Disable ENB
+
+While ENB can work under Linux, it is likely going to badly impact performance on the Deck, so I would advise you to disable it. To do that for "Welcome to Paradise", we just need to disable the mods under the 'ROOT FOLDER' category in MO2:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_DisableENB.png)
+
+It's also a good plan to make sure that there are no Game Root leftovers. Click the Tools menu at the top of MO2, then select Tool Plugins, Root Builder, then Clear:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ClearRootBuilder.png)
+
+---
+
+### Step 7 - Required Fixes
+
+Now on to required fixes. There is an issue with missing NPC Voices - apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Welcome to Paradise" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks, which should be installed already from Step 4 earlier in this guide. 
+
+Adding some of the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Welcome to Paradise" with the name of your Non-steam game entry, if you called it something else):
+
+```
+APPID=`protontricks -l | grep "Welcome to Paradise" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks $APPID xact xact_x64
+```
+
+Alternatively, **If you prefer to run this manually**, first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
+
+```
+protontricks -l | grep "Welcome to Paradise"
+```
+
+Replace "Welcome to Paradise" if you have renamed the Non-Steam Game added earlier. The output should look something like below, though your AppID will differ from mine:
+
+```
+Non-Steam shortcut: Fallout - Welcome to Paradise (3595949753)
+```
+
+With the AppID now known, install the required xact and xact_x64 packages into this Proton environment (use your own AppID from the command above):
+
+```
+protontricks 3595949753 xact xact_x64
+```
+
+This may take a little time to complete, but just let it run the course.
+
+---
+
+### Step 8 - Set Resolution
+
+Next, we should set the resolution so that the deck isn't doing more work than it needs to. There's no point in asking Fallout 4 to render at 1440p, and then have the game squeezed into a 720p screen on the deck. To do this in MO2, click the 'Tools' icon, and select INI Editor:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_ToolsINIEditor.png)
+
+Click the fallout4prefes.ini tab, and scroll down until you see entries for "iSize H" and "iSize V". Edit these to match your desired resolution - likely "iSize H=800" and "iSize V=1280" for the Steam Deck.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_SetResolution.png)
+
+Finally, click save at the bottom of this window, and then close the window with the X in the top right.
+
+---
+
+### Step 9 - Optional but Recommended
+
+Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
+
+This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. This is an optional step, but if you are experiencing stability or performance issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
+
+Personally I have increased the VRAM in the deck bios to 4GB (see [here](https://www.youtube.com/watch?v=od9_a1QQQns&t=1377s) for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities. In fact, the [full video](https://www.youtube.com/watch?v=od9_a1QQQns) of Cryobyte33 explaining what this all means, is definitely worth a watch!
+
+### Conclusion
+
+At last!
+
+If you've read this far, then well done! I'd very much appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
+
+With NPC Voices fixed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my Steam Deck approximately 3 minutes and 45 seconds before I could interact with the in-game menu. Once it had loaded though, performance was as expected in the menus.
+
+You may see an error pop-up regarding bink2w64.dll. This is safe to ignore and can also appear on Windows. 
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_binkError.png)
+
+As for performance, I limit FPS and Refresh rate to 40, and it does a great job at maintaining that in "Welcome to Paradise".  Increasing the size of the swap space available to the deck can definitely help with this. I would love to hear your feedback on performance of various lists, and any tweaks that you made!
+
+As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so save often, and maybe even make backups of your save-games, just in case ;)
+
+If you need help with any of the above, or better yet have another fix, tweak or workaround to help get these Modlists running on Linux, then please do stop by the #unofficial-linux-help channel on the Wabbajack Discord, I should be around so just @ me (@omni) on there!
+
+Enjoy!
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_GameMenuSuccess.png)
