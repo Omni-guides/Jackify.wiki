@@ -212,7 +212,7 @@ Depending on the path on Windows that you copied the Modlist files from, you may
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
 
 ```
-sed -i "/download_directory =/c\download_directory =" /home/deck/Games/Skyrim/Septimus/Septimus-WJ/ModOrganizer.ini
+sed -i "/download_directory/c\download_directory =" /home/deck/Games/Skyrim/Septimus/Septimus-WJ/ModOrganizer.ini
 ```
 
 If you had this error, fix as above and then re-run "Skyrim - Septimus" from Steam.
