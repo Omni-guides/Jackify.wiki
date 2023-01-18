@@ -277,7 +277,7 @@ Adding the required packages can be done via the ProtonTricks gui, but perhaps t
 APPID=`protontricks -l | grep "Dragonborn" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks $APPID xact xact_x64
 ```
 
-Then you can move on to Step 8. Alternatively, **If you prefer to run this manually**, first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
+Alternatively, **If you prefer to run this manually**, first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
 
 ```
 protontricks -l | grep "Dragonborn"
