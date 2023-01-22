@@ -4,7 +4,7 @@
 
 ## Instructions
 
-**The following has been tested on Septimus v 1.02**
+**The following has been tested on Septimus v1.02**
 
 These steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. For the Septimus Modlist, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content.
 
@@ -149,13 +149,17 @@ Like so:
 
 ![Screenshot_20220816_221418](https://user-images.githubusercontent.com/110171124/184987838-3688c045-551d-499a-ac2c-cba4b84255ed.png)
 
-It will fail, but click Start on this new Non-Steam Game entry once - this is needed to register it fully in Steam and allow Protontricks to interact with it in the next Step. Close any error windows, or MO2 if it launched, and move on to the next step.
+
+**Click Start on this new Non-Steam Game entry** - it will fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. 
+
+Close any error windows, or MO2 if it launched, and move on to the next step.
+
 
 ---
 
 ### Step 4 - Enable Visibility of dot(.) files and folders
 
-Due to Septimus not including a GameRoot or Stock Game directory (to save disk space), we need to perform an extra few steps to be able to point MO2 to our Vanilla Skyrim directory which will probably exist in your /home/deck/.local directory. By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
+Due to Septimus not including a GameRoot or Stock Game directory (to save disk space), we need to perform an extra few steps to be able to point MO2 to our Vanilla Skyrim directory which will probably exist in your /home/deck/.local directory (this may differ if you have installed Vanilla Skyrim to the SD Card or other location). By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
@@ -351,7 +355,7 @@ Check the box to agree, and then click install. It should complete quickly.
 
 ### Step 8 - Set Resolution
 
-Next, we should set the resolution and desired Max FPS so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into a 720p screen on the deck. You can also decide to lock the FPS here, or you can leave it and lock the FPS/Refresh via the Steam Deck itself. To do this in MO2, we can double-click the "SSE Display Tweaks - Config File"  mod entry in MO2:
+Next, we should set the resolution and desired Max FPS so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. You can also decide to lock the FPS here, or you can leave it and lock the FPS/Refresh via the Steam Deck itself. To do this in MO2, we can double-click the "SSE Display Tweaks - Config File"  mod entry in MO2:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusSSEDisplayTweaks.png)
 
