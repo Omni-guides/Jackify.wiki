@@ -151,13 +151,15 @@ Like so:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/STEAM_COMPAT_MOUNTS.png)
 
-It will fail, but click Start on this new Non-Steam Game entry once - this is needed to register it fully in Steam and allow Protontricks to interact with it in the next Step. Close any error windows, or MO2 if it launched, and move on to the next step.
+**Click Start on this new Non-Steam Game entry - it will fail to load correctly,** but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. 
+
+Close any error windows, or MO2 if it launched, and move on to the next step.
 
 ---
 
 ### Step 4 - Enable Visibility of dot(.) files and folders
 
-Welcome to Paradise requires MO2 to point to the vanilla Fallout 4 install in Steam. To enable this, we need to perform a few steps to allow MO2 visibility of our Vanilla Fallout 4, directory which will probably exist in your /home/deck/.local directory. By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
+Welcome to Paradise requires MO2 to point to the vanilla Fallout 4 install in Steam. To enable this, we need to perform a few steps to allow MO2 visibility of our Vanilla Fallout 4 directory, which will probably exist in your /home/deck/.local directory (this may differ if you have installed vanilla Fallout to the SD Card or other location).. By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
@@ -203,7 +205,7 @@ Click Apply and then OK. To exit winecfg, click Cancel, and then cancel again. W
 
 ### Step 5 - Start and Configure ModOrganizer2
 
-Click play on this new entry "Welcome to Paradise" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Fallout/WelcomeToParadise/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-5 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
+Click play on this new entry "Welcome to Paradise" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Fallout/WelcomeToParadise/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-5 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces with backslashes in the text files.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_MOTerminal.png)
 
@@ -228,6 +230,7 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 ```
 /home/deck/.local/share/Steam/steamapps/common/Fallout\ 4
 ```
+
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_BrowseToLocalBlur.png)
 
 The splash screen for "Welcome to Paradise" should hopefully now display:
@@ -276,9 +279,9 @@ It's also a good plan to make sure that there are no Game Root leftovers. Click 
 
 ---
 
-### Step 7 - Required Fixes
+### Step 7 - Fix Missing Audio
 
-Now on to required fixes. There is an issue with missing NPC Voices - apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Welcome to Paradise" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks, which should be installed already from Step 4 earlier in this guide. 
+There is an issue with missing NPC Voices - apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Welcome to Paradise" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks, which should be installed already from Step 4 earlier in this guide. 
 
 Adding some of the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Welcome to Paradise" with the name of your Non-steam game entry, if you called it something else):
 
@@ -336,11 +339,15 @@ At last!
 
 If you've read this far, then well done! I'd very much appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
 
-With NPC Voices fixed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my Steam Deck approximately 3 minutes and 45 seconds before I could interact with the in-game menu. Once it had loaded though, performance was as expected in the menus.
+With NPC Voices fixed, andvcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait.... 
 
 You may see an error pop-up regarding bink2w64.dll. This is safe to ignore and can also appear on Windows. 
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_binkError.png)
+
+This error is apparently fine to ignore, and although I haven't found a fix for it, the same error can be seen on Windows too, so isn't specific to the Deck/Linux.
+
+The game does take quite a bit of time to start. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my Steam Deck approximately 3 minutes and 45 seconds before I could interact with the in-game menu. Once it had loaded though, performance was as expected in the menus.
 
 As for performance, I limit FPS and Refresh rate to 40, and it does a great job at maintaining that in "Welcome to Paradise".  Increasing the size of the swap space available to the deck can definitely help with this. I would love to hear your feedback on performance of various lists, and any tweaks that you made!
 
