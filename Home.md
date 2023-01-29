@@ -2,10 +2,9 @@
 
 <p align="center"><b>Skyrim -</b> 
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Dragonborn">Dragonborn</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Redoran">Redoran (Soon)</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-LegendsoftheFrost">Legends of the Frost (Soon)</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-TalesfromtheNorthernLands">Tales from the Northern Lands (Soon)</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-AVO">Animonculory Visual Overhaul (Soon)</a>
+  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Redoran">Redoran</a> ·
+  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-AVO">Animonculory Visual Overhaul</a> ·
+  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-LegendsoftheFrost">Legends of the Frost (Soon)</a>
 </p>
 
 <p align="center"><b>Fallout 4 -</b>
@@ -23,6 +22,8 @@
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus">Septimus</a> ·
   <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Journey">Journey</a>
 </p>
+
+---
 
 DISCLAIMER - I am not affiliated with the Wabbajack group in any way, just a gamer trying to help other gamers. You may be able to get assistance with this guide from the #unofficial-linux-help channel of the main [Official Wabbajack Discord](https://discord.gg/wabbajack), but it may be best to @ me on Discord (@omni). Due to this being an unofficial guide, assistance on this from Wabbajack support directly, or the Modlist developers, is highly unlikely.
 
@@ -50,10 +51,9 @@ Finally, if you're a Modlist developer and you want me to test your Modlist, let
 - [Introduction](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki)  
   - **Skyrim**
     - [Dragonborn](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Dragonborn)
-    - [Redoran (Soon)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Redoran)
+    - [Redoran](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Redoran)
+    - [Animonculory Visual Overhaul](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-AVO)
     - [Legends of the Frost (Soon)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-LegendsoftheFrost)
-    - [Tales from the Northern Lands (Soon)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-TalesfromtheNorthernLands)
-    - [Animonculory Visual Overhaul (Soon)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-AVO)
   - **Fallout**
     - [Fallout 4 - Welcome to Paradise](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Fallout-4:-Welcome-to-Paradise)
     - [Fallout 4 - Magnum Opus (Soon)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Fallout-4:-Magnus-Opus)
@@ -61,6 +61,7 @@ Finally, if you're a Modlist developer and you want me to test your Modlist, let
   - **Other**
     - [ENB & Reshade (WIP)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/WIP---ENB-&-Reshade-(In-Progress...))
     - [General Linux (Non-SteamDeck)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide) 
+    - [Troubleshooting](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Troubleshooting)
   - **Discontinued Lists**
     - [Skyrim - Septimus](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Septimus)  
     - [Skyrim - Journey](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim-Journey)
