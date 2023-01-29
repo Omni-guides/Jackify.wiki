@@ -1,4 +1,4 @@
-![Game Banner]()
+![Game Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVOBanner.png)
 
 From the Modlist GitHub: Designed as a base to build your list off, [Animonculory Visual Overhaul (AVO)](https://github.com/The-Animonculory/Animonculory-Visual-Overhaul) focuses on bringing the vanilla games visual look up to modern standards without affecting gameplay. Featuring graphical enhancements, mandatory engine and bug fixes, tweaks, method patching and all the tools required, it is the perfect base to build uopn.
 
@@ -34,7 +34,7 @@ Copy the Modlist directory from Windows into this newly created directory. There
 
 **Do not include any spaces in the directory path at this level** - it does not play well with the Proton/mo-redirect/MO2 combination even with the spaces being escaped, for whatever reason..
 
-Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following for each action (owner and permissions), depending on where you want to store the Modlist:
+Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following sets of chown + chmod commands (owner and permissions), depending on where you want to store the Modlist:
 
 Change the owner and permissions of the directory on **Internal Storage**:
 ```
@@ -140,11 +140,11 @@ Next step is to add mo-redirect.exe to Steam as a non-steam game. In Steam, clic
 
 Click Browse, and then adjust the "Look in" and "File type" drop-down menus as in the image below, then click Open:
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_NonSteamBrowse.png)
 
 Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Skyrim - AVO" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-5 which was the latest stable Proton version at time of writing..
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_ProtonCompatibility.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the mo-redirect.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -191,7 +191,7 @@ sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/deck/G
 
 Click play on Non-steam game - "Skyrim - AVO" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/AVO/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-5 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_MOTerminal.png)
 
 Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
@@ -207,19 +207,19 @@ If you had this error, fix as above and then re-run "Skyrim - AVO" from Steam.
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_MO2PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
 ```
-/home/deck/.local/share/Steam/steamapps/common/Skyrim Special Edition
+/home/deck/Games/Skyrim/AVO/AVO-WJ/Game Root
 ```
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_BrowseToGameBlurred.png)
 
 The splash screen for AVO should hopefully now display:
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_MO2Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
@@ -229,23 +229,23 @@ I usually just hit "No, don't ask again" as I wont be downloading any new mods v
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/MO2_Executables_Cog.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_ModifyExecutablesCog.png)
 
 For the AVO executable, we need to point MO2 at a file that doesn't actually exist (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
  
 The path you need for the AVO application will be:
 
 ```
-Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition\skse64_loader.exe
+Z:\home\deck\Games\Skyrim\AVO\AVO-WJ\Game Root\skse64_loader.exe
 ```
- 
+
 with a 'start in' path of:
 
 ```
-Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
+Z:\home\deck\Games\Skyrim\AVO\AVO-WJ\Game Root
 ```
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_ModifyExecutables.png)
 
 If you installed vanilla Skyrim to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1.
 
@@ -253,15 +253,7 @@ If you installed vanilla Skyrim to an SD Card, then you will have to replace wit
 
 ### Step 6 - Disable ENB
 
-While ENB can work under Linux, it is likely going to badly impact performance on the Deck so I would advise you just disable it. However, if you do want to, you can see my guide to do so [here](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/WIP---ENB-&-Reshade-(In-Progress...))
-
-To disable ENB for AVO, we just need to disable all the mods under the 'ENB - Options' category in MO2:
-
-![image]()
-
-It's also a good plan to make sure that there are no Game Root leftovers. Click the Tools menu at the top of MO2, then select Tool Plugins, Root Builder, then Clear:
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ClearRootBuilder.png)
+** **STILL TO ADD** **
 
 ---
 
@@ -346,15 +338,15 @@ Again here, when running wine commands in Konsole, it usually mangles the termin
 ### Step 9 - Set Resolution
 Next, we should set the resolution and desired Max FPS so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. You can also decide to lock the FPS here, or you can leave it and lock the FPS/Refresh via the Steam Deck itself. To do this in MO2, we can double-click the "SSE Display Tweaks - Config File"  mod entry in MO2:
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_SSEDisplayTweaks.png)
 
 Select the "INI Files" tab, click the entry under Ini Files, and then edit in the right pane for your desired resolution and Frame Limit:
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_SetResolution.png)
 
 Finally, click close and then Yes to accept the changes:
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_AcceptResolution.png)
 
 ---
 
@@ -392,4 +384,4 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![image]()
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/AVO/AVO_MenuSuccess.png)
