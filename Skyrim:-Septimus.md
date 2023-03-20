@@ -159,7 +159,7 @@ Like so:
 
 ### Step 4 - Enable Visibility of dot(.) files and folders
 
-Click Start on this new Non-Steam Game entry - it **_will_** fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. Close any error windows, or MO2 if it launched, and move on to the next step.
+Click Start on this new Non-Steam Game entry - it **_will probably_** fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. If it did start Mo2 correctly, close it or any error windows and move on to the next step.
 
 Septimus requires MO2 to point to the vanilla Skyrim install in Steam. To enable this, we need to perform an extra few steps to be able to point MO2 to our Vanilla Skyrim directory which will probably exist in your /home/deck/.local directory (this may differ if you have installed Vanilla Skyrim to the SD Card or other location). By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
 
