@@ -44,6 +44,8 @@ Finally for this step, it's best to make sure that the newly copied files have s
 Change the owner and permissions of the directory on **Internal Storage**:
 ```
 sudo chown -R deck:deck /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ
+```
+```
 sudo chmod -R 755 /home/deck/Games/Skyrim/Dragonborn/Dragonborn-WJ
 ```
 
@@ -52,6 +54,8 @@ OR
 Change the owner and permissions of the directory on **SD Card**:
 ```
 sudo chown -R deck:deck /run/media/mmcblk0p1/Games/Skyrim/Dragonborn/Dragonborn-WJ
+```
+```
 sudo chmod -R 755 /run/media/mmcblk0p1/Games/Skyrim/Dragonborn/Dragonborn-WJ
 ```
 
@@ -156,13 +160,11 @@ Like so:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/STEAM_COMPAT_MOUNTS.png)
 
-**Click Start on this new Non-Steam Game entry - it will fail to load correctly,** but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. 
-
-Close any error windows, or MO2 if it launched, and move on to the next step.
-
 ---
 
 ### Step 4 - Enable Visibility of dot(.) files and folders
+
+Click Start on this new Non-Steam Game entry - it **_will probably_** fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. If it did start MO2 correctly, close it or any error windows and move on to the next step.
 
 Dragonborn requires MO2 to point to the vanilla Skyrim install in Steam. To enable this, we need to perform a few steps to allow MO2 visibility of our vanilla Skyrim directory, which will probably exist in your /home/deck/.local directory (this may differ if you have installed vanilla Skyrim to the SD Card or other location). By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
 
@@ -188,7 +190,7 @@ sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/deck/G
 To add the ability to see dot files and folders inside the Proton prefix, open up the Protontricks gui for our Dragonborn instance (replace "Dragonborn" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep "Dragonborn" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks $APPID --gui
+APPID=`protontricks -l | grep "Dragonborn" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks $APPID --gui ; reset
 
 ```
 
@@ -233,7 +235,7 @@ Another error box will appear, complaining that it "Cannot open instance 'Portab
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
 ```
-/home/deck/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
+Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 ```
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
