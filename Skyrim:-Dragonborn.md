@@ -1,14 +1,19 @@
 ![Dragonborn Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBanner.png)
 
-[Dragonborn](https://github.com/Lost-Outpost/dragonborn/#readme) is a relatively new list that developer GuitarNinja has created with a specific focus on creating a SteamDeck-friendly Modlist! Huge thanks to them for their work and providing a list with the SteamDeck in mind!  \o/
+[Dragonborn](https://github.com/Lost-Outpost/dragonborn/#readme) _is a lightweight and streamlined modlist with the very best modded content, creation club and survival support as well as excellent performance. It's designed to take up as little hard drive space as possible while still providing a performance friendly and beautiful graphics overhaul and enough content to discover for existing and new players._
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
 ---
 
+Note that as of Dragonborn v1.4.5, that list has been re-branded as Septimus. The following guide is for the list formerly known as Simplicity of Skyrim, which has now been re-branded as Dragonborn - ask GuitarNinja for more details ;)
+
+---
+
+
 ## Instructions
 
-**The following has been tested on Dragonborn v1.1.0**
+**The following has been tested on Dragonborn v1.0.15**
 
 These steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. For the Dragonborn Modlist, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content. I also assume that you have set a user password on the Steam Deck.
 
