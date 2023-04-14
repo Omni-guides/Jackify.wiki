@@ -27,7 +27,7 @@ Create Directory on **SD Card**:
 ```
 mkdir -p /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise
 ```
-(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that chance is in place)
+(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that change is in place)
 
 Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist directory to /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ - the reason for this structure is that it helps if you want to have multiple Modlists installed at the same time. 
 
@@ -38,6 +38,8 @@ Finally for this step, it's best to make sure that the newly copied files have s
 Change the owner and permissions of the directory on **Internal Storage**:
 ```
 sudo chown -R deck:deck /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
+```
+```
 sudo chmod -R 755 /home/deck/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
 ```
 
@@ -46,6 +48,8 @@ OR
 Change the owner and permissions of the directory on **SD Card**:
 ```
 sudo chown -R deck:deck /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
+```
+```
 sudo chmod -R 755 /run/media/mmcblk0p1/Games/Fallout/WelcomeToParadise/WelcomeToParadise-WJ
 ```
 
