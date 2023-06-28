@@ -11,17 +11,17 @@
 
 **The following has been tested on Septimus v1.7.0**
 
-This guide only covers getting a modlist running. It does not cover downloading the modlist via Wabbajack, or how to copy the modlist to your Steam Deck/Linux system.
+This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Steam Deck/Linux system.
 
-These steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. For the Septimus Modlist, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content. I also assume that you have set a user password on the Steam Deck.
+These steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. For Septimus, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content. I also assume that you have set a user password on the Steam Deck.
 
-Septimus only supports English Steam versions of Skyrim AE, Anniversary Edition is **not optional**.
+Septimus only supports Skyrim AE, Anniversary Edition is **not optional**.
 
 ---
 
 ### Step 1 - Create the directory
 
-Once Wabbajack has successfully completed the download and installation of the Modlist on your Windows system, create a new directory on the Steam Deck to house the required files - this can either be on the internal storage, or with the use of a specific launch parameter described below, can live on the SD Card. Open up Konsole and run **only one** of the following, depending on where you want to store the Modlist:
+Once Wabbajack has successfully completed the download and installation of the Modlist on your Windows system, create a new directory on the Steam Deck to house the required files - this can either be on the internal storage, or with the use of a specific launch parameter described below, can live on the SD Card. Open up Konsole terminal and run **only one** of the following, depending on where you want to store the Modlist:
 
 Create Directory on **Internal Storage**:
 ```
@@ -37,9 +37,9 @@ mkdir -p /run/media/mmcblk0p1/Games/Skyrim/Septimus
 
 (Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that chance is in place)
 
-Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist directory contents on Windows, to the newly create directory on the Deck: /home/deck/Games/Skyrim/Septimus/
+Technically you can use any path or naming convention you like, but for simplicity of following this guide it may be best just to copy the paths I use. **I recommend not including any spaces in the Directory Name** - it does not play well with the Proton/mo-redirect/MO2 combination even with the spaces being escaped, for whatever reason..
 
-**I recommend not including any spaces in the Directory Name** - it does not play well with the Proton/mo-redirect/MO2 combination even with the spaces being escaped, for whatever reason..
+Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist directory contents from Windows to the newly created directory on the Deck: /home/deck/Games/Skyrim/Septimus/
 
 Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following for each action (owner and permissions), depending on where you want to store the Modlist:
 
@@ -65,15 +65,23 @@ sudo chmod -R 755 /run/media/mmcblk0p1/Games/Skyrim/Septimus
 
 ### Step 2 - Add ModOrganizer.exe as a Non-Steam Game
 
-Next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library". The latest version of Steam should use the regular File Browser from your system, older versions of Steam had a build in file browser.
+The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library". The latest version of Steam should use the regular File Browser from your system, older versions of Steam had a built-in file browser.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/AddNonSteamGame.png)
 
-**!!Click Browse, and then adjust the "Look in" and "File type" drop-down menus as in the image below, then click Open:!!**
+Click Browse:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/AddNonSteamGameBrowse.png)
 
-Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Septimus" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 8.0-2 which was the latest stable Proton version at time of writing.. There are benefits to using other versions of Proton, more on that below in the **Additional Notes** section.
+Browse to the path of your modlist. e.g. /home/deck/Games/Skyrim/Septimus, select ModOrganizer.exe, and click Open.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/AddNonSteamGame2.png)
+
+Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Septimus":
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusNonSteamProperties.png)
+
+Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I use Proton-GE 8.4 which was the latest stable Proton-GE version at time of writing.. There are benefits to using other versions of Proton, more on that below in the **Additional Notes** section.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusProtonCompatibility.png)
 
@@ -90,9 +98,9 @@ Like so:
 
 ### Step 3 - Enable Visibility of dot(.) files and folders
 
-Click Start on this new Non-Steam Game entry - it **_will probably_** fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. If it did start Mo2 correctly, close it or any error windows and move on to the next step.
+Click Start on this new Non-Steam Game entry - **_it will probably_** fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, which then allows Protontricks to interact with it in the next Step. If it did start Mo2 correctly, close it or any error windows that appeared.
 
-Septimus requires MO2 to point to the vanilla Skyrim install in Steam. To enable this, we need to perform an extra few steps to be able to point MO2 to our Vanilla Skyrim directory which will probably exist in your /home/deck/.local directory (this may differ if you have installed Vanilla Skyrim to the SD Card or other location). By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. 
+Septimus requires MO2 to point to the vanilla Skyrim install directory in Steam, which is actually in a hidden directory by default (/home/deck/.local/share/Steam/steamapps/common). By default, Wine/Proton applications do not have visibility of .(dot) files and folders, so we need to tweak it via Protontricks. Of course your install path could differ if you have configured your Library differently, and the path will be different if you installed Skyrim to SD Card instead of the internal disk.
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
@@ -100,7 +108,7 @@ If you don't already have it installed, ProtonTricks can be installed via the Di
 
 ![image](https://user-images.githubusercontent.com/110171124/183392763-f005a96d-4a78-4b7b-9fd1-ba4961126d10.png)
 
-To enable the use of protontricks via the command line, open Konsole if it isn't open already, and run the following command to add an alias:
+To enable the use of protontricks via the command line, open a Konsole terminal and run the following command to add an alias:
 
 ```
 echo "alias protontricks='flatpak run com.github.Matoking.protontricks'" >> ~/.bashrc
@@ -113,10 +121,10 @@ sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/deck/G
 ```
 
 
-To add the ability to see dot files and folders inside the Proton prefix, open up the Protontricks gui for our Septimus instance (replace "Septimus" with the name of your Non-steam game entry, if you called it something else):
+To add the ability to see dot files and folders inside the Proton prefix, run the following command in a terminal (replace "Skyrim - Septimus" below if you called it something else):
 
 ```
-APPID=`protontricks -l | grep "Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks -c 'wine reg add "HKEY_CURRENT_USER\Software\Wine" /v ShowDotFiles /d Y' $APPID && reset
+APPID=`protontricks -l | grep "Skyrim - Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; protontricks -c 'wine reg add "HKEY_CURRENT_USER\Software\Wine" /v ShowDotFiles /d Y' $APPID && reset
 
 ```
 
@@ -133,7 +141,7 @@ Click play on this new entry "Skyrim - Septimus" (or whatever you renamed it to)
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in  Konsole terminal, run:
 
 ```
-sed -i "/download_directory/c\download_directory =" /home/deck/Games/Skyrim/Septimus/Septimus-WJ/ModOrganizer.ini
+sed -i "/download_directory/c\download_directory =" /home/deck/Games/Skyrim/Septimus/ModOrganizer.ini
 ```
 
 then re-run "Skyrim - Septimus" from Steam.
@@ -148,7 +156,7 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 ```
 
-If you installed vanilla Skyrim to an SD Card, then you will have to browse to the equivalent path in /run/media/mmcblk0p1, which will be mounted inside Proton as the E: Drive.
+If you installed vanilla Skyrim to an SD Card or a different Library location, then you will have to browse to that location, or the equivalent SD Card path in /run/media/mmcblk0p1, which will be mounted inside Proton as the E: Drive.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
 
@@ -162,7 +170,7 @@ You may also get a pop-up asking if you want to Register for handling nxm links,
 
 I usually just hit "Yes" and move on.
 
-Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
+Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusModifyExecutablesCog.png)
 
@@ -182,11 +190,11 @@ Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusModifyExecutables.png)
 
-If you installed vanilla Skyrim to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1.
+If you installed vanilla Skyrim to an SD Card, then you will have to replace with the above with the equivalent path in /run/media/mmcblk0p1.
 
 ---
 
-### Step 5 - Disable ENB
+### Step 5 - Disable ENB & Optional ReShade
 
 While ENB can work under Linux, it is likely going to badly impact performance on the Deck, so I would advise you to disable it. However, if you do want to, you can see my guide to do so [here](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/WIP---ENB-&-Reshade-(In-Progress...))
 
@@ -209,29 +217,10 @@ The easiest way to install what we need is to use ProtonTricks, which should be 
 Adding the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Skyrim - Septimus" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep -i "Skyrim - Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks $APPID xact xact_x64 vcrun2022 && reset
+APPID=`protontricks -l | grep -i "Skyrim - Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks $APPID xact xact_x64 d3dcompiler_47 vcrun2022 && reset
 ```
 
-Alternatively, **If you prefer to run this manually**, first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
-
-```
-protontricks -l | grep -i "Septimus"
-```
-
-Replace "Septimus" if you have renamed the Non-Steam Game added earlier. The output should look something like below, though your AppID will differ from mine:
-
-```
-Non-Steam shortcut: Skyrim - Septimus (3595949753)
-```
-
-With the AppID now known, install the required xact and xact_x64 packages into this Proton environment (use your own AppID from the command above):
-
-```
-protontricks 3595949753 xact xact_x64 vcrun2022
-```
-
-This may take a little time to complete, but just let it run the course. Your terminal may misbehave after running the protontricks/wine command - you can regain control by typing 'reset', even if you can't see the characters as you type.
-
+Alternatively, **If you prefer to run this manually**, see an alternative step-by-step method in the **Additional Notes** section below.
 
 ---
 
@@ -332,4 +321,28 @@ Check the box to agree, and then click install. It should complete quickly.
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
 
 When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
+
+### Install wine requirements manually (xact, xact_x64, d3dcompiler_47)
+
+first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
+
+```
+protontricks -l | grep -i "Septimus"
+```
+
+Replace "Septimus" if you have renamed the Non-Steam Game added earlier. The output should look something like below, though your AppID will differ from mine:
+
+```
+Non-Steam shortcut: Skyrim - Septimus (3595949753)
+```
+
+With the AppID now known, install the required xact and xact_x64 packages into this Proton environment (use your own AppID from the command above):
+
+```
+protontricks 3595949753 xact xact_x64 d3dcompiler_47 vcrun2022
+```
+
+This may take a little time to complete, but just let it run the course. Your terminal may misbehave after running the protontricks/wine command - you can regain control by typing 'reset', even if you can't see the characters as you type.
+
+
 
