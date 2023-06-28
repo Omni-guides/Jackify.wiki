@@ -224,7 +224,23 @@ Alternatively, **If you prefer to run this manually**, see an alternative step-b
 
 ---
 
-### Step 7 - Set Resolution
+### Step 7 - Install VCREDIST2022
+
+Next up is the requirement of vcredist2022. Unfortunately this isn't available directly through protontricks as per xact, so we will have to install it semi-manually. The following one-liner should do everything you need (replace "Septimus" with the name of your Non-steam game entry, if you called it something else):
+
+```
+APPID=`protontricks -l | grep "Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID ; reset
+```
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+
+Check the box to agree, and then click install. It should complete quickly.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+
+---
+
+### Step 8 - Set Resolution
 
 ** !! CONFIRM NEW METHOD !! **
 
@@ -242,7 +258,7 @@ Finally, click close and then Yes to accept the changes:
 
 ---
 
-### Step 8 - Optional but Recommended
+### Step 9 - Optional but Recommended
 
 Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
 
@@ -278,7 +294,7 @@ Enjoy!
 
 When a modlist releases an update, there are some additional considerations we have to take due to not being able to run Wabbajack directly on the modlist install directory on Linux. I've compiled some notes on how I handle modlists updates ** !! here !! **
 
-### Install VCREDIST2022 manually or when using Proton 7
+### Install VCREDIST2022 manually step-by-step
 
 Next up is the requirement of vcredist2022. Unfortunately this isn't available directly through protontricks as per xact, so we will have to install it semi-manually. The following one-liner should do everything you need (replace "Septimus" with the name of your Non-steam game entry, if you called it something else):
 
