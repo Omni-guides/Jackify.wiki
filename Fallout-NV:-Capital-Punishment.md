@@ -197,7 +197,7 @@ You may get a question about a read only configuration file, select the option t
 
 Some text will scroll by in the little terminal window that opened when you launched New Vegas from Steam, and all being well after a short wait, the game should launch:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-GameMenu.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-GameMenu2.png)
 
 ---
 
