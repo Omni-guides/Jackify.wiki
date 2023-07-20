@@ -24,15 +24,13 @@ Install both games on your Steam Deck and set the Proton compatibility to the la
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-ProtonCompatibility.png)
 
-Once complete, start Fallout New Vegas and from the Launcher set graphics options. You can set these how you want for performance, but I'd recommend setting to High instead of Very High, and increase the actor fade to the maximum. Once complete, load into the Main Menu of the game, and then exit.
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-LauncherGraphics.png)
+Next, start Fallout New Vegas and from the Launcher, click Play to load into the Main Menu of the game, and then exit. Do the same for Fallout 3.
 
 ---
 
 ### Step 2 - Install RockerBacon MO2 for Linux
 
-On Steam Deck, download the Rocker Bacon MO2 installer and extract it to it's own directory, e.g. /home/deck/Documents/RBMO2. The following one-liner will do that for you. If you wish to do this manually, you can get it from <here>.
+On Steam Deck, download the Rocker Bacon MO2 installer and extract it to it's own directory, e.g. /home/deck/Documents/RBMO2. The following one-liner will do that for you. If you wish to do this manually, you can get it from [here](https://github.com/rockerbacon/modorganizer2-linux-installer).
 
 ```
 mkdir /home/deck/Documents/RBMO2 ; wget https://github.com/rockerbacon/modorganizer2-linux-installer/releases/download/4.3.1/mo2installer-4.3.1.tar.gz -O /home/deck/Documents/RBMO2/mo2installer-4.3.1.tar.gz ; tar -xpzvf  /home/deck/Documents/RBMO2/mo2installer-4.3.1.tar.gz -C /home/deck/Documents/RBMO2
@@ -180,9 +178,22 @@ This tweaks a few settings, and caps the framerate to 40FPS, which you can then 
 
 ---
 
-### Step 8 - Click Play!
+### Step 8 - Click Play!.. Almost..
 
-With the executable paths set, it's finally time to click play!
+With the executable paths set, Change the Launch Option to be Fallout and set the desired Options.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-FOLauncher.png)
+
+You can set these how you want for performance, but I'd recommend setting to High instead of Very High, and increase the actor fade to the maximum. 
+
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-LauncherGraphics.png)
+
+Accept the Graphics options, and now it's finally time to play! Set the Launch option back to Tale of Two Wastelands, and click Play:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-TTWPlay.png)
+
+You may get a question about a read only configuration file, select the option to clear the read only flag.
 
 Some text will scroll by in the little terminal window that opened when you launched New Vegas from Steam, and all being well after a short wait, the game should launch:
 
