@@ -18,19 +18,19 @@ These steps will need to be carried out in Desktop mode, but once complete you w
 
 ---
 
-### Step 1 - Install both Fallout New Vegas and Fallout 3 
+### Step 1 - Install Fallout New Vegas
 
-Install both games on your Steam Deck and set the Proton compatibility to the latest Steam stable version, which as of now is 8.0-2. You can of course use alternative Proton versions such as ProtonGE, more on this in Step 9 at the end of the guide.
+Install Fallout New Vegas on your Steam Deck and set the Proton compatibility to the latest Steam stable version, which as of now is 8.0-3. You can of course use alternative Proton versions such as ProtonGE, more on this in Step 9 at the end of the guide.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-ProtonCompatibility.png)
 
-Next, start Fallout New Vegas and from the Launcher, click Play to load into the Main Menu of the game, and then exit. Do the same for Fallout 3.
+Next, start Fallout New Vegas and from the Launcher, click Play to load into the Main Menu of the game, and then exit.
 
 ---
 
 ### Step 2 - Install RockerBacon MO2 for Linux
 
-On Steam Deck, download the Rocker Bacon MO2 installer and extract it to it's own directory, e.g. /home/deck/Documents/RBMO2. The following one-liner will do that for you. If you wish to do this manually, you can get it from [here](https://github.com/rockerbacon/modorganizer2-linux-installer).
+On Steam Deck, download the RockerBacon MO2 installer and extract it to it's own directory, e.g. /home/deck/Documents/RBMO2. The following one-liner will do that for you. If you wish to do this manually, you can get it from [here](https://github.com/rockerbacon/modorganizer2-linux-installer).
 
 ```
 mkdir /home/deck/Documents/RBMO2 ; wget https://github.com/rockerbacon/modorganizer2-linux-installer/releases/download/4.3.1/mo2installer-4.3.1.tar.gz -O /home/deck/Documents/RBMO2/mo2installer-4.3.1.tar.gz ; tar -xpzvf  /home/deck/Documents/RBMO2/mo2installer-4.3.1.tar.gz -C /home/deck/Documents/RBMO2
@@ -44,7 +44,7 @@ Run the Rockerbacon ./install.sh script, and select Fallout New Vegas:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-RBInstall1.png)
 
-Accept that the Proton version setting is done (I have tested with and without setting Proton to 6.3-8 instead of 8.0-2 and it doesn't appear to make any difference):
+Accept that the Proton version setting is done (I have tested with and without setting Proton to 6.3-8 instead of 8.0-3 and it doesn't appear to make any difference):
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-RBInstall2.png)
 
@@ -52,7 +52,7 @@ Then enter the path you want to store the modlist. I chose to store the list in 
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-RBInstall3.png)
 
-Click Ok, it willthen ask if you want to create the directory:
+Click Ok, it will then ask if you want to create the directory:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-RBInstall4.png)
 
@@ -118,7 +118,7 @@ Finally, once MO2 has loaded, ensure that it lists mods in the left hand of the 
 
 ### Step 5 - Profile, Managed Game and Executable Paths
 
-Change profile to your preferred CapitalPunishment profile if it's not already seleted, I just stuck with the "High" profile.
+Change profile to your preferred CapitalPunishment profile if it's not already selected, I just stuck with the "High" profile.
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-MO2ProfileSelect.png)
 
@@ -146,7 +146,7 @@ Once MO2 restarts, click the cog icon:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-CogIcon.png)
 
-Edit the executable paths for NVSE, Tale of Two Wastelands and Fallout Launcher to be the respective paths in /home/deck/Games/Fallout/apitalPunishment/modorganizer2/Stock Game. E.g for NVSE, click the browse button/three dots next to the Binary path:
+Edit the executable paths for NVSE, Tale of Two Wastelands and Fallout Launcher to be the respective paths in /home/deck/Games/Fallout/CapitalPunishment/modorganizer2/Stock Game. E.g for NVSE, click the browse button/three dots next to the Binary path:
 
 ![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-ExecutableThreeDots.png)
 
@@ -197,7 +197,7 @@ You may get a question about a read only configuration file, select the option t
 
 Some text will scroll by in the little terminal window that opened when you launched New Vegas from Steam, and all being well after a short wait, the game should launch:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-GameMenu2.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/FNV-GameMenu.png)
 
 ---
 
