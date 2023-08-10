@@ -329,11 +329,11 @@ Finally, click save at the bottom of this window, and then close the window with
 
 Welcome to Paradise also uses the mod "High FPS Physics Fix", and includes a small ini file for configuration. On Steam deck, not editing this can result in the game being slightly off-screen, so we need to set Fullscreen to true. Filter for "High FPS" in MO2, and then double click the mod entry for "High FPS Physics Fix - WTP Settings":
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_Fullscreen_HighFPSPhysics.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_FullScreen_HighFPSPhysics.png)
 
 On the window that pops up, click the "INI Files" tab, click the only entry listed under INI Files on the left, and then edit the entry for 'Fullscreen' on the right hand side:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_HighFPSPhysics.png)
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP-HighFPSPhysics.png)
 
 ---
 
