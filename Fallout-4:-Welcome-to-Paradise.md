@@ -327,9 +327,23 @@ Click the fallout4prefes.ini tab, and scroll down until you see entries for "iSi
 
 Finally, click save at the bottom of this window, and then close the window with the X in the top right.
 
+Welcome to Paradise also uses the mod "High FPS Physics Fix", and includes a small ini file for configuration. On Steam deck, not editing this can result in the game being slightly off-screen, so we need to set Fullscreen to true. Filter for "High FPS" in MO2, and then double click the mod entry for "High FPS Physics Fix - WTP Settings":
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_Fullscreen_HighFPSPhysics.png)
+
+On the window that pops up, click the "INI Files" tab, click the only entry listed under INI Files on the left, and then edit the entry for 'Fullscreen' on the right hand side:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_HighFPSPhysics.png)
+
 ---
 
-### Step 9 - Optional but Recommended
+### Step 9 - Disable MCM Booster
+
+The MCM Booster mod causes a full game crash when entering MCM via the in-game menu. Given that this is just there to try and speed up the loading of MCM menus, it should be safe to delete without impacting gameplay. Search for it in MO2, and then simply uncheck the box:
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WelcomeToParadise/FO4WTP_DisableMCMBooster.png)
+
+### Step 10 - Optional but Recommended
 
 Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
 
