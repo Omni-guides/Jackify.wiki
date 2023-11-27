@@ -1,12 +1,10 @@
-![IMAGE Keizaal Banner](https://staticdelivery.nexusmods.com/mods/1704/images/68997/68997-1654173890-1501419924.png)
+![IMAGE Keizaal Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/keizaal_banner.png)
 
-[Keizaal](https://keizaal.github.io/Keizaal/) is a simple modlist that seeks to enhance and expand on Skyrim without compromising Bethesda’s original vision that we all fell in love with back in 2011._
+[Keizaal](https://keizaal.github.io/Keizaal/) _is a simple modlist that seeks to enhance and expand on Skyrim without compromising Bethesda’s original vision that we all fell in love with back in 2011._
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
 ## Instructions
-
-** This guide is a WORK IN PROGRESS and as it stands is missing most images. I'll hopefully finish it soon.**
 
 **The following has been tested on Keizaal v7.1.0**
 
@@ -171,7 +169,7 @@ I usually just hit "Yes" and move on with my life.
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
 
-![IMAGE MO2ExecutableCog](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2ExecutablesCog.png)
+![IMAGE MO2ExecutableCog](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-MO2ExecutablesCog.png)
 
 For the Keizaal executable, we need to point MO2 at a file that may not actually exist yet (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
  
@@ -184,6 +182,8 @@ Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition\skse64_l
 ![IMAGE MO2Executables](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-MO2Executables.png)
 
 If you installed vanilla Skyrim to an SD Card, then you will have to replace with the above with the equivalent path in /run/media/mmcblk0p1.
+
+With Keizaal for some reason, I also had to go into the executable entry for both SSEEdit and zEdit, and uncheck the box for "Create files in mod instead of overwrite (*)". I wont be running either of these two applications from Linux/SteamDeck, so it should be fine.
 
 ---
 
@@ -241,9 +241,11 @@ At last!
 
 If you've read this far, then well done! I'd very much appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
 
-With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. Once it had loaded though, performance was as expected in the menus.
+With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. Once it had loaded though, performance was as expected in the menus. For some reason I haven't yet got to the bottom of, first launch with Community Shaders enabled will initially show the "Compiling Shaders" message:
 
-On Steam Deck, I limit FPS and Refresh rate to 40, and it does a pretty good job of maintaining that. If you want absolutely no fluctuations at all, you'd likely have to lock to 30fps, but I find sticking it at 40Hz/FPS, and then turning off the FPS counter lets me just get on with the game, feeling fluid enough that I don't think about the FPS any more.
+![IMAGE CompilingShaders](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-CompilingShaders.png)
+
+However, the game would crash to desktop upon completion of that. For me, loading the game a second time (and every time thereafter) completed successfully... I'll keep investigating this one.
 
 As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so save often, and maybe even make backups of your save-games, just in case ;)
 
@@ -253,7 +255,7 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![IMAGE KeizaalMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-GameMainMenu.png)
+![IMAGE KeizaalMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-GameMenuLoading.png)
 
 
 
