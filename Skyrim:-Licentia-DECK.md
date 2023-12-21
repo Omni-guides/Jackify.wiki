@@ -65,15 +65,19 @@ sudo chmod -R 755 /run/media/mmcblk0p1/Games/Skyrim/Licentia
 The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library". The latest version of Steam should use the regular File Browser from your system, older versions of Steam had a built-in file browser.
 
 
-![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-AddNonSteamGame.png)
+![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Shared/Shared-AddNonSteamGame.png)
 
 Click Browse:
 
-![IMAGE BrowseNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-BrowseNonSteamGame.png)
+![IMAGE BrowseNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Shared/Shared-BrowseNonSteamGame.png)
 
 Browse to the path of your modlist. e.g. /home/deck/Games/Skyrim/Licentia, select ModOrganizer.exe, and click Open.
 
-![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-AddMO2NonSteamGame.png)
+![IMAGE SearchNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-SearchNonSteamGame)
+
+Ensure ModOrganizer2.exe is present and ticked, and then click Add Selected Program.
+
+![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Shared/Shared-AddMO2NonSteamGame.png)
 
 Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Licentia":
 
@@ -81,7 +85,7 @@ Once added, edit the properties of the new ModOrganizer.exe entry. You can give 
 
 Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I use Proton 8.0-3 which was the latest stable Proton version provided by Valve at time of writing..
 
-![IMAGE ProtonNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-ProtonNonSteamGame.png)
+![IMAGE ProtonNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Shared/Shared-ProtonNonSteamGame.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the ModOrganizer.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -210,11 +214,11 @@ APPID=`protontricks -l | grep -i "Licentia" | awk {'print $NF'} | sed 's:^.\(.*\
 
 Next, we should set the resolution so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. To do this in MO2, we can open the INI Editor:
 
-![IMAGE IniEditor](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/LegendsOfTheFrost/Frost_INIEditor.png)
+![IMAGE IniEditor](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-SSEDisplayTweaks.png)
 
 Select the "skyrimprefs.ini" tab, and then edit in the lower pane for your desired resolution:
 
-![IMAGE SetResolution](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/LegendsOfTheFrost/Frost_SetResolution.png)
+![IMAGE SetResolution](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-SetResolution.png)
 
 Finally, click the Save button and close the window to accept the changes
 
@@ -246,7 +250,7 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![IMAGE LicentiaMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-GameMenuLoading.png)
+![IMAGE LicentiaMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-Menu.png)
 
 
 
