@@ -4,7 +4,7 @@ _Althro's Visual Overhaul ([AVO](https://github.com/Althro/AVO) ) is designed as
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-**UPDATE IN PROGRESS** - I am in the process of updating this guide, please stand by for accurate screenshots etc.
+As it stands, I DO NOT RECOMMEND AVO 8 ON STEAM DECK, it's just too heavy and will average around 20fps. I'm still trying to see if there are any relatively easy tweaks that could be done to get this playable. This guide will focus on running AVO on a Linux system, rather than the Steam Deck. I will keep this guide online for anyone that wishes to try and tweak things into a performant situation on deck - maybe we can work together!
 
 ## Instructions
 
