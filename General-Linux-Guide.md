@@ -1,222 +1,294 @@
-If you're looking to run a modlist on a general Linux system and not a SteamDeck, these steps should hopefully get you up and running. The steps for your specific distro may vary slightly, but should be largely the same. I have tested these steps on Arch (Garuda Linux) and Fedora 36.
+![IMAGE General Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/General-Banner.png)
+
+This guide is designed to be a generic Wabbajack-list-on-Linux guide. While I use AVO as the example here, the same steps should apply to other lists, too. There may be a few different steps needed for some lists, but this should at least be a good start. Feel free to get in touch with me on the below linked Discord if the below steps do not work for the modlist you are trying to run.
+
+_Althro's Visual Overhaul ([AVO](https://github.com/Althro/AVO) ) is designed as a "true to vanilla list" to build your own list upon. It has been installed over 12 thousand times and garnered a reputation for being incredibly stable and is, as the quote says, "the best way to make your own list."_
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+
+As it stands, I **DO NOT RECOMMEND AVO 8 ON STEAM DECK**, it's just too heavy and will average around 20fps. I'm still trying to see if there are any relatively easy tweaks that could be done to get this playable. This guide will focus on running AVO on a Linux system, rather than the Steam Deck.
+
+## Instructions
+
+**The following has been tested on AVO v8**
+
+This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Linux system. The official AVO entry from Wabbajack will not run on Linux - this is due to the version of MO2 used (2.5.0) which is not yet functional via Proton. Instead, Althro has provided me with an alternative .wabbajack file for a Linux-specific build using a compatible version of MO2. You can find this .wabbajack file < < HERE > >, and download the list using the "Install from File" option in Wabbajack.
+
+For AVO, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content. I also assume that you have sudo access for your Linux user.
+
+AVO only supports Skyrim AE, Anniversary Edition is **not optional**.
+
+The steps below may seem wordy and plentiful, but they can be carried out relatively quickly - I just wanted to give context and description to each step.
 
 ---
 
-## Step 1 - Create the directory
+### Step 1 - Create the directory
 
-Once Wabbajack has successfully completed the download and installation of the modlist on your Windows system, create a new directory on the Linux system to house the required files:
+Once Wabbajack has successfully completed the download and installation of the Modlist on your Windows system, create a new directory on Linux to house the required files. Open up a terminal/Konsole and run:
 
+Create Directory:
 ```
-mkdir -p /home/omni/Games/Skyrim/Journey
+mkdir -p /home/omni/Games/Skyrim/AVO
 ```
 
-Copy the modlist directory from Windows into this newly created directory. There are many ways to do this - I chose rsync over ssh to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods if you are unsure.
+Technically you can use any path or naming convention you like, but for simplicity of following this guide it may be best just to copy the paths I use. **I recommend not including any spaces in the Directory Name** - it does not seem to play well with the Proton/MO2 combination, even with the spaces being escaped, for whatever reason..
 
-I copied the modlist directory to /home/omni/Games/Skyrim/Journey/Journey-WJ - the reason for this structure should hopefully become clear as we go through the steps, but it helps if you want to have multiple modlists installed at the same time.
+Copy the Modlist Install directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Linux system, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist Install directory contents from Windows to the newly created directory on the Linux filesystem, /home/omni/Games/Skyrim/AVO/
 
 Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user.
 
-Change the owner of the directory:
+Change the owner and permissions of the directory :
 ```
-sudo chown -R omni:omni /home/omni/Games/Skyrim/Journey/Journey-WJ
+sudo chown -R omni:omni /home/omni/Games/Skyrim/AVO
 ```
-
-and then change the permissions of the directory:
 ```
-sudo chmod -R 755 /home/omni/Games/Skyrim/Journey/Journey-WJ
+sudo chmod -R 755 /home/omni/Games/Skyrim/AVO
 ```
 
 ---
 
-## Step 2 - Disable ENB
+### Step 2 - Add ModOrganizer.exe as a Non-Steam Game
 
-While ENB will work under Linux, it is outside the scope of this guide. You can visit [the ENB Website](http://enbdev.com/download_mod_tesskyrimse.htm) to download the latest version of ENB, which will include a 'LinuxVersion' folder inside the zip file you download. It contains a replacement d3d11.dll file to use under Linux. However, for the purposes of this guide, I still suggest you disable ENB until you are happy with the stability of the modlist under Linux. 
+The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library". The latest version of Steam should use the regular File Browser from your system, older versions of Steam had a built-in file browser.
 
-Depending on the Modlist you are trying to run, the method for disabling ENB will differ. To disable ENB for Journey, for example, we just need to rename the d3d11.dll file in the ModList directory:
+![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png)
 
-```
-mv /home/omni/Games/Skyrim/Journey/Journey-WJ/Stock\ Game/d3d11.dll /home/omni/Games/Skyrim/Journey/Journey-WJ/Stock\ Game/d3d11.dll.orig
-```
+Click Browse:
 
-For other modlists, such as Septimus 4, you may need to disable the ENB - Binaries mod in MO2. See the SteamDeck instructions for that modlist for  more information.
+![IMAGE BrowseNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png)
 
----
+Browse to the path of your modlist. e.g. /home/omni/Games/Skyrim/AVO, select ModOrganizer.exe, and click Open.
 
-## Step 3 - Steam Redirector
+![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-AddMO2NonSteamGame.png)
 
-Next we need a nifty little program called steam-redirector. Information about this program can be found on the same github page as the more general [Linux Mod Organizer 2 installation](https://github.com/rockerbacon/modorganizer2-linux-installer). You can download a version I have pre-compiled from here (tested on Arch or Fedora) using one of the commands below. If you prefer, you can choose to build from source yourself following the instructions provided on the [steam-redirector](https://github.com/rockerbacon/modorganizer2-linux-installer/tree/master/steam-redirector) github page.
+Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Program.
 
-To download the version I have pre-built, run the following commands in a terminal:
+![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-AddSelectedPrograms.png)
 
-```
-wget https://github.com/Omni-guides/Wabbajack_Modlist-Linux/raw/main/mo-redirect.exe -O /home/omni/Games/Skyrim/Journey/mo-redirect.exe
-```
+Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - AVO":
 
-This mo-redirect.exe application basically points to the real location of your modlist's ModOrganizer.exe and nxmhandler.exe. It does this based on the contents of two files that have to live inside a specific directory called modorganizer2. This directory has to exist in the same directory level mo-redirect.exe lives. So, we need to create a directory, and then create the two files mo-redirect.exe is expecting.
+![IMAGE PropertiesNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-PropertiesNonSteamGame.png)
 
-Run the following command in a terminal window:
+Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I use Proton 8.0-4 which was the latest stable Proton version provided by Valve at time of writing..
 
-```
-mkdir /home/omni/Games/Skyrim/Journey/modorganizer2
-```
-
-Next create the two required files, firstly ModOrganizer.exe:
-
-```
-echo "/home/omni/Games/Skyrim/Journey/Journey-WJ/ModOrganizer.exe" > /home/omni/Games/Skyrim/Journey/modorganizer2/instance_path.txt
-```
-
-and then nxmhandler.exe:
-
-```
-echo "/home/omni/Games/Skyrim/Journey/Journey-WJ/nxmhandler.exe" > /home/omni/Games/Skyrim/Journey/modorganizer2/instance_download_path.txt
-```
-
-At this stage, the /home/omni/Games/Skyrim/Journey directory should contain the following two directories and one .exe file:
-
-```
-modorganizer2  mo-redirect.exe  Journey-WJ
-```
-
-with the modorganizer2 directory containing the two created files:
-
-```
-instance_path.txt
-instance_download_path.txt
-```
+![IMAGE ProtonNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtonNonSteamGame.png)
 
 ---
 
-## Step 4 - Add the redirector as a Non-Steam Game
+### Step 3 - Install Protontricks
 
-The next step is to add mo-redirect.exe to Steam as a non-steam game. Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name, I used "Skyrim - Journey",  and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-4 which was the latest stable Proton version at time of writing.
+If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak, and is likely also available from your distribution's package manager. Personally I use the version from flatpak/Discover Store:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SteamCompatibilityProton.png)
+![IMAGE Protontricks1](https://user-images.githubusercontent.com/110171124/183392721-f4ed554a-8bb7-4cc2-a4b9-29c56b8b5a39.png)
 
----
+![IMAGE Protontricks2](https://user-images.githubusercontent.com/110171124/183392763-f005a96d-4a78-4b7b-9fd1-ba4961126d10.png)
 
-## Step 5 - Start and Configure ModOrganizer2
-
-Click play on this new entry, "Skyrim - Journey" (or whatever you renamed it to) in Steam, and all being well a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/Septimus4/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-4 (or whatever the latest Steam-supplied stable version is), and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/LinuxMORedirectTerminal.png)
-
-Depending on the path on Windows that you copied the ModList files from, you may see an error pop-up about yout account lacking permission:
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/MO2DownloadsError.png)
-
-To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
-
-```
-sed -i "/download_directory*=/c\download_directory =" /home/deck/data/Games/Skyrim/Dragonborn/Dragonborn-WJ/ModOrganizer.ini
-```
-
-Rerun "Skyrim - Journey" from Steam, and another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the ModList directory (inclusive of the built-in MO2) from Windows, so the path has changed:
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/JourneyPortableError.png)
-
-To fix this, we need to point MO2 to our new location. Click OK, and then Browse:
-
-![image](https://user-images.githubusercontent.com/110171124/185071655-30f8fe66-d83d-48d0-acf5-398951d0001e.png)
-
-A GUI file browser will appear, and we need to expand the directories path to reveal the 'Stock Game' directory:
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/JourneyStockGame.png)
-
-With that done, the custom modlist splashscreen for MO2 should appear, followed by ModOrganizer2 itself. 
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/JourneySplash.png)
-
-You may also get a pop-up asking if you want to Register for handling nxm links, like so:
-
-![image](https://user-images.githubusercontent.com/110171124/185072115-97215185-7237-4973-9674-5281a7daf305.png)
-
-I usually just hit "No, don't ask again" as I wont be downloading any new mods via this version of MO2.
-
-Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executables. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some modlists that use custom icon sets):
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/JourneyExecutableTools.png)
-
-With the example ModList of Journey, the executable that needs edited is simply called 'Journey'. This will be different depending on the ModList you have chosen. Change the "Binary" and "Start In" locations to point to the 'Stock Game' directory inside your Journey-WJ directory. Due to running this through proton, it will be referenced by being the Z: drive location. So for example, the Journey entry should have a 'Binary' path of "Z:\home\omni\Games\Skyrim\Journey\Journey-WJ\Stock Game\skse64_loader.exe" and a 'Start In' path of "Z:\home\omni\Games\Skyrim\Journey\Journey-WJ\Stock Game". You can use the three dots beside the "Binary" and "Start In" entries to manually locate via GUI.
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/JourneyExecutablePaths.png)
-
----
-
-## Step 6 - Required Fixes
-
-Now on to required fixes. The following have been required for each of the modlists I have managed to get running. There is an issue with missing NPC Voices -  apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton, without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Skyrim - Journey" (mo-redirect.exe) entry. The easiest way to accomplish this is to use ProtonTricks. If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak, or perhaps via your chosen distro's package manager:
-
-![image](https://user-images.githubusercontent.com/110171124/183392721-f4ed554a-8bb7-4cc2-a4b9-29c56b8b5a39.png)
-
-![image](https://user-images.githubusercontent.com/110171124/183392763-f005a96d-4a78-4b7b-9fd1-ba4961126d10.png)
-
-If using the Flatpak version, you may need to manually enable the use of protontricks via the command line. Open a terminal and run the following command to add an alias:
+To enable the use of protontricks via the command line, open a Konsole terminal and run the following command to add an alias(If you use a shell other than bash, you will have to adapt the following for your own login script location):
 
 ```
 echo "alias protontricks='flatpak run com.github.Matoking.protontricks'" >> ~/.bashrc
 ```
 
-then close and reopen the terminal, or start a new session. We can now invoke protontricks from the command line.
-
-Adding the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. First, find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run the following one-liner, or look below for individual steps, if you prefer:
+then close and reopen your terminal/Konsole. We can now invoke protontricks from the command line. Next, we need to allow protontricks access to the filesystem location (adjust as needed if you used a different path):
 
 ```
-APPID=`protontricks -l | grep "Journey" | awk {'print $6'} | sed 's:^.\(.*\).$:\1:'` ; echo $APPID ; protontricks $APPID xact xact_x64
+sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/omni/Games
 ```
 
-If you prefer to run each step manually, then run:
+That should be protontricks installed and ready to use later in the guide.
+
+
+---
+
+### Step 4 - Start and Configure ModOrganizer2
+
+Click play on this new entry "Skyrim - AVO" (or whatever you renamed it to) in Steam - Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
+
+
+![IMAGE MO2DownloadsError](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/MO2DownloadsError.png)
+
+To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in  Konsole terminal, run:
 
 ```
-protontricks -l | grep mo-redirect
+sed -i "/download_directory/c\download_directory =" /home/omni/Games/Skyrim/AVO/ModOrganizer.ini
 ```
 
-Replace mo-redirect if you have renamed the Non-Steam Game added earlier. The output should look something like below, though your AppID will differ from mine:
+then re-run "Skyrim - AVO" from Steam.
+
+Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
+
+![IMAGE MO2PortableError](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2PortableError.png)
+
+To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
 ```
-Non-Steam shortcut: mo-redirect.exe (3595949753)
+Z:\home\omni\Games\Skyrim\AVO\Game Root
+```
+
+![IMAGE BrowseLocalBlur](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-BrowseLocalBlur.png)
+
+The splash screen for AVO should hopefully now appear:
+
+![IMAGE MO2Splash](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-MO2Splash.png)
+
+You may also get a pop-up asking if you want to Register for handling nxm links, like so:
+
+
+![IMAGE HandleNXMLinks](https://user-images.githubusercontent.com/110171124/185072115-97215185-7237-4973-9674-5281a7daf305.png)
+
+I usually just hit "Yes" and move on with my life.
+
+Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
+
+
+![IMAGE MO2ExecutableCog](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-MO2ExecutablesCog.png)
+
+For the AVO executable, we need to point MO2 at a file that may not actually exist yet (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
+ 
+The path you need for the AVO application will be:
+
+```
+Z:\home\omni\Games\AVO\mods\Skyrim Script Extender\Root\skse64_loader.exe
+```
+
+![IMAGE MO2Executables](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-MO2Executables.png)
+
+---
+
+### Step 5 - Install Required Wine Additions
+
+There is an issue with missing NPC Voices - apparently this is an issue with Proton, so it may ultimately be resolved in time with a newer version of Proton without needing these steps. For now though, we need to install xact and xact_x64 to the Wine/Proton environment Steam created for our "Skyrim - AVO" entry, and a few others for the use of Community Shaders. AVO also requires Microsoft Visual C++ Redistributable 2022 for some of it's mods. 
+
+The easiest way to install what we need is to use ProtonTricks, which should be installed already from Step 3 earlier in this guide. 
+
+Adding the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Skyrim - AVO" with the name of your Non-steam game entry, if you called it something else):
+
+```
+APPID=`protontricks -l | grep -i "Skyrim - AVO" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks --no-bwrap $APPID xact xact_x64
+```
+
+Alternatively, **If you prefer to run this manually**, see an alternative step-by-step method in the **Additional Notes** section below.
+
+---
+
+### Step 6 - Install VCREDIST2022
+
+Next up is the requirement of vcredist2022. Unfortunately this isn't available directly through protontricks as per xact, so we will have to install it semi-manually. The following one-liner should do everything you need (replace "AVO" with the name of your Non-steam game entry, if you called it something else):
+
+```
+APPID=`protontricks -l | grep -i "Skyrim - AVO" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe /Q' $APPID
+```
+
+---
+
+### Step 7 - Set Resolution
+
+Next, we should set the resolution to match your monitor resolution. To do this in MO2, filter for the entry for "SSE Display Tweaks", and double-click it:
+
+![IMAGE IniEditor](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-SSEDisplayTweaks.png)
+
+Switch to the INI Tab, highlight the INI File on the left, and then scroll down until you see the line that reads "#Resolution=1920x1080". Remove the # at the start of the line, and then set the resolution to be what you need:
+
+![IMAGE SetResolution](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-SetResolution.png)
+
+Finally, click the Close button and select "Yes" to save the changes.
+
+---
+
+### Conclusion
+
+At last!
+
+If you've read this far, then well done! I'd very much appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
+
+With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. Once it had loaded though, performance was as expected once you're in the menus.
+
+![IMAGE SetResolution](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-MO2Play.png)
+
+As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so save often, and maybe even make backups of your save-games, just in case ;)
+
+If you need help with any of the above, or better yet have another fix, tweak or workaround to help get these Modlists running on Linux, then please do stop by the #unofficial-linux-help channel on the Wabbajack Discord, I should be around so just @ me (@omni) on there!
+
+Enjoy!
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+
+![IMAGE AVOMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-Menu.png)
+
+
+
+
+---
+
+
+
+
+## Additional Notes
+
+
+
+### Install VCREDIST2022 manually step-by-step
+
+Next up is the requirement of vcredist2022. Unfortunately this isn't available directly through protontricks as per xact, so we will have to install it semi-manually. The following one-liner should do everything you need (replace "AVO" with the name of your Non-steam game entry, if you called it something else):
+
+```
+APPID=`protontricks -l | grep -i "Skyrim - AVO" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
+```
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+
+Check the box to agree, and then click install. It should complete quickly.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+
+Alternatively, **If you prefer to run this manually**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
+
+```
+wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O /home/omni/.local/share/Steam/steamapps/compatdata/3595949753/pfx/drives/c/vc_redist.x64.exe
+```
+
+Then we can enter the shell of our Proton environment:
+
+```
+protontricks 3595949753 shell
+```
+
+If successful, it should display a little C: prompt in your terminal window. Your terminal may misbehave after running the wine command - you can regain control by typing 'reset', even if you can't see the characters as you type.
+
+Finally, run the installer:
+
+```
+wine vc_redist.x64.exe
+```
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4WineShell.png)
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+
+Check the box to agree, and then click install. It should complete quickly.
+
+![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+
+When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
+
+### Install wine requirements manually (xact, xact_x64, d3dcompiler_47)
+
+first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
+
+```
+protontricks -l | grep -i "Skyrim - AVO"
+```
+
+Replace "Sovgarde" if you have renamed the Non-Steam Game added earlier. The output should look something like below, though your AppID will differ from mine:
+
+```
+Non-Steam shortcut: Skyrim - AVO (3595949753)
 ```
 
 With the AppID now known, install the required xact and xact_x64 packages into this Proton environment (use your own AppID from the command above):
 
 ```
-protontricks 3595949753 xact xact_x64
+protontricks 3595949753 xact xact_x64 d3dcompiler_47 vcrun2022
 ```
 
-This may take a little time to complete, but just let it run the course.
-
----
-
-## Step 7 - Modlist Specific Steps - Journey
-
-At this stage, the steps required may differ depending on the modlist you have chosen, and the mods that the modlist includes. S
-
----
-
----
-
-## Modlist-specific Steps
-
-This section deals with tweaks and fixes for specific ModLists that have been found so far. 
-
-With the above NPC Voice fix in place, I didn't need to carry out any more steps for Journey. It 'just worked' \o/
-
----
-
-## Conclusion
-
-At last!
-
-If you've read this far, then well done! I'd appreciate a Star for this guide if you found it useful, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
-
-With NPC Voices fixed, we should now be ready! Click the Play button in Mod Organizer, and wait. This took quite a bit of time on my laptop. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my laptop a full 2 minutes for the Skyrim window to appear, and then another 30-40 seconds for the main menu choices to appear. Thankfully once it had fully loaded, performance was good in the menus, and in-game performance will depend on your system specs and modlist chosen. 
-
-Once you have started a new game, please follow any additional steps that the wiki for your chosen modlist asks you to carry out in terms of mod configuration from inside the game.
-
-As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so, save often, and maybe even make backups of your save-games, just in case ;) 
-
-If you need help with any of the above, or better yet have another fix, tweak or workaround to help get these modlists running on Linux, then please do stop by the channel on the Wabbajack Discord, I should be around so just @ me (@omni).
-
-Enjoy!
-
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4-GoodLuck.png)
+This may take a little time to complete, but just let it run the course. Your terminal may misbehave after running the protontricks/wine command - you can regain control by typing 'reset', even if you can't see the characters as you type.
