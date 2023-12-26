@@ -161,7 +161,6 @@ The splash screen for AVO should hopefully now appear:
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
-
 ![IMAGE HandleNXMLinks](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2RegisterNXMLinks.png)
 
 I usually just hit "Yes" and move on with my life.
@@ -225,7 +224,7 @@ Finally, click the Close button and select "Yes" to save the changes.
 
 ---
 
-### Step 9 - Optional but Recommended
+### Step 8 - Optional but Recommended
 
 Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
 
