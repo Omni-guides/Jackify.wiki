@@ -189,7 +189,7 @@ The easiest way to install what we need is to use ProtonTricks, which should be 
 Adding the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Skyrim - LegendsOfTheFrost" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep -i "Skyrim - Legends ofthe Frost" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks --no-bwrap $APPID xact xact_x64
+APPID=`protontricks -l | grep -i "Skyrim - Legends of the Frost" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks --no-bwrap $APPID xact xact_x64
 ```
 
 Alternatively, **If you prefer to run this manually**, see an alternative step-by-step method in the **Additional Notes** section below.
