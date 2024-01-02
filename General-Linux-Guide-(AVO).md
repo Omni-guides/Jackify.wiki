@@ -12,7 +12,7 @@ As it stands, I **DO NOT RECOMMEND AVO 8 ON STEAM DECK**, it's just too heavy an
 
 **The following has been tested on AVO v8**
 
-This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Linux system. The official AVO entry from Wabbajack will not run on Linux - this is due to the version of MO2 used (2.5.0) which is not yet functional via Proton. Instead, Althro has provided me with an alternative .wabbajack file for a Linux-specific build using a compatible version of MO2. You can find this .wabbajack file < < HERE > >, and download the list using the "Install from File" option in Wabbajack.
+This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Linux system. The official AVO entry from Wabbajack will not run on Linux - this is due to the version of MO2 used (2.5.0) which is not yet functional via Proton. Instead, Althro has provided me with an alternative .wabbajack file for a Linux-specific build using a compatible version of MO2. You can find this .wabbajack file [HERE](https://www.nexusmods.com/skyrimspecialedition/mods/108310/), and download the list using the "Install from File" option in Wabbajack.
 
 For AVO, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content. I also assume that you have sudo access for your Linux user.
 
