@@ -145,7 +145,7 @@ For the AVO executable, we need to point MO2 at a file that may not actually exi
 The path you need for the AVO application will be:
 
 ```
-Z:\home\omni\Games\AVO\mods\Skyrim Script Extender\Root\skse64_loader.exe
+Z:\home\omni\Games\Skyrim\AVO\mods\Skyrim Script Extender\Root\skse64_loader.exe
 ```
 
 ![IMAGE MO2Executables](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/GeneralAVO-MO2Executables.png)
