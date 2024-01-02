@@ -231,7 +231,7 @@ Finally, click the Close button and select "Yes" to save the changes.
 
 ---
 
-### Step 9 - Optional but Recommended
+### Step 8 - Optional but Recommended
 
 Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
 
