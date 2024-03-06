@@ -203,7 +203,7 @@ Switch to the INI Tab, highlight the INI File on the left, and then scroll down 
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/LivingSkyrim4/LivingSkyrim4-SetResolution.png" width="600">
 
-Finally, click the Close button and select "Yes" to save the changes. Optionally, you can also set an FPS limit by editing the MaximumFramerate line, e.g "MaximumFramerate = 60", or whatever your target FPS is.
+Finally, click the Close button and select "Yes" to save the changes. Optionally, you can also set an FPS limit by editing the FramerateLimit line, e.g "FramerateLimit = 60", or whatever your target FPS is.
 
 
 ---
