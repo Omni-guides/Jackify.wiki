@@ -4,11 +4,27 @@ DISCLAIMER - I am not affiliated with the Wabbajack group in any way, just a gam
 
 ## Introduction
 
-While the script is still in an alpha state, I've done my best to try and capture as many eventualities as I can - but there will always be some that slip through the net. Some Linux distro's keep things in different locations, have slight variations on command syntax, and so on, but I've done what I can to allow this to be as compatible as possible. I have mostly tested this on my Nobara (Fedora) system and Steam Deck, though technically it should work on any distro, keeping in mind the above potential for variations.
+Although the script is still in an alpha state, I've done my best to try and capture as many eventualities as I can - but there will always be some that slip through the net. Some Linux distro's keep things in different locations, have slight variations on command syntax, and so on, but I've done what I can to allow this to be as compatible as possible. I have mostly tested this on my Nobara (Fedora) system and Steam Deck, though technically it should work on any distro, keeping in mind the above potential for variations.
 
-Only Skyrim Special Edition and Fallout 4 are supported at this time - the older games are much harder to get running at the best of times, and would be even harder to automate, but who knows in future..
+Only Skyrim Special Edition and Fallout 4 are supported at this time - the older games are much harder to get running at the best of times, and would be even harder to automate, but who knows in future.. I've tested and had success with the following Modlists, but my aim is to make the script work with any Modlist.
 
-For best results, the script expects a newly installed and unchanged modlist directory from Wabbajack, and a newly created but untouched Non-Steam Game Entry in steam, as per the steps below.
+| Skyrim  | Fallout 4 |
+| ------------- | ------------- |
+|  Anvil  |  Welcome to Paradise  |
+|  Licentia DECK  |  Life in the Ruins  |
+|  Eldryn  |  Fusion  |
+|  Keizaal  |  Anomaly  |
+|  Living Skyrim 4  |  |
+|  Nordic Souls  |  |
+|  Legends of the Frost  |  |
+|  The Phoenix Flavour  |  |
+|  Lost Legacy  |  |
+|  Morning Star  |  |
+|  Fahluaan  |  |
+|  Winds of the North  |  |
+
+
+For best results, the script expects a newly installed and unchanged modlist directory from Wabbajack, and a newly created but untouched Non-Steam Game Entry in steam, as per the steps below. I'm aiming so that it doesn't matter the path to your modlist, but it's hard to capture all possibilities, so I'd recommend storing the Modlist Install directory in, for example, /home/USER/Games/Skyrim/Anvil.
 
 For a list of what the Automation Script does and doesn't do, please see the [Additional Notes](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/_new#additional-notes) at the end of this page.
 
