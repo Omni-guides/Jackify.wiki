@@ -8,6 +8,20 @@ _Core is a visual overhaul with an emphasis on "less is more" and improving what
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
+---
+
+
+## Automated Configuration
+
+While this guide contains the step by step process to get the modlist up and running, Anvil has been tested against my automation script successfully.
+
+If you wish to carry out the steps manually because you want to learn the process, or simply enjoy tinkering, then absolutely feel free to follow the below steps. Otherwise, you can find the Automation Script and instructions for use here - [Using the Omni-Guides Automation Script](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Using-the-omni%E2%80%90guides.sh-Automation-Script).
+
+
+---
+
+
+
 ## Instructions
 
 **The following has been tested on Anvil v0.5**
