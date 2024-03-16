@@ -6,6 +6,20 @@ From the Author: [Licentia DECK](https://github.com/cacophony-wj/licentia_black/
 
 A _**HUGE**_ thank you to Cacophony for putting in the time and effort to create a version of their modlist specifically aimed at running well on the Steam Deck. It really does look and perform fantastically on the Deck's screen and form factor. Great work!
 
+---
+
+
+## Automated Configuration
+
+While this guide contains the step by step process to get the modlist up and running, Licentia DECK has been tested against my automation script successfully.
+
+If you wish to carry out the steps manually because you want to learn the process, or simply enjoy tinkering, then absolutely feel free to follow the below steps. Otherwise, you can find the Automation Script and instructions for use here - [Using the Omni-Guides Automation Script](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Using-the-omni%E2%80%90guides.sh-Automation-Script).
+
+
+---
+
+
+
 ## Instructions
 
 **The following has been tested on Licentia DECK v0.2**
