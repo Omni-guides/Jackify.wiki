@@ -4,6 +4,20 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
+---
+
+
+## Automated Configuration
+
+While this guide contains the step by step process to get the modlist up and running, Welcome to Paradise has been tested against my automation script successfully.
+
+If you wish to carry out the steps manually because you want to learn the process, or simply enjoy tinkering, then absolutely feel free to follow the below steps. Otherwise, you can find the Automation Script and instructions for use here - [Using the Omni-Guides Automation Script](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Using-the-omni%E2%80%90guides.sh-Automation-Script).
+
+
+---
+
+
+
 ## Instructions
 
 **The following has been tested on Welcome to Paradise 2.8.3**
