@@ -8,6 +8,20 @@ _Althro's Visual Overhaul ([AVO](https://github.com/Althro/AVO) ) is designed as
 
 As it stands, I **DO NOT RECOMMEND AVO 8 ON STEAM DECK**, it's just too heavy and will average around 20fps. I'm still trying to see if there are any relatively easy tweaks that could be done to get this playable. This guide will focus on running AVO on a Linux system, rather than the Steam Deck.
 
+---
+
+
+## Automated Configuration
+
+While this guide contains the step by step process to get the modlist up and running, a growing number of modlists have been tested against my automation script successfully.
+
+If you wish to carry out the steps manually because you want to learn the process, or simply enjoy tinkering, then absolutely feel free to follow the below steps. Otherwise, you can find the Automation Script and instructions for use here - [Using the Omni-Guides Automation Script](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Using-the-omni%E2%80%90guides.sh-Automation-Script).
+
+
+---
+
+
+
 ## Instructions
 
 **The following has been tested on AVO v8**
