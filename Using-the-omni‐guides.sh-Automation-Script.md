@@ -88,7 +88,7 @@ Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Progr
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-AddSelectedNonSteamGame.png" width="400">
 
-Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Anvil":
+Once added, edit the properties of the new ModOrganizer.exe entry. The script expects the Shortcut Name to contain either "Skyrim" for Skyrim modlists, or "Fallout" for Fallout based modlists - for example "Skyrim - Anvil" or "Fallout - Life in the Ruins". This is because not limiting the search for game entries the script will find to only Skyrim or Fallout, would mean listing literally all games you have installed.
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-PropertiesNonSteamGame.png" width="400">
 
