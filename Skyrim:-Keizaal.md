@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal_Banner.png" width="800">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/keizaal_banner.png" width="800">
 </p>
 
 [Keizaal](https://www.nexusmods.com/skyrimspecialedition/mods/68997) _is a simple modlist that seeks to enhance and expand on Skyrim without compromising Bethesda’s original vision that we all fell in love with back in 2011._
