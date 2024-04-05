@@ -18,7 +18,7 @@ If you wish to carry out the steps manually because you want to learn the proces
 
 ## Instructions
 
-**The following has been tested on Tuxborn 0.1.0**
+**The following has been tested on Tuxborn 0.2.0**
 
 This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Steam Deck/Linux system. Once you have the list downloaded and installed on a Windows system, and then copied to your Linux/Steam Deck system, these steps will need to be carried out in Desktop mode. Once complete, you will be able to launch the Modlist and play the game from Game Mode. For Tuxborn, you will need to have updated to the latest version of Skyrim (1.6.1170), have launched the vanilla Skyrim game at least once, and have downloaded all the Creation Club content. I also assume that you have set a user password on the Steam Deck.
 
