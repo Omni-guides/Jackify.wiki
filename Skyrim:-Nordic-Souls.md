@@ -10,6 +10,14 @@
 ---
 
 
+WARNING - There is currently an issue running v2.3.4.1 of Nordic Souls that can result in a full game hang just before the main menu options appear. This does not happen for everyone and I'm doing my best to narrow down the cause and workaround. If you suffer from this, then the best I can offer at the moment is to delete the entry in Steam for Nordic Souls and re-create it.
+
+Because it's a hang rather than a crash, it's far harder to pinpoint the cause, but I'll do what I can.
+
+
+---
+
+
 ## Automated Configuration
 
 While this guide contains the step by step process to get the modlist up and running, Nordic Souls has been tested against my automation script successfully.
