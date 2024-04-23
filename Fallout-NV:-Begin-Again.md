@@ -267,7 +267,7 @@ This may be optional, but there have been reports of far better stability and pe
 
 Personally I have increased the VRAM in the deck bios to 4GB (see [here](https://www.youtube.com/watch?v=od9_a1QQQns&t=1377s) for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities. In fact, the [full video](https://www.youtube.com/watch?v=od9_a1QQQns) of Cryobyte33 explaining what this all means, is definitely worth a watch!
 
-### Step 10 - Tidy up
+### Step 10 - Tidy up and Direct Launch
 
 Once you are absolutely happy and sure that everything is working correctly, you can now delete the temporary directory, if you followed my method.
 
@@ -275,6 +275,17 @@ Once you are absolutely happy and sure that everything is working correctly, you
 rm -rf /home/deck/Games/Fallout/BeginAgainTemp
 ```
 
+If you are not planning to make any further changes to the modlist via MO2, you can add the following to the launch options in steam for Fallout New Vegas, and it will launch straight into Begin Again when you click play in Steam:
+
+
+```
+'moshortcut://"Begin Again"'
+```
+e.g.
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_MO2DirectLaunch.png" width="600">
+
+If you then in future need to make any changes to the modlist via MO2, just remove the launch options again.
 
 ---
 
