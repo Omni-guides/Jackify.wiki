@@ -10,10 +10,11 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 
 | Skyrim  | Fallout 4 |
 | ------------- | ------------- |
-|  Anvil  |  Welcome to Paradise  |
-|  Licentia DECK  |  Life in the Ruins  |
-|  Eldryn  |  Fusion  |
-|  Keizaal  |  Anomaly  |
+|  Tuxborn  |  Welcome to Paradise  |
+|  Anvil  |  Life in the Ruins  |
+|  Licentia DECK  |  Fusion  |
+|  Eldryn  |  Anomaly  |
+|  Keizaal  |  |
 |  Living Skyrim 4  |  |
 |  Nordic Souls  |  |
 |  Legends of the Frost  |  |
