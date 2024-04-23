@@ -92,7 +92,7 @@ Once added, edit the properties of the new ModOrganizer.exe entry. The script ex
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-PropertiesNonSteamGame.png" width="400">
 
-Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - Personally I now use Proton 9.0 Beta which has recently been introduced by Valve. This has some very useful fixes for Wabbajack Modlists and Bethesda game mods in general. The script will automatically handle any additional tasks required if you do still need to select Proton 8 for whatever reason. 
+Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - Personally I now use Proton Experimental which has recently been updated by Valve to be based on Proton 9, and is actually slightly newer than the Proton 9 (Beta) option. This has some very useful fixes for Wabbajack Modlists and Bethesda game mods in general. The script will automatically handle any additional tasks required if you do still need to select Proton 8 for whatever reason. 
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/omni-guides.sh/Omni-Guides-sh_proton9.png" width="400">
 
