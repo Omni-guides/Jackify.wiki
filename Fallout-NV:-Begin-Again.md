@@ -67,7 +67,7 @@ If that exists, you are good to proceed.
 Create a new directory named "Stock Game" inside the Temp Modlist directory:
 
 ```
-mkdir "/home/deck/Games/Fallout/BeginAgainTemp/modorganizer2/Stock Game"
+mkdir "/home/deck/Games/Fallout/BeginAgainTemp/Stock Game"
 ```
 
 Copy the entire contents of your **clean** Vanilla Fallout New Vegas directory, into this new Stock Game folder:
