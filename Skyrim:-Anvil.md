@@ -1,12 +1,15 @@
-![Anvil Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil_Banner.png)
+<p align="center">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil_Banner.png" width="800">
+</p>
 
-From the Author: [Anvil](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/) _is designed as a baseline list to be used as either a forking base for a list or a mod development base. It is fully documented with all changes and tweaks being present in the notes section of MO2, and comes with two profiles, aptly named "Anvil - Forge" and "Anvil - Core"._
+[Anvil](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/) _is designed as a baseline list to be used as either a forking base for a list or a mod development base. It is fully documented with all changes and tweaks being present in the notes section of MO2, and comes with two profiles, aptly named "Anvil - Forge" and "Anvil - Core"._
 
 _Forge comes with all the libraries a plugin developer would need and also includes the Creation Kit with Creation Kit Platform Extended configured and working. It serves as the replacement to Althro's Dev Tools._
 
 _Core is a visual overhaul with an emphasis on "less is more" and improving what is already there. Community Shaders and ENB are present so you can decide which you want to use. It serves as the replacement for Althro's/Animonculory Visual Overhaul._
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+
 
 ---
 
@@ -21,120 +24,98 @@ If you wish to carry out the steps manually because you want to learn the proces
 ---
 
 
-
 ## Instructions
 
-**The following has been tested on Anvil v0.5**
+**The following has been tested with Anvil v2.2**
 
-This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Steam Deck/Linux system. 
+Anvil is _just_ too heavy for the Steam Deck. Without modification to the modlist to reduce the requirements, I consider this list a PC-Only modlist.
 
-For Anvil, you will need to own the Anniversary Edition of Skyrim, and have launched the vanilla Skyrim game to download the Creation Club content. I also assume that you have set a user password on the Steam Deck.
-
-Anvil only supports Skyrim AE, Anniversary Edition is **not optional**.
+This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Linux system. Once you have the list downloaded and installed on a Windows system, and then copied to your Linux system, follow the steps below to get things up and running.
 
 The steps below may seem wordy and plentiful, but they can be carried out relatively quickly - I just wanted to give context and description to each step.
 
+
 ---
+
 
 ### Step 1 - Create the directory
 
-Once Wabbajack has successfully completed the download and installation of the Modlist on your Windows system, create a new directory on the Steam Deck to house the required files - this can either be on the internal storage, or with the use of a specific launch parameter described below, can live on the SD Card. Open up Konsole terminal and run **only one** of the following, depending on where you want to store the Modlist:
+Once Wabbajack has successfully completed the download and installation of the Modlist on your Windows system, create a new directory on Linux to house the required files. Open up a terminal/Konsole and run the equivalent of the following command. You will have to replace 'omni' with the name of your Linux user:
 
-Create Directory on **Internal Storage**:
+Create Directory:
 ```
-mkdir -p /home/deck/Games/Skyrim/Anvil
+mkdir -p /home/omni/Games/Skyrim/Anvil
 ```
-
-OR
-
-Create Directory on **SD Card**:
-```
-mkdir -p /run/media/mmcblk0p1/Games/Skyrim/Anvil
-```
-
-(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that chance is in place)
 
 Technically you can use any path or naming convention you like, but for simplicity of following this guide it may be best just to copy the paths I use. **I recommend not including any spaces in the Directory Name** - it does not play well with the Proton/MO2 combination even with the spaces being escaped, for whatever reason..
 
-Copy the Modlist directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist Install directory contents from Windows to the newly created directory on the Deck: /home/deck/Games/Skyrim/Anvil/
+Copy the Modlist Install directory from Windows into this newly created directory. There are many ways to do this. I chose to enable ssh on my Linux system, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods. I copied the Modlist Install directory contents from Windows to the newly created directory on the Linux filesystem, /home/omni/Games/Skyrim/Anvil/
 
-Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following for each action (owner and permissions), depending on where you want to store the Modlist:
+Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user.
 
-Change the owner and permissions of the directory on **Internal Storage**:
+Change the owner and permissions of the directory :
 ```
-sudo chown -R deck:deck /home/deck/Games/Skyrim/Anvil
+sudo chown -R omni:omni /home/omni/Games/Skyrim/Anvil
 ```
 ```
-sudo chmod -R 755 /home/deck/Games/Skyrim/Anvil
+sudo chmod -R 755 /home/omni/Games/Skyrim/Anvil
 ```
 
-OR
-
-Change the owner and permissions of the directory on **SD Card**:
-```
-sudo chown -R deck:deck /run/media/mmcblk0p1/Games/Skyrim/Anvil
-```
-```
-sudo chmod -R 755 /run/media/mmcblk0p1/Games/Skyrim/Anvil
-```
 
 ---
+
 
 ### Step 2 - Add ModOrganizer.exe as a Non-Steam Game
 
 The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library":
 
-![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
 
 Click Browse:
 
-![IMAGE BrowseNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png" width="600">
 
-Browse to the path of your modlist. e.g. /home/deck/Games/Skyrim/Anvil, select ModOrganizer.exe, and click Open.
+Browse to the path of your modlist. e.g. /home/omni/Games/Skyrim/Anvil, select ModOrganizer.exe, and click Open.
 
-![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-AddMO2NonSteamGame.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-AddMO2NonSteamGame.png" width="600">
 
 Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Program.
 
-![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-AddSelectedNonSteamGame.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-AddSelectedNonSteamGame.png" width="600">
 
 Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Anvil":
 
-![IMAGE PropertiesNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-PropertiesNonSteamGame.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-PropertiesNonSteamGame.png" width="600">
 
-Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I use Proton 8.0-4 which was the latest stable Proton version provided by Valve at time of writing.
+Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - It's important to pick Proton Experimental here so that it uses Proton 9.
 
-![IMAGE ProtonNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtonNonSteamGame.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-ProtonNonSteamGame.png" width="600">
 
-**IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the ModOrganizer.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
-
-```
-STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
-```
-Like so:
-
-![IMAGE STEAM_COMPAT_MOUNTS](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-STEAM_COMPAT_MOUNTS.png)
 
 ---
 
+
 ### Step 3 - Install Protontricks
 
-If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
-![IMAGE ProtontricksSearch](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscover.png)
+If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak, and is likely also available from your distribution's package manager. Personally I use the version from flatpak/Discover Store:
 
-![IMAGE ProtontricksInstall](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscoverInstall.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscover.png" width="600">
 
-To enable the use of protontricks via the command line, open a Konsole terminal and run the following command to add an alias:
+Click the Protontricks entry, and then click the Install button in the top right.
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscoverInstall.png" width="600">
+
+To enable the use of protontricks via the command line, open a Konsole terminal and run the following command to add an alias(If you use a shell other than bash, you will have to adapt the following for your own login script location):
 
 ```
 echo "alias protontricks='flatpak run com.github.Matoking.protontricks'" >> ~/.bashrc
 ```
 
-then close and reopen Konsole. We can now invoke protontricks from the command line. Next, we need to allow protontricks access to the filesystem location (adjust as needed if you used a different path):
+then close and reopen your terminal/Konsole. We can now invoke protontricks from the command line. Next, we need to allow protontricks access to the filesystem location (adjust as needed if you used a different path):
 
 ```
-sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/deck/Games
+sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/omni/Games
 ```
 
 That should be protontricks installed and ready to use later in the guide.
@@ -142,63 +123,61 @@ That should be protontricks installed and ready to use later in the guide.
 
 ---
 
+
 ### Step 4 - Start and Configure ModOrganizer2
 
 Click play on this new entry "Skyrim - Anvil" (or whatever you renamed it to) in Steam - Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2DownloadsError.png" width="600">
 
-![IMAGE MO2DownloadsError](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2DownloadsError.png)
-
-To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in  Konsole terminal, run:
+To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in Konsole terminal, run:
 
 ```
-sed -i "/download_directory/c\download_directory =" /home/deck/Games/Skyrim/Anvil/ModOrganizer.ini
+sed -i "/download_directory/c\download_directory =" /home/omni/Games/Skyrim/Anvil/ModOrganizer.ini
 ```
 
 then re-run "Skyrim - Anvil" from Steam.
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![IMAGE MO2PortableError](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2PortableError.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2PortableError.png" width="600">
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is:
 
 ```
-Z:\home\deck\Games\Skyrim\Anvil\Game Root
+Z:\home\omni\Games\Skyrim\Anvil\Game Root
 ```
 
-If you installed vanilla Skyrim to an SD Card or a different Library location, then you will have to browse to that location, or the equivalent SD Card path in /run/media/mmcblk0p1, which will be mounted inside Proton as the E: Drive.
 
-![IMAGE BrowseLocalBlur](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-BrowseLocalBlur.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-BrowseLocalBlur.png" width="600">
 
 The splash screen for Anvil should hopefully now appear:
 
-![IMAGE MO2Splash](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2Splash.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2Splash.png" width="600">
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
-![IMAGE HandleNXMLinks](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2RegisterNXMLinks.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2RegisterNXMLinks.png" width="600">
 
 I usually just hit "Yes" and move on with my life.
 
-Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
+Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window:
 
-
-![IMAGE MO2ExecutableCog](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2ExecutablesCog.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2ExecutablesCog.png" width="400">
 
 For the Anvil executable, we need to point MO2 at a file that may not actually exist yet (but it will exist, once Rootbuilder does it's thing when you click launch - and is then removed again when the game closes).
 
-The path you need for the Anvil application will be:
+The path you need for the Anvil executable will be:
 
 ```
-Z:\home\deck\Games\Anvil\mods\Skyrim Script Extender\Root\skse64_loader.exe
+Z:\home\omni\Games\Skyrim\Anvil\mods\Skyrim Script Extender (SKSE64)\Root\skse64_loader.exe
 ```
 
-![IMAGE MO2Executables](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2Executables.png)
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2Executables.png" width="800">
 
-If you installed vanilla Skyrim to an SD Card, then you will have to replace with the above with the equivalent path in /run/media/mmcblk0p1.
 
 ---
+
 
 ### Step 5 - Install Required Wine Additions
 
@@ -209,49 +188,30 @@ The easiest way to install what we need is to use ProtonTricks, which should be 
 Adding the required packages can be done via the ProtonTricks gui, but perhaps the easiest way is via command line. You can run the following one-liner to do it for you, or if you prefer, you can manually run the individual steps noted below (replace "Skyrim - Anvil" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep -i "Skyrim - Anvil" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks --no-bwrap $APPID xact xact_x64
+APPID=`protontricks -l | grep -i "Skyrim - Anvil" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:'` ; protontricks --no-bwrap $APPID -q xact xact_x64 d3dcompiler_47 d3dx11_43 d3dcompiler_43 vcrun2022 dotnet6 dotnet7
 ```
 
 Alternatively, **If you prefer to run this manually**, see an alternative step-by-step method in the **Additional Notes** section below.
 
----
-
-### Step 6 - Install VCREDIST2022
-
-Next up is the requirement of vcredist2022. Unfortunately this isn't available directly through protontricks as per xact, so we will have to install it semi-manually. The following one-liner should do everything you need (replace "Skyrim - Anvil" with the name of your Non-steam game entry, if you called it something else):
-
-```
-APPID=`protontricks -l | grep -i "Anvil" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe /Q' $APPID
-```
 
 ---
 
-### Step 7 - Set Resolution and Framerate
 
-Next, we should set the resolution so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. To do this in MO2, filter for the entry for "SSE Display Tweaks", and double-click it:
+### Step 6 - Set Resolution
 
-![IMAGE IniEditor](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-SSEDisplayTweaks.png)
+Next, we should set the resolution to match your monitor resolution. To do this in MO2, filter for the entry for "Display Tweaks - ANVIL Tweaks", and double-click it:
 
-Switch to the INI Tab, highlight the INI File on the left, and then scroll down until you see the line that reads "#Resolution=1920x1080". Remove the # at the start of the line, and then set the resolution to be 1280x800:
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-SSEDisplayTweaks.png" width="600">
 
-![IMAGE SetResolution](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-SetResolution.png)
+Switch to the INI Tab, highlight the INI File on the left, and then scroll down until you see the line that reads "#Resolution=1920x1080". Remove the # at the start of the line, and then set the resolution to be what you need:
 
-We also need to alter the configured target Framerate, which by default for Anvil is set to 82FPS. Scroll further down the INI file and you should see an entry for "Frameratelimit". Replace the 82 with 60:
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-SetResolution.png" width="600">
 
-![IMAGE SetFramerate](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-SetFramerate.png)
-
-Finally, click the Close button and select "Yes" to save the changes.
+Finally, click the Close button and select "Yes" to save the changes. Optionally, you can also set an FPS limit by editing the FramerateLimit line, e.g "FramerateLimit = 60", or whatever your target FPS is.
 
 
 ---
 
-### Step 8 - Optional but Recommended
-
-Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
-
-This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. This is an optional step, but if you are experiencing stability issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
-
-Personally I have increased the VRAM in the deck bios to 4GB (see [here](https://www.youtube.com/watch?v=od9_a1QQQns&t=1377s) for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities. In fact, the [full video](https://www.youtube.com/watch?v=od9_a1QQQns) of Cryobyte33 explaining what this all means, is definitely worth a watch!
 
 ### Conclusion
 
@@ -259,13 +219,9 @@ At last!
 
 If you've read this far, then well done! I'd very much appreciate a Star for this guide, just to show if I'm on the right track. I'm also open to any feedback, positive or negative.
 
-With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait....
+With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. Once it had loaded though, performance should be as expected once you're in the menus.
 
-![IMAGE MO2Play.png](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2Play.png)
-
-This takes quite a bit of time to start. Once it had loaded though, performance was as expected in the menus.
-
-On Steam Deck, I limit FPS and Refresh rate to 40, and it does a pretty good job of maintaining that. If you want absolutely no fluctuations at all, you'd likely have to lock to 30fps, but I find sticking it at 40Hz/FPS, and then turning off the FPS counter lets me just get on with the game, feeling fluid enough that I don't think about the FPS any more.
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-MO2Play.png" width="300">
 
 As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so save often, and maybe even make backups of your save-games, just in case ;)
 
@@ -275,10 +231,7 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![IMAGE GAMEMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-Menu.png)
-
-
-
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil-GameMenu.png" width="1000">
 
 ---
 
@@ -293,7 +246,7 @@ Enjoy!
 If you prefer to install vcredist manually instead of using my one-liner, you can follow these steps. Unfortunately this isn't available directly through protontricks as per xact, so we will have to install it semi-manually. The following one-liner should do everything you need (replace "Anvil" with the name of your Non-steam game entry, if you called it something else):
 
 ```
-APPID=`protontricks -l | grep -i "Skyrim - Anvil" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
+APPID=`protontricks -l | grep -i "Skyrim - Anvil" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
 ![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallStart.png)
@@ -305,7 +258,7 @@ Check the box to agree, and then click install. It should complete quickly.
 Alternatively, **If you prefer to run this manually, step-by-step**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
 ```
-wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O /home/deck/.local/share/Steam/steamapps/compatdata/3595949753/pfx/drive_c/vc_redist.x64.exe
+wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O /home/omni/.local/share/Steam/steamapps/compatdata/3595949753/pfx/drive_c/vc_redist.x64.exe
 ```
 
 Then we can enter the shell of our Proton environment:
@@ -332,7 +285,7 @@ Check the box to agree, and then click install. It should complete quickly.
 
 When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 
-### Install wine requirements manually (xact, xact_x64)
+### Install wine requirements manually (xact, xact_x64, etc)
 
 first find the AppID of the Non-Steam Game we added for mo-redirect.exe. In a terminal run:
 
@@ -346,10 +299,10 @@ Replace "Anvil" if you have renamed the Non-Steam Game added earlier. The output
 Non-Steam shortcut: Skyrim - Anvil (3595949753)
 ```
 
-With the AppID now known, install the required xact and xact_x64 packages into this Proton environment (use your own AppID from the command above):
+With the AppID now known, install the required xact and xact_x64 and other packages into this Proton environment (use your own AppID from the command above):
 
 ```
-protontricks --no-bwrap 3595949753 xact xact_x64
+protontricks --no-bwrap 3595949753 xact xact_x64 d3dcompiler_47 d3dx11_43 d3dcompiler_43 vcrun2022 dotnet6 dotnet7
 ```
 
 This may take a little time to complete, but just let it run the course. Your terminal may misbehave after running the protontricks/wine command - you can regain control by typing 'reset', even if you can't see the characters as you type.
