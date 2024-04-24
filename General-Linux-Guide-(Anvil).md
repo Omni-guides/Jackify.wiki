@@ -2,12 +2,15 @@
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Anvil/Anvil_Banner.png" width="800">
 </p>
 
+---
+This guide is designed to be a generic Wabbajack-list-on-Linux guide. While I use Anvil as the example modlist  here, the same steps should apply to other lists, too. There may be a few different steps needed for some lists, but this should at least be a good start. Feel free to get in touch with me on the below linked Discord if the below steps do not work for the modlist you are trying to run.
+---
+
 [Anvil](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/) _is designed as a baseline list to be used as either a forking base for a list or a mod development base. It is fully documented with all changes and tweaks being present in the notes section of MO2, and comes with two profiles, aptly named "Anvil - Forge" and "Anvil - Core"._
 
 _Forge comes with all the libraries a plugin developer would need and also includes the Creation Kit with Creation Kit Platform Extended configured and working. It serves as the replacement to Althro's Dev Tools._
 
 _Core is a visual overhaul with an emphasis on "less is more" and improving what is already there. Community Shaders and ENB are present so you can decide which you want to use. It serves as the replacement for Althro's/Animonculory Visual Overhaul._
-
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
 
