@@ -14,6 +14,8 @@
 
 **The following has been tested on Capital Punishment v2.0.1.1**
 
+**Currently it appears that you need to copy a 4GB-patched FalloutNV.exe from Windows into the Stock Game folder created in this guide, for this to work as expected. I'm working hard on an alternative method to avoid this requirement and will update the guide as soon as I have a method**
+
 This guide only covers getting the Modlist running. It does not cover downloading the Modlist via Wabbajack, or how to copy the Modlist to your Steam Deck/Linux system. Unfortunately Wabbajack does not run on Linux, so you will need a Windows system of some kind to download and install the modlist via Wabbajack (even a VM can work). If playing on the Steam Deck, these steps will need to be carried out in Desktop mode, but once complete you will be able to launch the Modlist and play the game from Game Mode. This guide assumes you have installed Capital Punishment and followed all the appropriate post-install steps (4GB Patcher etc) on your Windows system and can successfully load and play the modlist.
 
 **YOU MUST HAVE COMPLETED ALL THE STEPS FOR CREATING THE TTW MOD AS DIRECTED BY THE BEGIN AGAIN INSTALLATION STEPS**.
