@@ -1,6 +1,6 @@
 
 
-#### Help! I relaunched the game and my game save is gone!
+#### Help! I relaunched the game and my game saves are gone!
 
 Occasionally I see this, but haven't pinned down why as yet. It seems that on first successful launch, the game sometimes continues to use the save game location inside the prefix directory (compatdata) rather than the modlist savegame directory (usually in the profiles directory). It seems this is a one-off, and the game will always use the Modlist Save Game directory from now on.
 
