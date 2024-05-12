@@ -23,6 +23,7 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 |  Morning Star  |  |
 |  Fahluaan  |  |
 |  Winds of the North  |  |
+|  Elysium*  |  |
 
 *Reported success by other users.
 
