@@ -181,7 +181,7 @@ For the Tuxborn executable, we need to point MO2 to the skse64_loader.exe file c
 The path you need for the Tuxborn application will be:
 
 ```
-Z:\home\deck\Games\Tuxborn\mods\Skyrim Script Extender\Root\skse64_loader.exe
+Z:\home\deck\Games\Skyrim\Tuxborn\mods\Skyrim Script Extender\Root\skse64_loader.exe
 ```
 
 ![IMAGE MO2Executables](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-MO2Executables.png)
