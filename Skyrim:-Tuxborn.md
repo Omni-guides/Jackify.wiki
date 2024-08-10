@@ -234,11 +234,11 @@ If you then in future need to make any changes to the modlist via MO2, just remo
 
 ---
 
-### Step 8 - Optional but Recommended
+### Step 8 - CryoUtilities changes (Steam Deck only, Required!)
 
 Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
 
-This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. This is an optional step, but if you are experiencing stability issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
+Due to the number and complexity of mods in this modlist, Staam Deck users *must* apply the CryoUtilites recommended changes to VRAM, Swap Space, and swappiness. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
 
 Personally I have increased the VRAM in the deck bios to 4GB (see [here](https://www.youtube.com/watch?v=od9_a1QQQns&t=1377s) for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities. In fact, the [full video](https://www.youtube.com/watch?v=od9_a1QQQns) of Cryobyte33 explaining what this all means, is definitely worth a watch!
 
