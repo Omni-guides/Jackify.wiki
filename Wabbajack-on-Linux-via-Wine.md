@@ -22,7 +22,7 @@ We have so far confirmed success on various distros, such as:
 
 The same steps will likely work on other distros too! Please let me know if you have success on a distro that isn't listed here, so I can add it to the list. Ubuntu and derivatives such as Pop_OS, Mint, etc, need some additional steps, outlined below in <additional notes>.
 
-**PLEASE NOTE: Use this guide at your own risk. damage to your system caused by following the steps of this guide either correctly or incorrectly are done so with this understanding. You could always initially carry out the steps in a VM to test for your distro without altering your base system.**
+**PLEASE NOTE: Use this guide at your own risk. Damage to your system caused by following the steps of this guide either correctly or incorrectly are done so with this understanding. You could always initially carry out the steps in a VM until you are familiar with the steps, to test for your distro without altering your base system.**
 
 ---
 
@@ -45,10 +45,10 @@ You will also need to install winetricks from your system package manager, if it
 
 ### Step 2 - Create a Wabbajack Directory
 
-While not required, I strongly recommend you create a directory to use for Wabbajack, just to keep things in a sensible place and together. You can use a file browser or cli to create this new directory - for this guide I will use /home/omni/Wabbajack.
+While not required, I strongly recommend you create a directory to use for Wabbajack, just to keep things in a sensible place and together. You can use a file browser or cli to create this new directory - for this guide I will use /home/omni/Wabbajack, but the commands used will use the $HOME variable, which should apply the command to your user home directory on your system.
 
 ```
-mkdir /home/omni/Wabbajack
+mkdir -p $HOME/Wabbajack
 ```
 
 ---
@@ -62,13 +62,13 @@ Either download the above two applications via your browser, and copy them into 
 Download Wabbajack Application:
 
 ```
-wget -O /home/omni/Wabbajack/Wabbajack.exe https://github.com/wabbajack-tools/wabbajack/releases/latest/download/Wabbajack.exe
+wget -O $HOME/Wabbajack/Wabbajack.exe https://github.com/wabbajack-tools/wabbajack/releases/latest/download/Wabbajack.exe
 ```
 
 Download Microsoft Edge WebView2 Installer
 
 ```
-wget -O /home/omni/Wabbajack/MicrosoftEdgeWebView2RuntimeInstallerX64.exe https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6d376ab4-4a07-4679-8918-e0dc3c0735c8/MicrosoftEdgeWebView2RuntimeInstallerX64.exe
+wget -O $HOME/Wabbajack/MicrosoftEdgeWebView2RuntimeInstallerX64.exe https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6d376ab4-4a07-4679-8918-e0dc3c0735c8/MicrosoftEdgeWebView2RuntimeInstallerX64.exe
 ```
 
 ---
@@ -182,7 +182,7 @@ You can now close winetricks by clicking the Cancel button a few times.
 Lastly, Wabbajack inside the prefix doesn't know where to find your Steam Library when it's running via Wine. The simplest way to workaround that is to create a symlink from your Linux Steam Library, to a location inside the Prefix that Wabbajack will find. For example on my system (you will have to alter the command to match the path used by your distro or system Steam Library location):
 
 ```
-ln -s /home/omni/.local/share/Steam /home/omni/.wine/drive_c/Program\ Files\ \(x86\)/Steam
+ln -s $HOME/.local/share/Steam $HOME/.wine/drive_c/Program\ Files\ \(x86\)/Steam
 ```
 
 This Steam Library check is only done when Wabbajack starts, so if you have jumped ahead and launched Wabbajack, you'll have to close it an open it again.
@@ -198,7 +198,7 @@ That should be it as far as configuration is concerned. We can now run Wabbajack
 or by running your equivalent of:
 
 ```
-wine /home/omni/Wabbajack/Wabbajack.exe
+wine $HOME/Wabbajack/Wabbajack.exe
 ```
 
 And all being well, this will start Wabbajack, and it will run through the usual install:
