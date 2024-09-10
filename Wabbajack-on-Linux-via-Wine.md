@@ -256,7 +256,7 @@ That should be it as far as configuration is concerned. We can now run Wabbajack
 or by running your equivalent of:
 
 ```
-wine $HOME/Wabbajack/Wabbajack.exe
+cd $HOME/Wabbajack ; wine $HOME/Wabbajack/Wabbajack.exe
 ```
 
 And all being well, this will start Wabbajack, and it will run through the usual install:
