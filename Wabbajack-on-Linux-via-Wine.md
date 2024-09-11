@@ -183,7 +183,7 @@ While it would be great to just set wine to mimic windows 10 or 11 and be done w
 The command to do this in a terminal is:
 
 ```
-winetricks win7
+winecfg -v win7
 ```
 
 Alternatively via the winetricks GUI, highlight "Run winecfg" and click OK. This will open up a new small window labelled "Wine configuration".
