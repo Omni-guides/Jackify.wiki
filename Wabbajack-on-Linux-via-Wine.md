@@ -6,7 +6,7 @@ This is all unofficial, please don't ask for support from Wabbajack Support staf
 
 As with my other guides, they may look longer and more involved than the steps actually are - this is to try and be as clear as possible, step by step.
 
-Sulfur Nitride is also working on a YouTube video to cover the set up, which I will link here as soon as it is ready.
+Sulfur Nitride has produced a YouTube video covering the set up, you can watch it [here](https://www.youtube.com/watch?v=A2I4i4GmZ70)!
 
 ## Wabbajack on Linux, via Wine
 
