@@ -218,14 +218,14 @@ If Enderal is installed on the SDCard, the Binary Path should be:
 
 
 ```
-Z:\ TEST THIS PATH D: and /run/media
+D:\SteamLibrary\steamapps\common\Enderal Special Edition\skse64_loader.exe
 
 ```
 
 with a "Start in" path:
 
 ```
-Z:\ TEST THIS PATH D: and /run/media
+D:\SteamLibrary\steamapps\common\Enderal Special Edition\
 ```
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablesPathSD.png" width="400">
