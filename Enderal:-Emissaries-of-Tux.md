@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_banner.png" width="800">
+<img src="https://github.com/Omni-guides/Tuxborn/raw/main/images/Emissaries%20of%20Tux.png" width="800">
 </p>
 
 [Emissaries of Tux](https://www.nexusmods.com/enderalspecialedition/mods/789) _is a performance friendly Wabbajack list for the Steam version of Enderal SE, aiming to give the world of Vyn a more unique feel over Skyrim, targeting at minimum the hardware of the Steam Deck. The list has optional modern combat and EGO, plus some custom overhauls for enemies and armor._
@@ -117,7 +117,7 @@ Once installed, open up ProtonUp-QT from the applications menu, ensure Steam is 
 
 In the "Compatibility tool" drop down, select steamtinkerlaunch if you are on Steam Deck, or steamtinkerlaunch-git if you are on a general Linux system, and then click Install:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-QTsteamtinkerlaunch" width="600">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-QTsteamtinkerlaunch.png" width="600">
 
 Once the download completes, you can close ProtonUp-QT.
 
@@ -278,4 +278,4 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_GameMenu.png" width="400">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_GameMenu.png">
