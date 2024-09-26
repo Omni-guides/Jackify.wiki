@@ -34,7 +34,52 @@ Next, start Enderal and from the Launcher, load into the Main Menu of the game, 
 ---
 
 
-### Step 2 - Install Protontricks
+### Step 2 - Create the Modlist Directory
+
+Once Wabbajack has successfully completed the download and installation of the Modlist on your Wabbajack system, create a new directory on the Steam Deck to house the required files - this can either be on the internal storage, or with the use of a specific launch parameter described below, can live on the SD Card. Open up a Konsole terminal and run **only one** of the following, depending on where you want to store the Modlist (adjust the command to fit your system if on a general Linux system):
+
+Create Directory on **Internal Storage**:
+```
+mkdir -p /home/deck/Games/Enderal/EmissariesOfTux
+```
+
+OR
+
+Create Directory on **SD Card**:
+```
+mkdir -p /run/media/mmcblk0p1/Games/Enderal/EmissariesOfTux
+```
+
+(Note: Valve plan to change the default mount point of SD Cards within SteamOS soon, I'll update this guide once that chance is in place)
+
+Technically you can use any path or naming convention you like, but for simplicity of following this guide it may be best just to copy the paths I use. **I recommend not including any spaces in the Directory Name** - it does not play well with the Proton/MO2 combination even with the spaces being escaped, for whatever reason..
+
+Copy the Modlist directory from your Wabbajack system into this newly created directory. There are many ways to do this. I chose to enable ssh on my Deck, and then use rsync to transfer. There are too many options to discuss here, but it should be relatively easy to search for methods of copying data to Steam Deck. I copied the Modlist Install directory contents to the newly created directory on the Deck: /home/deck/Games/Enderal/EmissariesOfTux
+
+Finally for this step, it's best to make sure that the newly copied files have sufficient permissions for your user. Run **only one** of the following for each action (owner and permissions), depending on where you want to store the Modlist:
+
+Change the owner and permissions of the directory on **Internal Storage**:
+```
+sudo chown -R deck:deck /home/deck/Games/Enderal/EmissariesOfTux
+```
+```
+sudo chmod -R 755 /home/deck/Games/Enderal/EmissariesOfTux
+```
+
+OR
+
+Change the owner and permissions of the directory on **SD Card**:
+```
+sudo chown -R deck:deck /run/media/mmcblk0p1/Games/Enderal/EmissariesOfTux
+```
+```
+sudo chmod -R 755 /run/media/mmcblk0p1/Games/Enderal/EmissariesOfTux
+```
+
+---
+
+
+### Step 3 - Install Protontricks
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
@@ -48,7 +93,7 @@ To enable the use of protontricks via the command line, open a Konsole terminal 
 echo "alias protontricks='flatpak run com.github.Matoking.protontricks'" >> ~/.bashrc
 ```
 
-then close and reopen Konsole. We can now invoke protontricks from the command line. Next, we need to allow protontricks access to the filesystem location (adjust as needed if you used a different path):
+then close and reopen Konsole. We can now invoke protontricks from the command line. Next, we need to allow protontricks access to the filesystem location (adjust as needed if you used a different path, such as an SD Card):
 
 ```
 sudo flatpak override com.github.Matoking.protontricks --filesystem=/home/deck/Games
@@ -60,173 +105,41 @@ That should be protontricks installed and ready to use later in the guide.
 ---
 
 
-### Step 3 - Create a temporary modlist directory
+### Step 4 - Add steamtinkerlaunch via ProtonUp-QT
 
-Create a new, temporary directory that will contain the Modlist Install Directory created by the Wabbajack Install.
+This method of running an Enderal modlist uses steamtinkerlaunch. To get steamtinkerlaunch installed and available in Steam, we can use a program called ProtonUp-QT. If you don't already have this installed, you can install it via the Discover store on Steam Deck, or likely from your package manager on general Linux systems.
 
-```
-mkdir -p /home/deck/Games/Enderal/EmissariesOfTuxTemp
-```
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-QTSearch.png" width="600">
 
-The reason I call it Temp is that this directory and contents will eventually be deleted, as you'll see later in the guide.
+Once installed, open up ProtonUp-QT from the applications menu, ensure Steam is selected at the top, and then click Add Version:
 
-Next you need to copy/sync the Emissaries of Tux Modlist directory from your Wabbajack system, into this new EmissariesOfTuxTemp directory. You can use Rsync, WinSCP, or many other methods to transfer files between Windows and Steam Deck/Linux, but how to do so is outside the scope of this guide - it should be fairly easy to research.
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-AddVersion.png" width="600">
 
-Once complete, you should have a path to ModOrganizer.exe such as:
+In the "Compatibility tool" drop down, select steamtinkerlaunch if you are on Steam Deck, or steamtinkerlaunch-git if you are on a general Linux system, and then click Install:
 
-```
-/home/deck/Games/Enderal/EmissariesOfTuxTemp/ModOrganizer.exe
-```
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-QTsteamtinkerlaunch" width="600">
 
-If that exists, you are good to proceed.
+Once the download completes, you can close ProtonUp-QT.
+
+**IMPORTANT: FOR STEAM TO RECOGNISE STEAMTINKERLAUNCH, YOU MUST FULLY EXIT AND RESTART STEAM NOW**
 
 
 ---
 
 
-### Step 4 - Create a "Stock Game" directory
+### Step 5 - Enable visibility of dotfiles
 
-Create a new directory named "Stock Game" inside the Temp Modlist directory:
-
-```
-mkdir "/home/deck/Games/Enderal/EmissariesOfTuxTemp/Stock Game"
-```
-
-Copy the entire contents of your **clean** Vanilla Enderal directory, into this new Stock Game folder:
+Because this modlist utilises the vanilla Enderal game directory, we need to enable the visibility of hidden files on the filesystem (on Linux these are known as dotfiles). This is because by default Steam will create it's game library in a ~/.local or ~/.steam directory, that is hidden by default. The setting can be changed via the protontricks GUI, or just by running the following command in a konsole/terminal window:
 
 ```
-/bin/cp -r '/home/deck/.local/share/Steam/steamapps/common/Enderal/'* '/home/deck/Games/Enderal/EmissariesOfTuxTemp/Stock Game/'.
+protontricks --no-bwrap -c 'WINEDEBUG=-all wine reg add "HKEY_CURRENT_USER\Software\Wine" /v ShowDotFiles /d Y /f' 22380
 ```
 
 
 ---
 
 
-### Step 5 - Install RockerBacon MO2 for Linux
-
-On Steam Deck, download the RockerBacon MO2 installer and extract it to it's own directory, e.g. /home/deck/Documents/RBMO2. The following one-liner will do that for you. If you wish to do this manually, you can get it from [here](https://github.com/rockerbacon/modorganizer2-linux-installer).
-
-```
-mkdir /home/deck/Documents/RBMO2 ; wget https://github.com/rockerbacon/modorganizer2-linux-installer/releases/download/5.0.3/mo2installer-5.0.3.tar.gz -O /home/deck/Documents/RBMO2/mo2installer-5.0.3.tar.gz ; tar -xpzvf  /home/deck/Documents/RBMO2/mo2installer-5.0.3.tar.gz -C /home/deck/Documents/RBMO2
-```
-
-Run the Rockerbacon ./install.sh script, and select Enderal:
-
-```
-/home/deck/Documents/RBMO2/install.sh
-```
-
-Scroll down a bit and select "Enderal" from the list of games, then click OK:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallNV.png" width="400">
-
-Accept that the Proton version setting is "All done" (I have tested with and without setting the Proton version for Enderal to 8 instead of Experimental and it doesn't appear to make any difference for what we are doing):
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallProtonVer.png" width="400">
-
-If asked about archiving and creating a clean Prefix, I just click No:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallCleanPrefix.png" width="400">
-
-Then enter the path you want to store the modlist. I chose to store the list in /home/deck/Games/Enderal/EmissariesOfTux:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallDirectory.png" width="400">
-
-Click Ok, it will then ask if you want to create the directory:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallCreateDir.png" width="400">
-
-Click Yes, and this will now run through the installation and configuration of MO2, but it will also create a redirect from the Enderal game in Steam, to automatically load MO2 instead of starting Enderal directly.
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallProgress.png" width="400">
-
-Finally displaying a success message:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_RBInstallSuccess.png" width="400">
-
-
----
-
-
-### Step 6 - Copy Modlist Directories
-
-We need to copy all the files and directories from the Emissaries of Tux WabbaJack Install directory (EmissariesOfTuxTemp), to the RockerBacon-created directory (/home/deck/Games/Enderal/EmissariesOfTux/modorganizer2/). You could do this directly from your Wabbajack system using your preferred method of transferring data to the Deck, but as above, I preferred to copy the WJ installed directory as a whole to the deck (the EmissariesOfTuxTemp directory created in Step 2).
-
-So if you're following exactly my steps, then copy the entire contents of the EmissariesOfTuxTemp directory into the Rockerbacon-created directory, overwriting the contents:
-
-```
-/bin/cp -rf /home/deck/Games/Enderal/EmissariesOfTuxTemp/* /home/deck/Games/Enderal/EmissariesOfTux/modorganizer2/.
-```
-
-Eventually we can delete the EmissariesOfTuxTemp directory, but until we are happy all is well, leave it where it is.
-
-
----
-
-
-### Step 7 - Launch MO2 and configure the instance.
-
-To avoid an error launching MO2 regarding the downloads directory, we can blank out the path
-
-```
-sed -i "/download_directory/c\download_directory =" /home/deck/Games/Enderal/EmissariesOfTux/modorganizer2/ModOrganizer.ini
-```
-
-Launch Enderal from Steam, and as mentioned above, it should load up MO2 instead of the game launcher. You should see the Emissaries of Tux splash screen, and then MO2 will be displayed:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2Splash.png" width="400">
-
-We need to change the Game Path that MO2 has for the modlist to point to our recently created Stock Game directory. We can do this by clicking the "Configure Settings" cog icon in MO2:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_SettingsCog.png" width="400">
-
-Switch the the "Paths" tab at the top, and then set the Game Path be the following by browsing to this location after clicking the three-dots:
-
-```
-Z:\home\deck\Games\Enderal\EmissariesOfTux\modorganizer2\Stock Game\
-```
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2GamePath.png" width="400">
-
-Then click OK to save the changes. MO2 will then prompt you to restart, which you **must do**.
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2Restart.png" width="400">
-
-MO2 should restart automatically, but if it doesn't, just re-launch from steam, which should load up MO2 once again. Next click the "Configure Executables" button:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablesCog.png" width="400">
-
-Edit the executable paths for the "Emissaries of Tux" and "Enderal Launcher" entries to match the following:
-
-Emissaries of Tux entry, the path should be:
-
-```
-Z:\home\deck\Games\Enderal\EmissariesOfTux\modorganizer2\Stock Game\skse64_loader.exe
-```
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablesCP.png" width="400">
-
-Enderal Launcher entry, which should be:
-
-```
-Z:\home\deck\Games\Enderal\EmissariesOfTux\modorganizer2\Stock Game\Enderal Launcher.exe
-```
-
-with a "Start in" set as:
-
-```
-Z:\home\deck\Games\Enderal\EmissariesOfTux\modorganizer2\Stock Game
-```
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablesLauncher.png" width="400">
-
-Lastly for this step, click the Apply button, followed by OK.
-
-
----
-
-
-### Step 8 - Install Proton Components
+### Step 6 - Install Proton Components
 
 There are a number of Wine/Proton components required to ensure everything works with the base game and mods. Things like xact/xact_x64 to fix some audio issues, d3d additions for the use of Community Shaders as well as vcrun2022 (Microsoft Visual C++ Redistributable 2022) for some of the included mods.
 
@@ -242,23 +155,96 @@ protontricks --no-bwrap 976620 -q xact xact_x64 d3dcompiler_47 d3dx11_43 d3dcomp
 ---
 
 
+### Step 7 - Switch to steamtinkerlaunch and configure it
+
+WIth the above component install complete, we can now switch Enderal to use steamtinkerlaunch instead of Proton Experimental, in the properties of the game in Steam:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_ProtonSTL.png" width="600">
+
+Close the properties window and launch the game from steam. However, instead of loading Enderal, this will load a SteamTinkerLaunch window, and you'll have to **quickly** click on "Main Menu" down the bottom:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLMainMenu.png" width="600">
+
+On the next screen, click "Game Menu":
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLGameMenu.png" width="600">
+
+There are only a few changes needed to get things working. Firstly, ensure 'custom commands' is ticked, and then click the executable to change it, bringing up a file Browser:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLExecutable.png" width="600">
+
+Browse to your Emissaries of Tux modlist directory, and select ModOrganizer.exe:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLBrowseToMO2.png" width="600">
+
+Lastly, scroll down in the Steam Tinker Launch window until you see 'Proton Version', and change it to be "Proton Experimental":
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLProtonVer.png" width="600">
+
+Click Save and Play, and all being well, you should see the Emissaries of Tux splash screen, and then MO2 will be displayed:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2Splash.png" width="400">
+
+
+### Step 8 - Launch MO2 and configure the instance.
+
+In some cases, you may see an error regarding a downloads directory when MO2 is starting. To work around this you may need to blank out the path in ModOrganizer.ini, you can use the following command to do so, and then restart the game from Steam:
+
+```
+sed -i "/download_directory/c\download_directory =" /home/deck/Games/Enderal/EmissariesOfTux/modorganizer2/ModOrganizer.ini
+```
+
+At this stage, ModOrganizer2 should now be loaded successfully. We need to check the executable path is correct for the Emissaries entry in MO2. To do so, click the "Configure Executables" button:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablesCog.png" width="400">
+
+Ensure that the executable paths for the "Enderal Special Edition (SKSE)" entry to match the following:
+
+If Enderal is install on **internal storage**, the Binary Path should be:
+
+```
+Z:\home\deck\.local\share\Steam\steamapps\common\Enderal Special Edition\skse64_loader.exe
+```
+
+with a "Start in" path:
+
+```
+Z:\home\deck\.local\share\Steam\steamapps\common\Enderal Special Edition
+```
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablePath.png" width="400">
+
+If Enderal is installed on the SDCard, the Binary Path should be:
+
+
+```
+Z:\ TEST THIS PATH D: and /run/media
+
+```
+
+with a "Start in" path:
+
+```
+Z:\ TEST THIS PATH D: and /run/media
+```
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_MO2ExecutablesPathSD.png" width="400">
+
+Lastly for this step, click the Apply button, followed by OK.
+
+
+---
+
+
 ### Step 9 - Click Play!..
 
-Back in MO2, it's finally time to play! Set the Launch option in MO2 back to Emissaries of Tux, and click Play:
+It's finally time to play! Set the Launch option in MO2 back to Enderal Special Edition (SKSE), and click Play:
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_ClickPlay.png" width="400">
 
-You may get a question about a read only configuration file - Select "Remember my choice" and then "clear the read only flag".
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_ReadOnlyFlag.png" width="400">
-
-After a short wait, the game should launch with a non-vanilla loading screen:
-
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_GameLoading.png" width="400">
-
 If you're not playing on Steam Deck, that should be things complete, and you can move to the Conclusion section.
 
-Deck users, close the game down again, as you can now change back to Game Mode to run the game after considering Step 10, and the Conclusion.
+Deck users, close the game down again, as you can now change back to Game Mode to run the game after readin and considering Step 10, and the Conclusion.
 
 
 ---
@@ -271,14 +257,6 @@ Increase Steam Deck Swap Space, Swappiness and adjust Steam Deck VRAM
 This may be optional, but there have been reports of far better stability and performance after increasing the swap space available to the deck when running Modlists. If you are experiencing stability issues, it might be worth investigating. How to do so is outside the scope of this guide, but there is plenty of information available elsewhere on how to do it - [CryoByte33](https://github.com/CryoByte33/steam-deck-utilities) has an excellent set of utilities available on github that can take care of this, and more!
 
 Personally I have increased the VRAM in the deck bios to 4GB (see [here](https://www.youtube.com/watch?v=od9_a1QQQns&t=1377s) for details), 16GB Swap space, and a Swappiness of 1 - the recommended settings when you run Cryobyte33's Steam Deck Utilities. In fact, the [full video](https://www.youtube.com/watch?v=od9_a1QQQns) of Cryobyte33 explaining what this all means, is definitely worth a watch!
-
-### Step 11 - Tidy up
-
-Once you are absolutely happy and sure that everything is working correctly, you can now delete the temporary directory, if you followed my method.
-
-```
-rm -rf /home/deck/Games/Enderal/EmissariesOfTuxTemp
-```
 
 
 ---
