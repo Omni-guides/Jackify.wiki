@@ -244,7 +244,7 @@ It's finally time to play! Set the Launch option in MO2 back to Enderal Special 
 
 If you're not playing on Steam Deck, that should be things complete, and you can move to the Conclusion section.
 
-Deck users, close the game down again, as you can now change back to Game Mode to run the game after readin and considering Step 10, and the Conclusion.
+Deck users, close the game down again, as you can now change back to Game Mode to run the game after reading and considering Step 10, and the Conclusion.
 
 
 ---
