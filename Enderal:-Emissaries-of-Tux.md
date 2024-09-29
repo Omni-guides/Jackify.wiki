@@ -211,7 +211,7 @@ D:\SteamLibrary\steamapps\common\Enderal Special Edition\
 In some cases, you may see an error regarding a downloads directory when MO2 is starting. To work around this you may need to blank out the path in ModOrganizer.ini, you can use the following command to do so, and then restart the game from Steam:
 
 ```
-sed -i "/download_directory/c\download_directory =" /home/deck/Games/Enderal/EmissariesOfTux/modorganizer2/ModOrganizer.ini
+sed -i "/download_directory/c\download_directory =" /home/deck/Games/Enderal/EmissariesOfTux/ModOrganizer.ini
 ```
 
 At this stage, finally, ModOrganizer2 should now be loaded successfully. We need to check the executable path is correct for the Emissaries entry in MO2. To do so, click the "Configure Executables" button:
