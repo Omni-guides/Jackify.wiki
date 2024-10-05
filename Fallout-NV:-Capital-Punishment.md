@@ -244,7 +244,7 @@ Ensure that the executable paths for the "Capital Punishment"" entry to match th
 If Fallout New Vegas is install on **internal storage**, the Binary Path should be:
 
 ```
-Z:\home\deck\.local\share\Steam\steamapps\common\Fallout New Vegas\skse64_loader.exe
+Z:\home\deck\.local\share\Steam\steamapps\common\Fallout New Vegas\FalloutNV.exe
 ```
 
 with a "Start in" path:
@@ -259,7 +259,8 @@ If Fallout New Vegas is installed on the SDCard, the Binary Path should be:
 
 
 ```
-D:\SteamLibrary\steamapps\common\Fallout New Vegas\skse64_loader.exe
+D:\SteamLibrary\steamapps\common\Fallout New Vegas\FalloutNV.exe
+```
 
 ```
 
