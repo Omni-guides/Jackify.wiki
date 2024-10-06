@@ -262,8 +262,6 @@ If Fallout New Vegas is installed on the SDCard, the Binary Path should be:
 D:\SteamLibrary\steamapps\common\Fallout New Vegas\FalloutNV.exe
 ```
 
-```
-
 with a "Start in" path:
 
 ```
