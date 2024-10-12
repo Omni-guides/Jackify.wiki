@@ -177,6 +177,10 @@ Browse to your Emissaries of Tux modlist directory, and select ModOrganizer.exe:
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLBrowseToMO2.png" width="600">
 
+Additionally, tick the checkbox next to "Only custom command". The window should now look like this:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Shared/Shared_STL-CustomCommand.png" width="600">
+
 Lastly, scroll down in the Steam Tinker Launch window until you see 'Proton Version', and change it to be "Proton Experimental":
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/EmissariesOfTux/EmissariesOfTux_STLProtonVer.png" width="600">
