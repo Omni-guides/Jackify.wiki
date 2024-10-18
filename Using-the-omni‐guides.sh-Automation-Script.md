@@ -24,6 +24,7 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 |  Fahluaan  |  |
 |  Winds of the North  |  |
 |  Elysium*  |  |
+|  Deckborn*  |  |
 
 *Reported success by other users.
 
