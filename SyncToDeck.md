@@ -28,7 +28,7 @@ Rsync uses the SSH (remote access) protocol to conenct two systems and transfer 
 sudo systemctl enable --now sshd
 ```
 
-You will be prompted to enter you 'deck' user password. As happens most of the time with Linux/SteamOS, if a command has *no output*, that ususally means it succeeded:
+You will be prompted to enter you 'deck' user password.
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_enableSSH.png" width="800">
 
