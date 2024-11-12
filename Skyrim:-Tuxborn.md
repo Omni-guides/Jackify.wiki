@@ -264,7 +264,7 @@ On Steam Deck, use either the Tuxborn - Deck profile and lock the framerate at 4
 
 Keep in mind that you are running a collection of mods, through the Proton compatibility layer - so save often, and maybe even make backups of your save-games, just in case ;)
 
-If you need help with any of the above, or better yet have another fix, tweak or workaround to help get these Modlists running on Linux, then please do stop by the #unofficial-linux-help channel on the Wabbajack Discord, I should be around so just @ me (@omni) on there!
+If you need help with any of the above, you can seek support from the #txbn-support channel of the [Aetherius Modding Discord](https://discord.gg/xRrHRsb5e9).
 
 Enjoy!
 
