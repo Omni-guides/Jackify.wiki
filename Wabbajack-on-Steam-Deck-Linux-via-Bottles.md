@@ -1,6 +1,8 @@
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackLinux/WabbajackLinuxBanner.png" width="1000">
 
+***
 ⚠️ ❗ This is extremely experimental at this time. I cannot guarantee that the full Wabbajack process completes successfully, even if Wabbajack says it did! ⚠️ ❗
+***
 
 This is all unofficial, please don't ask for support from Wabbajack Support staff in the way you would if you have an issue running Wabbajack on Windows, instead please seek assistance from the #unofficial-linux-help channel on the Official Wabbajack Discord. There have been many users involved at various stages of getting things this far, and a lot of trial and error and testing has been done before things were repeatable enough to form into a guide and offer it as an option for those running Linux as their primary OS - most recently Sulfur Nitride, blejusca, Ouroboros, iGhost  and trawzified on the Official Wabbajack Discord, but many, many more over the time. Thanks to all involved for getting this far!
 
