@@ -223,7 +223,7 @@ Lastly, scroll down in the Steam Tinker Launch window until you see 'Proton Vers
 
 Click Save and Play, and all being well, you should see the Begin Again splash screen, and then MO2 will be displayed:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_MO2Splash.png" width="400">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_MO2Splash.png" width="600">
 
 
 ---
@@ -259,7 +259,7 @@ D:\SteamLibrary\steamapps\common\Fallout New Vegas\FalloutNV.exe
 ```
 
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_MO2ExecutablesPathSD.png" width="400">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_MO2ExecutablesPathSD.png" width="600">
 
 Lastly for this step, click the Apply button, followed by OK.
 
