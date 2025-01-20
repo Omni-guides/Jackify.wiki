@@ -176,13 +176,13 @@ OR if Fallout New Vegas is installed on SDCard:
 Once the file is in the directory, we need to set the file as executable(adjust the path as needed):
 
 ```
-chmod +x /home/deck/.local/share/Steam/steamapps/common/Fallout\ New\ Vegas\FalloutNVPatcher
+chmod +x /home/deck/.local/share/Steam/steamapps/common/Fallout\ New\ Vegas/FalloutNVPatcher
 ```
 
 and then cd to the Fallout New Vegas diretory and run the patcher:
 
 ```
-cd /home/deck/.local/share/Steam/steamapps/common/Fallout\ New\ Vegas\ ; ./FalloutNVPatcher
+cd /home/deck/.local/share/Steam/steamapps/common/Fallout\ New\ Vegas ; ./FalloutNVPatcher
 ```
 It should output that the file was patched successfully:
 
