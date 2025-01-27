@@ -8,9 +8,9 @@
 
 ## Full Tuxborn Install Guide (SteamDeck)
 
-If you have enough disk space available on your Steam Deck, you can now carry out the entire download and installation of Tuxborn via Wabbajack entirely on the Steam Deck. The total space required for this would be ~337GB, though this is made up of both the Installation and the downloads (which can be deleted once the install is complete).
+If you have enough disk space available on your Steam Deck, you can now carry out the entire download and installation of Tuxborn via Wabbajack entirely on the Steam Deck. The total space required for this would be ~344GB, though this is made up of both the Installation and the downloads (which can be deleted once the install is complete).
 
-If you do not have enough disk space available, then you will need to run Wabbajack on another system, and then transfer the Installation directory from that other system, to your Steam Deck. You can see details on transferring from a Windows system to the Steam Deck <HERE>, and resume this guide from Step 3.
+If you do not have enough disk space available, then you will need to run Wabbajack on another system, and then transfer the Installation directory from that other system, to your Steam Deck. You can see details on transferring from a Windows system to the Steam Deck [here](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/SyncToDeck). Likewise, if you have already downloaded Tuxborn on another system and transferred it to the Deck, resume this guide from [Step 3](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/TuxbornSteamDeckFullInstall.md/#step-3---post-wabbajack-steps).
 
 If Wabbajack is new to you, or you haven't tried to run a Wabbajack Modlist on the deck before, the below process may seem very complicated and a daunting process. Not going to lie, it isn't the easiest thing to do in life, but it is very rewarding once complete!
 
