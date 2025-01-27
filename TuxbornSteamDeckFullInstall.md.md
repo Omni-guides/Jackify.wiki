@@ -44,7 +44,7 @@ Next, download the Wabbajack Application into the Wabbajack directory we created
 wget -O $HOME/Wabbajack/Wabbajack.exe https://github.com/wabbajack-tools/wabbajack/releases/latest/download/Wabbajack.exe
 ```
 
-Alternatively, just download it from [https://www.wabbajack.org/](wabbajack.org) via your browser and then copy or move it into the new Wabbajack directory. Either way, once you have a $HOME/Wabbajack/Wabbajack.exe in place, we're good to proceed.
+Alternatively, just download it from [wabbajack.org](https://www.wabbajack.org/) via your browser and then copy or move it into the new Wabbajack directory. Either way, once you have a $HOME/Wabbajack/Wabbajack.exe in place, we're good to proceed.
 
 
 #### 1.2 - Add Wabbajack.exe to Steam
