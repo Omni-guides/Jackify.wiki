@@ -15,11 +15,11 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 |  Licentia DECK  |  Fusion  |
 |  Eldryn  |  Anomaly  |
 |  Keizaal  |  Wasteland of Depravity*  |
-|  Living Skyrim 4  |  Masterstroke*  |
+|  Living Skyrim 4 (GE) |  Masterstroke*  |
 |  Nordic Souls  |  |
 |  Legends of the Frost  |  |
 |  The Phoenix Flavour  |  |
-|  Lost Legacy  |  |
+|  Lost Legacy (GE) |  |
 |  Morning Star  |  |
 |  Fahluaan  |  |
 |  Winds of the North  |  |
@@ -28,7 +28,11 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 
 *Reported success by other users.
 
-For best results, the script expects a newly installed and unchanged modlist directory from Wabbajack, and a newly created but untouched Non-Steam Game Entry in steam, as per the steps below. I'm aiming so that it doesn't matter the path to your modlist, but it's hard to capture all possibilities, so I'd recommend storing the Modlist Install directory in, for example, /home/USER/Games/Skyrim/Anvil.
+Entries noted with **(GE)** require Proton GE (latest version is fine) to be used. This is due to the requirement of dotnet4 being installed in the prefix for .Net Script Framework to work correctly.
+
+**PLEASE NOTE:** The Anvil modlist was used as an example in the below steps, _you should use the name of the modlist you are trying to install instead_.
+
+For best results, the script expects a newly installed and unchanged modlist directory from Wabbajack, and a newly created but untouched Non-Steam Game Entry in steam, as per the steps below. I'm aiming so that it doesn't matter the path to your modlist, but it's hard to capture all possibilities, so I'd recommend storing the Modlist Install directory in, for example, /home/USER/Games/Skyrim/Anvil, and calling the Steam Entry (e.g) "Skyrim - Anvil". 
 
 For a list of what the Automation Script does and doesn't do, please see the [Additional Notes](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/_new#additional-notes) at the end of this page.
 
