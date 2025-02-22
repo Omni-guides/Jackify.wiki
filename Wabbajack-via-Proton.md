@@ -66,7 +66,7 @@ With that set, close the properties window and click Play for the Wabbajack entr
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_WabbajackInstalling.png" width="600">
 
-Once done, the Wabbajack application itself should open up - **Close it down** before trying to use the application, and move on to Step 4.
+Once done, the Wabbajack application itself should open up - **Close it down** before trying to use the application, and move on to Step 3.
 
 
 ---
