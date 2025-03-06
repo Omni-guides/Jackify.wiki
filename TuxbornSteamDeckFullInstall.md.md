@@ -108,7 +108,7 @@ All being well, that should really be all that is needed. Start Wabbajack from S
 
 #### 2.2 Install from Disk (Once Tuxborn is available from the Wabbajack Gallery, this will be updated)
 
-Until Tuxborn becomes available directly from the Wabbajack Modlist Gallery, you will need to manually download the Wabbajack file from here: [Tuxborn Nexus Mods](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=540642&game_id=1704). This will download a .zip file, and you will need to extract the Tuxborn.wabbajack file from inside the zip file. This will be far easier once Tuxborn is on the Wabbajack Gallery, which should happen soon!
+Until Tuxborn becomes available directly from the Wabbajack Modlist Gallery, you will need to manually download the Wabbajack file from here: [Tuxborn Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/114206?tab=files). This will download a .zip file, and you will need to extract the Tuxborn.wabbajack file from inside the zip file. This will be far easier once Tuxborn is on the Wabbajack Gallery, which should happen soon!
 
 Back in Wabbajack, once the Nexus Login is done, use the "back" arrow in the top left to return to the main Wabbajack menu, and click "Install from disk":
 
