@@ -2,7 +2,7 @@ The following is a copy and paste of instructions posted in the Wabbajack Discor
 
 It will be fleshed out and expanded upon as time goes and more progress is made.
 
-====================================
+====================================  
 (From @Little)
 If you want to run VRAMr v14 on Linux (MO2 only)
 
