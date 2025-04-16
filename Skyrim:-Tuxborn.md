@@ -128,7 +128,7 @@ Back in Wabbajack, once the Nexus Login is done, use the "back" arrow in the top
 
 Click the three dots next to the "Target Modlist" line. A file browser window should appear - use it browse to the extracted Tuxborn.wabbajack file (NOTE. *Not* the .zip file, you must unzip this to access the Tuxborn.wabbajack file). Fill in the Install and Downloads directories using their Z:\ paths. I recommend following the paths as above:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/WabbajackProton_WabbajackInstallPaths-Deck.png" width="300">
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/WabbajackProton_WabbajackInstallPaths-Deck.png" width="400">
 
 This will keep the Install directory and Downloads directory separate, which will be a benefit in future as the Downloads directory can be deleted once things are all up and running correctly, to free up some space.
 
