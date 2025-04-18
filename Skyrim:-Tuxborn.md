@@ -198,9 +198,9 @@ To create the Proton Prefix and register Tuxborn with Steam so that this all wor
 
 #### 3.4 Automated Install Script
 
-To run the required post-install steps automatically, you can run my automation script directly from GitHub [(source)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/binaries/omni-guides.sh) by pasting the following command in a konsole window and following the on-screen instructions:
+To run the required post-install steps automatically, you can run my automation script directly from GitHub [(source)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/binaries/omni-guides-testing.sh) by pasting the following command in a konsole window and following the on-screen instructions:
 
-`bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-Linux/main/binaries/omni-guides.sh)`
+`bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-Linux/main/binaries/omni-guides-testing.sh)`
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_RunScript.png" width="600">
 
