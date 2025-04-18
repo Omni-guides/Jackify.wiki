@@ -200,7 +200,7 @@ Switch to the Compatibility tab, tick the box for "Force the use of a specific S
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-ProtonNonSteamGame.png" width="600">
 
-#### 3.3 Run once and reboot
+#### 3.3 Run once and close MO2
 
 To create the Proton Prefix and register Tuxborn with Steam so that this all works, you need to click Play on your Tuxborn entry in Steam, and **whether it loads Mod Organizer 2 successfully or not**, you _must close it down and move on to the next steps_, it will not work if you jump ahead and try to play the game at this stage.
 
