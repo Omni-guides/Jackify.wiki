@@ -212,6 +212,8 @@ To run the required post-install steps automatically, you can run my automation 
 bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-Linux/main/binaries/omni-guides-testing.sh)
 ```
 
+(**Screenshots may differ slightly as the install script continues to be developed**)
+
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_RunScript.png" width="600">
 
 A banner and a short note will be displayed, and a request to press any key to continue:
