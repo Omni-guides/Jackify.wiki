@@ -16,6 +16,8 @@ If you do not have enough disk space available, then you will need to run Wabbaj
 
 If Wabbajack is new to you, or you haven't tried to run a Wabbajack Modlist on the deck before, the below process may seem very complicated and a daunting process. Not going to lie, it isn't the easiest thing to do in life, but it is very rewarding once complete!
 
+You **will** need to have set a _sudo_ password for your user. On Steam Deck, if you haven't already, you can see how to do this [here](https://www.gamingonlinux.com/guides/view/how-to-set-change-and-reset-your-steamos-steam-deck-desktop-sudo-password/).
+
 ----
 
 ⚠️ ❗ Wabbajack is **not** officially supported on SteamOS/Linux. You **WILL** get crashes, failed downloads, errors about 7z.exe, incomplete installations (rarely) and other buggy issues - mostly since the move to Wabbajack 4. I'm working to make this better, but for now you will just need to keep hitting retry. ⚠️ ❗
