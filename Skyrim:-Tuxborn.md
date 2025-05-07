@@ -242,10 +242,9 @@ Lastly, you will be asked if you want to set the resolution. This is optional bu
 
 ### STEP 4 - Profiles, Known Crashes and Launching the game
 
-#### 4.1 BFCO Gamepad Controls Fix, and Profile selection
-
-
 ⚠️ ❗ STEAM DECK USERS: DO NOT TRY TO USE THE TOUCH SCREEN TO INTERACT WITH MO2 IN DESKTOP MODE, IT WILL CRASH. INSTEAD HOLD DOWN THE 'STEAM' BUTTON AND USE THE TRACK PAD TO CONTROL THE MOUSE POINTER AND CLICK AS NEEDED ⚠️ ❗
+
+#### 4.1 BFCO Gamepad Controls Fix, and Profile selection
 
 Finally, everything should be in place.
 
