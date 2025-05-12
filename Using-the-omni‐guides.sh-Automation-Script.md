@@ -36,6 +36,8 @@ Entries noted with **(GE)** require Proton GE (latest version is fine) to be use
 
 For best results, the script expects a newly installed and unchanged modlist directory from Wabbajack, and a newly created but untouched Non-Steam Game Entry in steam, as per the steps below. I'm aiming so that it doesn't matter the path to your modlist, but it's hard to capture all possibilities, so I'd recommend storing the Modlist Install directory in, for example, /home/USER/Games/Skyrim/Anvil, and calling the Steam Entry (e.g) "Skyrim - Anvil", "Skyrim - Lost Legacy", "Skyrim - Living Skyrim 4", and so on.
 
+⚠️ ❗ STEAM DECK USERS: DO NOT TRY TO USE THE TOUCH SCREEN TO INTERACT WITH MO2 IN DESKTOP MODE, IT WILL CRASH. INSTEAD HOLD DOWN THE 'STEAM' BUTTON AND USE THE TRACK PAD TO CONTROL THE MOUSE POINTER AND CLICK AS NEEDED ⚠️ ❗
+
 Please do let me know if all or part of the script doesn't work on your platform and I'll try to expand the compatibility - this will help us all.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
