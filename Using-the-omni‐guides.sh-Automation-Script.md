@@ -17,7 +17,7 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 |  Licentia DECK  |  Fusion  |
 |  Eldryn  |  Anomaly  |
 |  Keizaal  |  Wasteland of Depravity*  |
-|  Living Skyrim 4 (GE) |  Masterstroke*  |
+|  Living Skyrim 4 (GE) |    |
 |  Nordic Souls  |  |
 |  Legends of the Frost  |  |
 |  The Phoenix Flavour  |  |
@@ -27,6 +27,7 @@ Only Skyrim Special Edition and Fallout 4 are supported at this time - the older
 |  Winds of the North  |  |
 |  Elysium*  |  |
 |  Deckborn*  |  |
+| Masterstroke* | |
 
 *Reported success by other users.
 
