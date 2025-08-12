@@ -54,7 +54,7 @@ Add Wabbajack.exe to Steam by using the "Add a Non-Steam Game to My Library" fun
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
 
-Once added, right click the new entry and go to Properties. Change the name to simply "Wabbajack", followed by clicking the Compatibility tab, and set it to use "Proton 9.0-4" (Do not use Proton 10, or Proton Experimental as in the screenshots below - it recently also updated to Proton 10, which breaks the current process needed to get Wabbajack to run successfully. Stick with Proton 9 for now):
+Once added, right click the new entry and go to Properties. Change the name to simply "Wabbajack", followed by clicking the Compatibility tab, and set it to use "Proton - Experimental":
 
 <img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_SteamProperties.png" width="600">
 
