@@ -164,8 +164,6 @@ Click the **Run** button (play icon).
 
 You may get a warning about some missing `.ini` files. This is expected; just click OK.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-MissingINIs.png" width="600">
-
 If you're not playing on Steam Deck, head to the conclusion and you’re done!  
 
 Deck users: close the game down again if you launched it, as you can now change back to Game Mode to run the game after reading the Conclusion.
