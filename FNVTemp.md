@@ -8,7 +8,7 @@ Begin Again is a modlist focused on bringing the gameplay feel of later Fallout 
 
 ## Instructions
 
-**Tested on Begin Again v3.0.1**
+**Tested on Begin Again v4.0.2**
 
 This guide covers getting the Modlist running on Linux, it does **not** cover downloading the Modlist via Wabbajack itself. You can follow the [guides on this github](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki) for running Wabbajack to install the modlist itself.
 
@@ -152,6 +152,10 @@ SDCard users who earlier needed to add the STEAM_COMPAT_MOUNTS launch option, th
 STEAM_COMPAT_DATA_PATH="/run/media/mmcblk0p1/steamapps/compatdata/22380" STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
 ```
 
+It should look something like so:
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-CompatDataPath.png" width="600">
+
 ## Step 6 - Click Play!
 
 In Mod Organizer 2, ensure the dropdown menu in the top-right is set to "Begin Again" (or whatever the main game executable profile is named for the modlist).
@@ -159,6 +163,8 @@ In Mod Organizer 2, ensure the dropdown menu in the top-right is set to "Begin A
 Click the **Run** button (play icon).
 
 You may get a warning about some missing `.ini` files. This is expected; just click OK.
+
+<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-MissingINIs.png" width="600">
 
 If you're not playing on Steam Deck, head to the conclusion and you’re done!  
 
