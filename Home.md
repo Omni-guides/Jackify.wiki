@@ -1,4 +1,4 @@
-<img src="assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
+<img src="https://github.com/Omni-guides/Jackify/blob/main/assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
 
 <div align="center">
 
