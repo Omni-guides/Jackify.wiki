@@ -1,76 +1,80 @@
-[![Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackModlistsBanner2.png)](https://github.com/Omni-guides/Wabbajack-Modlist-Linux)
+<img src="assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
 
-<p align="center"><b>Wabbajack Application -</b>
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Wabbajack-via-Proton">Wabbajack on Deck/PC via Proton (Recommended) ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Wabbajack-on-Linux-via-Wine">Wabbajack on Linux via Wine (PC only)</a>
-</p>
+<div align="center">
 
-<p align="center"><b>Skyrim (Deck/PC) -</b>
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Tuxborn">Tuxborn</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Licentia-DECK">Licentia DECK</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Legends-of-the-Frost">Legends of the Frost</a>
-</p>
+[Wiki](https://github.com/Omni-guides/Jackify/wiki) | [Nexus](https://www.nexusmods.com/site/mods/1427) | [Download](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=5807&game_id=2295) | [Wabbajack Discord](https://discord.gg/wabbajack) | [Jackify Issues](https://github.com/Omni-guides/Jackify/issues) | [Legacy Guides](https://github.com/Omni-guides/Jackify/tree/master/Legacy) | [Ko-fi](https://ko-fi.com/omni1)
 
-<p align="center"><b>Skyrim (PC Only) -</b>
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide-(Anvil)">Anvil</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Nordic-Souls">Nordic Souls</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Keizaal">Keizaal</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Living-Skyrim-4">Living Skyrim 4</a>
-</p>
+</div>
+  
+---
 
-<p align="center"><b>Enderal (Deck/PC) -</b>
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Enderal:-Emissaries-of-Tux">Emissaries of Tux</a>
-</p>
-
-<p align="center"><b>Fallout (Deck/PC) -</b>
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Fallout-4:-Welcome-to-Paradise">Fallout 4: Welcome to Paradise</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Fallout-NV:-Begin-Again">Fallout New Vegas: Begin Again</a>
-</p>
-
-<p align="center"><b>Performance -</b>
-<a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Performance-Guide">Ouroboros' Excellent Performance Guide</a>
-</p>
-
-
-<p align="center"><b>Other -</b>
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki">Home</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Using-the-omni%E2%80%90guides.sh-Automation-Script">Automation Script</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide-(Anvil)">General Linux</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/ENB,-Reshade-and-Community-Shaders">ENB & Community Shaders</a> ·
-  <a href="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Troubleshooting-and-FAQ">Troubleshooting & FAQ</a> 
-</p>
+# WIKI UNDER COMPLETE REWORK
 
 ---
 
-DISCLAIMER - I am not affiliated with the Wabbajack group in any way, just a gamer trying to help other gamers. You may be able to get assistance with this guide from the #unofficial-linux-help channel of the main [Official Wabbajack Discord](https://discord.gg/wabbajack), but it may be best to @ me on Discord (@omni). Due to this being an unofficial guide, assistance on this from Wabbajack support directly, or the Modlist developers, is highly unlikely.
+# Jackify - Linux Modlist Management
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+Welcome to Jackify, a Linux and Steam Deck solution for Wabbajack modlist management!
 
-***
+## What is Jackify?
 
-## Introduction
+Jackify is a native Linux application that automates the entire process of installing, configuring, and managing Wabbajack modlists on Linux systems and Steam Deck. Gone are the days of fighting with WINE, WebView issues, or manual setup scripts - Jackify handles all the technical complexity for you.
 
-The contained guides are a work in progress, based mostly on my own tests and collaboration with multiple users posting in the #unofficial-linux-help channel of the [Official Wabbajack Discord](https://discord.gg/wabbajack). With thanks to all involved. Feedback is always welcome.
+Jackify is hobby project - keep that in mind when asking for support or reporting issues. It is currently in early development with the first public alpha release now available. The WILL BE BUGS and improvements made over time - for example the GUI is functional, but needs work.
 
-Please note that Pull Requests to this github for small issues may have the suggested change applied without performing a merge. Please create an Issue describing the correction instead.
+### The Journey from bash scripts to full automation
 
-### Wabbajack Application
+If you're coming from the world of my previous Wabbajack-on-Linux scripts, you'll hopefully appreciate what Jackify brings to the table. For those familiar with the old process, you'll remember the pain points: Inconsistent success rates of running Wabbajack via Proton or WINE, UI bugs, Steam Library detection issues and more. Jackify aims to eliminate all of them.
 
-You can now run Wabbajack itself on Linux (Both SteamOS/Deck and other distros) via Proton or Wine. Configuring via Proton is the preferred method because it should be the same for any platform that has Steam. If you really prefer not to, then you can use base Wine (not Steam Deck).
+I've taken all that I have experienced in the last couple of years, worked closely with long-standing regular members of the "Wabbajack on Linux" community to create an application that, hopefully, "just works". A huge thanks to the community members that have helped in brainstorming and testing the application throughout development so far.
 
-### Automated Configuration
+### Key Benefits
 
-While the guides include the step by step process to get a Modlist up and running, I have created an Automated Modlist Install script, with the aim of drastically reducing the work needed to get up and running. Currently, the Automation script takes care of around 90% of the steps needed.
+- **Simple Modlist Installation**: Install modlists with minimal user input - just select your modlist, set your directories, and let Jackify handle the rest
+- **Automatic Steam Integration**: Creates and configures Steam shortcuts automatically with proper Proton settings, launch options, and even custom artwork where available
+- **Interface Options**: Both GUI and CLI options available, designed with usability in mind rather than just functionality
+- **Game Support**: Works with modlists for Skyrim, Fallout 4, New Vegas, Oblivion, Enderal, and more, with ongoing expansion of supported games
 
-If you wish to carry out the steps manually because you want to learn the process, or simply enjoy tinkering, then absolutely feel free to follow the steps contained in each guide. Otherwise, you can find the Automation Script and instructions for use here - [Using the Omni-Guides Automation Script](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Using-the-omni%E2%80%90guides.sh-Automation-Script).
+## Quick Start
 
-### Manual Configuration
-The steps included in each guide have been used to get Wabbajack Modlists running on Linux, but not the Wabbajack application itself. As it stands, there is currently **no way** to run Wabbajack itself on Linux - the best efforts so far still result in instability and lack of function. With the steps in this guide, I have confirmed success with Modlists for Skyrim, Fallout 4, Oblivion, Fallout New Vegas, and more, and on platforms such as Steam Deck (SteamOS/Arch), Garuda Linux (Arch) and Fedora/Nobara - though the process should be largely the same for most Linux distros.
+**New to Jackify?** Start here:
 
-Steam Deck users can follow the Modlist-specific guides linked, to get step-by-step instructions to get you up and running for your chosen Modlist.
+1. **[User Guide](JackifyWikiUserGuide.md)** - Complete step-by-step instructions for installing and using Jackify
+2. **[System Requirements](JackifyWikiUserGuide.md#installation-and-first-run)** - What you need before getting started
 
-For general Linux systems (i.e. not the Steam Deck), you can follow either the modlist-specific guides listed, including those listed under the "PC Only" section, or follow the steps in the [General Linux](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/General-Linux-Guide-(Anvil)) guide. This General Linux guide uses Anvil as an example list, but you can replace it with your Modlist of choice, the steps should be largely the same. If you have some issues, you could check the Modlist specific guides in case there are additional steps that may assist in running your chosen Modlist.
+## Documentation
 
-Finally, if you're a Modlist developer and you want me to test your Modlist, let me know! Happy gaming!
+### For Users
+- **[User Guide](JackifyWikiUserGuide.md)** - Complete usage instructions, workflows, and troubleshooting
 
-***
+### Advanced Information
+- **[Technical Guide](JackifyWikiTechnicalGuide.md)** - A deeper dive into Steam integration, architecture, and advanced features
+- **[Roadmap](JackifyWikiRoadmap.md)** - Coming soon, a roadmap of planned features.
+
+## System Requirements
+
+**Essential Requirements:**
+- Linux system (Steam Deck, Ubuntu, Fedora/Nobara, Arch/CachyOS, etc.)
+- Steam (installed and logged in)
+- Proton Experimental (via Steam)
+- Nexus Mods Premium subscription (Non-premium support coming soon)
+- 7-Zip (for AppImage extraction)
+- FUSE (pre-installed on most distributions)
+
+## Community & Support
+
+### Getting Help
+- **[User Guide Troubleshooting](JackifyWikiUserGuide.md#troubleshooting-when-things-go-wrong)** - Common issues and solutions
+- **[Wabbajack Discord](https://discord.gg/wabbajack)** - #unofficial-linux-help channel
+- **[GitHub Issues](https://github.com/Omni-guides/Jackify/issues)** - Bug reports and feature requests
+
+### Contributing
+- **Feedback**: Report issues and suggest improvements
+- **Testing**: Help test new features and modlist compatibility
+- **Documentation**: Spotted an error or something that is unclear? Let me know in a [GitHub Issue](https://github.com/Omni-guides/Jackify/issues)
+- **Development**: Currently in this early stage of development, please use [GitHub Issues](https://github.com/Omni-guides/Jackify/issues) rather than PRs. This may change in future.
+
+
+---
+
+*Ready to get started? Continue to the [User Guide](JackifyWikiUserGuide.md) for step-by-step instructions.*
