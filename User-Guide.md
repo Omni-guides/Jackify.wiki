@@ -22,7 +22,7 @@ This guide provides step-by-step instructions for using Jackify to install, conf
 
 Jackify is primarily distributed through Nexus Mods. Releases on Github are planned in the very near future, but for now the preference is to download Jackify from Nexus Mods.
 
-1. **Visit the Jackify mod page on Nexus Mods** - You can download Jackify from Nexus Mods by clicking <here>.
+1. **Visit the Jackify mod page on Nexus Mods** - You can download Jackify from [NexusMods](https://www.nexusmods.com/site/mods/1427).
 2. **Download the latest version** - Click the "Download" button to get the latest Jackify 7z archive. While I'd prefer to just supply the AppImage file itself, Nexus Mods does not support this file type directly, so it has to be zipped up.
 
 <img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyNexusMods_DownloadPage.png" alt="Nexus Mods Download Page" width="700">  
