@@ -1,4 +1,4 @@
-<img src="assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
 
 <div align="center">
 
@@ -25,7 +25,7 @@ Jackify is primarily distributed through Nexus Mods. Releases on Github are plan
 1. **Visit the Jackify mod page on Nexus Mods** - You can download Jackify from Nexus Mods by clicking <here>.
 2. **Download the latest version** - Click the "Download" button to get the latest Jackify 7z archive. While I'd prefer to just supply the AppImage file itself, Nexus Mods does not support this file type directly, so it has to be zipped up.
 
-<img src="assets/images/wiki/UserGuide/JackifyNexusMods_DownloadPage.png" alt="Nexus Mods Download Page" width="700">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyNexusMods_DownloadPage.png" alt="Nexus Mods Download Page" width="700">  
 
 *Nexus Mods page showing Jackify mod with download button highlighted*
 
@@ -45,7 +45,7 @@ chmod +x Jackify.AppImage
 ```
 You could chose to create a specific Jackify directory in your home directory, like so:
 
-<img src="assets/images/wiki/UserGuide/JackifyTerminal_InstallationProcess.png" alt="Terminal Installation Process" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyTerminal_InstallationProcess.png" alt="Terminal Installation Process" width="800">  
 
 *Screenshot: Terminal showing the 7z extraction command, chmod command, and successful AppImage execution*
 
@@ -74,7 +74,7 @@ That's it! Jackify handles everything else automatically.
 
 When you first launch Jackify, you'll see the main menu with two primary options:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_MainMenu.png" alt="Jackify Main Menu" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_MainMenu.png" alt="Jackify Main Menu" width="800">  
 
 *The Jackify main menu presents two options: Modlist Tasks for all functionality, and Coming Soon for future features*
 
@@ -84,7 +84,7 @@ When you first launch Jackify, you'll see the main menu with two primary options
 
 All current modlist operations are accessed through "Modlist Tasks".
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_ModlistTasksMenu.png" alt="Modlist Tasks Menu" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_ModlistTasksMenu.png" alt="Modlist Tasks Menu" width="800">  
 
 *The Modlist Tasks menu provides access to installation and management functions*
 
@@ -106,7 +106,7 @@ Fromt he Modlist Tasks menu, click the Install a Modlist button.
 
 The installation interface contains all the configuration options needed to install and configure a modlist:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_Blank.png" alt="Install a Modlist - Initial Screen" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_Blank.png" alt="Install a Modlist - Initial Screen" width="800">  
 
 *The initial installation screen shows all the configuration options you'll need to complete: game selection, modlist choice, directories, API key, and preferences*
 
@@ -114,7 +114,7 @@ The installation interface contains all the configuration options needed to inst
 
 Start by choosing which game you want to install a modlist for. 
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SelectGame.png" alt="Game Selection Screen" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SelectGame.png" alt="Game Selection Screen" width="800">  
 
 *Game selection showing the full range of supported titles*
 
@@ -134,7 +134,7 @@ Start by choosing which game you want to install a modlist for.
 
 Once you've selected your game, you can browse available modlists. This is where Jackify's integration with the Wabbajack ecosystem comes through - it pulls live data about modlist availability, sizes, and status.
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SelectModlist.png" alt="Modlist Browser Table" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SelectModlist.png" alt="Modlist Browser Table" width="800">  
 
 *The modlist browser shows comprehensive information including download sizes, install sizes, total space requirements, and current status*
 
@@ -152,7 +152,7 @@ Jackify provides a modlist search function, as well as NSFW filtering:
 
 When you're looking for specific modlists or want to narrow down options, the search function lets you filter by name:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SearchModlist.png" alt="Modlist Search" width="500">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SearchModlist.png" alt="Modlist Search" width="500">  
 
 *Search functionality helps you quickly find specific modlists in large catalogs*
 
@@ -160,7 +160,7 @@ When you're looking for specific modlists or want to narrow down options, the se
 
 Jackify respects user preferences around content and shows clear indicators for modlist status:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SearchModlist_NSFW_DOWN.png" alt="NSFW and Status Filters" width="500">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SearchModlist_NSFW_DOWN.png" alt="NSFW and Status Filters" width="500">  
 
 *NSFW filtering and status indicators help you avoid unsuitable or unavailable content*
 
@@ -170,7 +170,7 @@ By default, NSFW content is hidden to maintain family-friendly defaults, but you
 
 If you already have the .wabbajack file for your desired modlist downloaded, or it's just not available via the Wabbajack Modlist List, you can use your own .wabbajack file using the "Use .wabbajack file" tab at the top:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_WabbajackFile.png" alt="Custom Wabbajack File Selection" width="500">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_WabbajackFile.png" alt="Custom Wabbajack File Selection" width="500">  
 
 *The custom file option supports community modlists, beta versions, or personal modlist projects*
 
@@ -183,7 +183,7 @@ This is particularly useful for:
 
 Directory configuration is where you will select where you want the modlist installed, and where you want the mod archives to be downloaded to:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_FilledDirectories.png" alt="Directory Selection" width="600">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_FilledDirectories.png" alt="Directory Selection" width="600">  
 
 *Directory configuration showing the distinction between installation location (where the modlist lives) and download location (temporary storage for mod files)*
 
@@ -203,7 +203,7 @@ Jackify has built-in protection to ensure you don't accidentally overwrite the w
 
 This step connects Jackify to your Nexus Mods account for automated downloads. The API key is like a passcode that lets Jackify download mods on your behalf. While there are plans to replace this API Key requirement, this is the only option for now. The UI provides a link to where you will find your Nexus API Key, and has an optional Save function to keep the key stored locally on your system, encrypted.
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_Modlist_NexusAPIKeyEmtpy.png" alt="Nexus API Key Input" width="600">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_Modlist_NexusAPIKeyEmtpy.png" alt="Nexus API Key Input" width="600">  
 
 *The API key input includes helpful instructions and links to generate your key*
 
@@ -214,7 +214,7 @@ This step connects Jackify to your Nexus Mods account for automated downloads. T
 4. Copy the key and paste it into Jackify
 5. Optionally save your key by checking the box
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_NexusAPIKeyFilled.png" alt="Nexus API Key Filled" width="600">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_NexusAPIKeyFilled.png" alt="Nexus API Key Filled" width="600">  
 
 *Once entered, the API key is validated and stored securely for future use*
 
@@ -226,7 +226,7 @@ Jackify validates your API key and optionally stores it securely for future modl
 
 The final configuration step involves setting display preferences:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SelectResolution.png" alt="Resolution Configuration" width="600">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_SelectResolution.png" alt="Resolution Configuration" width="600">  
 
 *Resolution configuration ensures your modlist is optimized for your display setup*
 
@@ -236,7 +236,7 @@ The final configuration step involves setting display preferences:
 
 Once all configuration options are set, the actual installation begins. This is where Jackify's automation kicks in.
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_StartInstallation.png" alt="Installation Progress" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_InstallAModlist_StartInstallation.png" alt="Installation Progress" width="800">  
 
 *The installation progress screen provides real-time feedback on download and installation status*
 
@@ -258,7 +258,7 @@ Not everyone starts from scratch - you might have modlists from previous install
 
 If you have a modlist that was installed with some other method (perhaps following old guides) and want to integrate it properly with Steam, the "Configure New Modlist (Post-Download)" option is what you need.
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_ConfigureNewModlist_Blank.png" alt="Configure New Modlist - Initial" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_ConfigureNewModlist_Blank.png" alt="Configure New Modlist - Initial" width="800">  
 
 *The initial configuration screen for existing modlists focuses on locating your installation and setting up Steam integration*
 
@@ -272,7 +272,7 @@ This workflow assumes you have a working modlist installation but need Jackify t
 
 The key step is pointing Jackify to your existing ModOrganizer.exe file. This tells Jackify where your modlist is installed and lets it analyze the configuration:
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_ConfigureNewModlist_BrowseToMO2.png" alt="Configure New Modlist - Browse to MO2" width="800"> 
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_ConfigureNewModlist_BrowseToMO2.png" alt="Configure New Modlist - Browse to MO2" width="800"> 
 
 *Browse to locate your ModOrganizer.exe file - Jackify will analyze the installation and configure Steam integration automatically*
 
@@ -283,7 +283,7 @@ The key step is pointing Jackify to your existing ModOrganizer.exe file. This te
 
 #### Completing Configuration
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_ConfigureNewModlist_Filled.png" alt="Configure New Modlist - Completed" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_ConfigureNewModlist_Filled.png" alt="Configure New Modlist - Completed" width="800">  
 
 *The completed configuration shows Jackify's analysis of your existing installation and proposed Steam integration settings*
 
@@ -300,13 +300,13 @@ Once complete, you should be good to click play in steam, and launch the modlist
 
 Sometimes you may want to reconfigure modlists that are already in Steam, perhaps from a previous install, or if something went wrong during the install process.
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_ConfigureExistingModlist_Blank.png" alt="Configure Existing Modlist - Interface" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_ConfigureExistingModlist_Blank.png" alt="Configure Existing Modlist - Interface" width="800">  
 
 *The reconfiguration interface lets you update settings while preserving existing Steam integration*
 
 Jackify detects existing modlists in your Steam library and presents them for reconfiguration. 
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_ConfigureExisting_SelectModlist.png" alt="Configure Existing Modlist - Selection" width="600">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_ConfigureExisting_SelectModlist.png" alt="Configure Existing Modlist - Selection" width="600">  
 
 *Jackify can detect existing modlist shortcuts in Steam and reconfigure them*
 
@@ -326,7 +326,7 @@ Launch Jackify with the `--cli` flag to access the text-based interface:
 ./Jackify.AppImage --cli
 ```
 
-<img src="assets/images/wiki/UserGuide/JackifyCLI_MainMenu.png" alt="CLI Main Menu" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyCLI_MainMenu.png" alt="CLI Main Menu" width="800">  
 
 *The CLI main menu provides the same functionality as the GUI but in a text-based interface suitable for remote access or automation*
 
@@ -334,7 +334,7 @@ Launch Jackify with the `--cli` flag to access the text-based interface:
 
 The CLI uses a menu-driven approach that mirrors the GUI functionality:
 
-<img src="assets/images/wiki/UserGuide/JackifyCLI_ModlistTasksMenu.png" alt="CLI Installation Menu" width="800">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyCLI_ModlistTasksMenu.png" alt="CLI Installation Menu" width="800">  
 
 *CLI installation menus provide step-by-step text interfaces with the same configuration options as the GUI*
 
@@ -359,7 +359,7 @@ The GUI has a Settings menu that allows you to configure certain aspects of Jack
 - **Set/Clear Nexus API Key**: Set or clear the stored API Key
 - **Default Directory Paths**: Set the default directories that will be shown in the Install a Modlist workflow, this can make it simpler for future modlists if you have a standard directory structure.
 
-<img src="assets/images/wiki/UserGuide/JackifyGUI_SettingsMenu.png" alt="GUI Settings Menu" width="600">  
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/JackifyGUI_SettingsMenu.png" alt="GUI Settings Menu" width="600">  
 
 *GUI Settings Menu that allows various configuration and default setting*
 
