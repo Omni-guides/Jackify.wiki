@@ -1,4 +1,4 @@
-![Sovngarde Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-Logo.png)
+![Sovngarde Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-Logo.png)
 
 [Sovngarde](https://github.com/Lost-Outpost/sovngarde/) _Sovngarde is a lightweight Legacy of the Dragonborn modlist with a minimal yet beautiful visual overhaul and the highest quality quest content. Included is full creation club support and a suite of balance mods to tie it all together with my own cut of simonrim._
 
@@ -64,23 +64,23 @@ sudo chmod -R 755 /run/media/mmcblk0p1/Games/Skyrim/Sovngarde
 
 The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library". The latest version of Steam should use the regular File Browser from your system, older versions of Steam had a built-in file browser.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-AddNonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-AddNonSteamGame.png)
 
 Click Browse:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-BrowseNonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-BrowseNonSteamGame.png)
 
 Browse to the path of your modlist. e.g. /home/deck/Games/Skyrim/Sovngarde, select ModOrganizer.exe, and click Open.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-AddMO2NonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-AddMO2NonSteamGame.png)
 
 Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Sovngarde":
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-PropertiesNonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-PropertiesNonSteamGame.png)
 
 Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I use Proton 8.0-3 which was the latest stable Proton version provided by Valve at time of writing..
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-ProtonNonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-ProtonNonSteamGame.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the ModOrganizer.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -133,7 +133,7 @@ With this setting now in place, MO2 will have visibility of the required .local 
 
 Click play on this new entry "Skyrim - Sovngarde" (or whatever you renamed it to) in Steam - Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/MO2DownloadsError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/MO2DownloadsError.png)
 
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in  Konsole terminal, run:
 
@@ -145,7 +145,7 @@ then re-run "Skyrim - Sovngarde" from Steam.
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2PortableError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
@@ -155,11 +155,11 @@ Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 
 If you installed vanilla Skyrim to an SD Card or a different Library location, then you will have to browse to that location, or the equivalent SD Card path in /run/media/mmcblk0p1, which will be mounted inside Proton as the E: Drive.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
 
 The splash screen for Sovngarde should hopefully now appear:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-MO2Splash.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-MO2Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
@@ -169,7 +169,7 @@ I usually just hit "Yes" and move on with my life.
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2ExecutablesCog.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2ExecutablesCog.png)
 
 For the Sovngarde executable, we need to point MO2 at a file that may not actually exist yet (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
  
@@ -179,7 +179,7 @@ The path you need for the Sovngarde application will be:
 Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition\skse64_loader.exe
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-MO2Executables.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-MO2Executables.png)
 
 If you installed vanilla Skyrim to an SD Card, then you will have to replace with the above with the equivalent path in /run/media/mmcblk0p1.
 
@@ -191,11 +191,11 @@ While ENB can work under Linux, it is likely going to badly impact performance o
 
 To disable ENB for Sovngarde, we just need to disable the mods under the 'ENBSERIES' category in MO2:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-DisableENB.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-DisableENB.png)
 
 We also need to make sure that there are no ENB leftovers from the Rootbuilder function. Click the Tools menu at the top of MO2, then select Tool Plugins, Root Builder, then Clear:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ClearRootBuilder.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/ClearRootBuilder.png)
 
 ---
 
@@ -231,11 +231,11 @@ APPID=`protontricks -l | grep -i "Sovngarde" | awk {'print $NF'} | sed 's:^.\(.*
 
 Next, we should set the resolution so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. To do this in MO2, we can open the INI Editor:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/LegendsOfTheFrost/Frost_INIEditor.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/LegendsOfTheFrost/Frost_INIEditor.png)
 
 Select the "skyrimprefs.ini" tab, and then edit in the lower pane for your desired resolution:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/LegendsOfTheFrost/Frost_SetResolution.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/LegendsOfTheFrost/Frost_SetResolution.png)
 
 Finally, click the Save button and close the window to accept the changes
 
@@ -267,7 +267,7 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Sovngarde/Sovngarde-GameMainMenu.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Sovngarde/Sovngarde-GameMainMenu.png)
 
 
 
@@ -289,11 +289,11 @@ Next up is the requirement of vcredist2022. Unfortunately this isn't available d
 APPID=`protontricks -l | grep -i "Sovngarde" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallComplete.png)
 
 Alternatively, **If you prefer to run this manually**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
@@ -315,13 +315,13 @@ Finally, run the installer:
 wine vc_redist.x64.exe
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4WineShell.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4WineShell.png)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallComplete.png)
 
 When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 

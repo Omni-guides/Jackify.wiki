@@ -1,4 +1,4 @@
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackLinux/WabbajackLinuxBanner.png" width="1000">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackLinux/WabbajackLinuxBanner.png" width="1000">
 
 # How to transfer files to Steam Deck (New Install & Modlist Update)
 
@@ -10,7 +10,7 @@ _**PLEASE NOTE:** I cannot be held responsible for anything negative that happen
 
 For all methods described here, you will need to have already set a password for the deck user on your Steam Deck. If you haven't already done so, you can follow Valve's guidance:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_SteamPasswd.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_SteamPasswd.png" width="800">
 
 ### Enable SSH on the Steam Deck
 
@@ -22,7 +22,7 @@ sudo systemctl enable --now sshd
 
 You will be prompted to enter you 'deck' user password.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_enableSSH.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_enableSSH.png" width="800">
 
 ## Option 1 (Recommended): WinSCP - a free file manager for Windows supporting FTP, SFTP, S3 and WebDAV.
 
@@ -30,7 +30,7 @@ Download WinSCP from [here](https://winscp.net/eng/download.php) on your Windows
 
 Once downloaded, install it, then open WinSCP, you will be presented with a Login Configuration window.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_LoginConfig.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_LoginConfig.png" width="600">
 
 Keep "SFTP" selected as the File protocol, enter the IP Address of your Steam Deck in the "Host name" text box. Keep the port as 22, and enter "deck" as the User name. You can leave the password box blank for now.
 
@@ -40,11 +40,11 @@ Once your Login details match the screenshot (your IP Address will be different)
 
 The first connection from WinSCP to you Deck will likely prompt you to accept the host key - simply click the "Accept" button:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_AcceptKey.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_AcceptKey.png" width="600">
 
 The SFTP connection from your Windows system to your Deck will be initiated, and you will be prompted to enter the password for the "deck" user on your Steam Deck:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_LoginPassword.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_LoginPassword.png" width="600">
 
 Enter the password and click OK. All being well, you should be presented with a "Dual Browser" window, which displays your Windows filesystem on the left, and your Steam Deck filesystem on the right.
 
@@ -66,31 +66,31 @@ And on the Steam Deck side (right hand side), I navigate to:
 /home/deck/Games/Skyrim/Tuxborn
 ```
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_NewInstallBrowser.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_NewInstallBrowser.png" width="600">
 
 Once you have the two Tuxborn directories open on Windows and Deck, click the "Synchronize" button in the top right:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncButton.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncButton.png" width="600">
 
 Given that the Tuxborn directory on the Deck is empty, you can leave the most of the default settings as they are, just make sure that "Remote" is selected for the "Direction/Target directory":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_NewInstallSyncSettings.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_NewInstallSyncSettings.png" width="600">
 
 Once you have these settings in place, click OK to start the comparison phase. You may get a popup regarding opening a separate shell session.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SeparateShell.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SeparateShell.png" width="600">
 
 This is fine to accept, so click OK. WinSCP will begin comparing the source and target directories:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncComparing.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncComparing.png" width="600">
 
 After a few minutes, a report will be displayed listing the changes that WinSCP will carry out if you proceed:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncCompareReport.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncCompareReport.png" width="600">
 
 For a new Tuxborn install, this is going to essentially report that it will be copying everything from the Windows system, to the Deck. Click OK in the top right to accept these actions and start the transfer process:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncStart.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncStart.png" width="600">
 
 How long this process takes will depend on how much data needs to be synchronised, and how fast your connection between Windows system and Steam Deck is. Eventually it will finish. Once it has, you will need to return to the main Tuxborn Install guide, for the next steps -  rejoin it [here](https://github.com/Omni-guides/Tuxborn/blob/main/TuxbornSteamDeckFullInstall.md#step-3---post-wabbajack-steps) and complete all of the remaining steps. After that, you should be able to start Tuxborn from steam, and get back to playing!
 
@@ -118,15 +118,15 @@ And on the Steam Deck side (right hand side), I navigate to:
 /home/deck/Games/Skyrim/Tuxborn
 ```
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_DualBrowser.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_DualBrowser.png" width="600">
 
 Once you have the two Tuxborn directories open on Windows and Deck, click the "Synchronize" button in the top right:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncButton.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncButton.png" width="600">
 
 A new window will pop up, allowed you to alter the settings for the synchronisation. Set them as follows, while double checking that the "Local directory" and "Remote directory" folder paths at the top are correct:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncSettings.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncSettings.png" width="600">
 
 The important settings to use here are:
 
@@ -142,21 +142,21 @@ Comparison criteria: Checksum - While this is a slower method of comparing the W
 
 Once you have these settings in place, click OK to start the comparison phase. You may get a popup regarding opening a separate shell session.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SeparateShell.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SeparateShell.png" width="600">
 
 This is fine to accept, so click OK. WinSCP will begin comparing the source and target directories:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncComparing.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncComparing.png" width="600">
 
 After a few minutes, a report will be displayed listing the changes that WinSCP will carry out if you proceed:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncCompareReport.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncCompareReport.png" width="600">
 
 Have a quick check through the list of actions in the report, and if you are ready to start the sync, click OK in the top right.
 
 WinSCP will now begin synchronizing the data:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_WinSCP_SyncStart.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_WinSCP_SyncStart.png" width="600">
 
 How long this process takes will depend on how much data needs to be synchronised, and how fast your connection between Windows system and Steam Deck is. Eventually it will finish. Once it has, you will need to rerun the Automated Install Script from the main Tuxborn Install guide, so rejoin it [here](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/Skyrim:-Tuxborn#step-3---post-wabbajack-steps) and complete all of step 3. After that, you should be able to start Tuxborn from steam, and get back to playing!
 
@@ -175,7 +175,7 @@ You can download the MobaXterm application here: [MobaXTerm](https://mobaxterm.m
 
 Once installed, open MobaXterm and click "Start Local Terminal":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_MobaStartTerminal.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_MobaStartTerminal.png" width="800">
 
 In terms of the actual rsync command, these are the flags I use. _Please be very careful with this command_, using the `--delete` flag with rsync can be dangerous if you get the paths wrong - see below the command for a brief description of what each flag is applying here. The rsync command I use is (using Tuxborn as an example):
 
@@ -183,7 +183,7 @@ In terms of the actual rsync command, these are the flags I use. _Please be very
 rsync -arvP --delete /drives/c/Wabbajack/Skyrim/Tuxborn/* deck@steamdeck:/home/deck/Games/Skyrim/Tuxborn/.
 ```
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SyncToDeck/SyncToDeck_RsyncCommand.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SyncToDeck/SyncToDeck_RsyncCommand.png" width="800">
 
  * You will need to adjust the path in `/drives/c/../..` to match where the Modlist Install directory you set in Wabbajack exists on your Windows system. For example a Wabbajack Install path of `D:\Wabbajack\Tuxborn` would be referenced as `/drives/d/Wabbajack/Tuxborn` for the rsync command.
 

@@ -1,4 +1,4 @@
-![Tuxborn Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_Banner.png)
+![Tuxborn Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_Banner.png)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
@@ -51,31 +51,31 @@ Alternatively, just download it from [wabbajack.org](https://www.wabbajack.org/)
 
 Add Wabbajack.exe to Steam by using the "Add a Non-Steam Game to My Library" function from Steam:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddNonSteamGame.png" width="600">
 
 In the window that appears, click the "Browse" button at the bottom:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-BrowseNonSteamGame.png" width="600">
 
 Browses to the path of your Wabbajack.exe, which if you are following these instructions exactly, will be /home/deck/Wabbajack/Wabbajack.exe:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_AddNonSteamGameWabbajack.exe.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_AddNonSteamGameWabbajack.exe.png" width="600">
 
 Click "Add Selected Programs":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_AddSelectedWabbajack.exe.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_AddSelectedWabbajack.exe.png" width="600">
 
 Once added, right click the new Wabbajack.exe entry in steam, and go to Properties. You can change the name to simply "Wabbajack" if you wish:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_SteamProperties.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_SteamProperties.png" width="600">
 
 Next, click the Compatibility tab, and set it to use "Proton Experimental":
 
-<<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_SteamCompatibility.png" width="600">
+<<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_SteamCompatibility.png" width="600">
 
 With that set, close the properties window and click Play for the Wabbajack entry in Steam. This will start Wabbajack for the first time, which is when the application downloads and installs the latest version of Wabbajack for you. It'll take a little time to download and install, just let it complete.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_WabbajackInstalling.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_WabbajackInstalling.png" width="600">
 
 Once done, the Wabbajack application itself should open up - **Close it down** before trying to use the application, and move on to Step 4.
 
@@ -90,7 +90,7 @@ bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-L
 
 e.g:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_RunWabbajackProton.sh.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_RunWabbajackProton.sh.png" width="600">
 
 
 ---
@@ -102,7 +102,7 @@ e.g:
 
 All being well, that should really be all that is needed. Start Wabbajack from Steam again, and log in to Nexus using the little cog in the top right, followed by the Login button:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_WabbajackNexusLogin.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_WabbajackNexusLogin.png" width="600">
 
 **Please Note:** The Nexus Login function is by far the most unreliable part about running Wabbajack on Deck/Linux. If the login screen remains black, then you may need to remove the Wabbajack entry from Steam, and then start again from [Step 1.2](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/wiki/#12---add-wabbajackexe-to-steam). If you continue to have issues, please reach out on Discord for assistance.
 
@@ -112,11 +112,11 @@ Until Tuxborn becomes available directly from the Wabbajack Modlist Gallery, you
 
 Back in Wabbajack, once the Nexus Login is done, use the "back" arrow in the top left to return to the main Wabbajack menu, and click "Install from disk":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_WabbajackProton_InstallFromDisk.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_WabbajackProton_InstallFromDisk.png" width="600">
 
 Click the three dots next to the "Target Modlist" line. A file browser window should appear - use it browse to the extracted Tuxborn.wabbajack file (NOTE. *Not* the .zip file, you must unzip this to access the Tuxborn.wabbajack file). Fill in the Install and Downloads directories using their Z:\ paths. I recommend following the paths below:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_WabbajackInstallPaths.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_WabbajackInstallPaths.png" width="600">
 
 This will keep the Install directory and Downloads directory separate, which will be a benefit in future as the Downloads directory can be deleted once things are all up and running correctly, to free up some space.
 
@@ -132,7 +132,7 @@ There are a couple of larger mods that sometimes fail to download when using Wab
 
 Once you are ready, click the Play button and the Wabbajack application should start to download all the mods needed for Tuxborn. This will likely take quite a long time - the downloads phase of the process is entirely dependant on your internet connection speed. As above, Nexus Premium is **strongly recommended**.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_WabbajackClickPlay.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_WabbajackClickPlay.png" width="600">
 
 As a reminder, running Wabbajack on Linux/SteamOS is not a supported method, but we've done what we can to make things work as smoothly as they can. You may encounter crashes, or hanging - if this happens you can just restart Wabbajack, Click Install from disk, and click Play again - it should have re-populated your previous paths etc. It also may appear to have hung, but hasn't - This is especially true during the Building BSA's part of the Wabbjack process - please be extra patient here as it takes **a vary log time** on the Steam Deck hardware (See [Additional Notes](https://github.com/Omni-guides/Tuxborn/blob/main/TuxbornSteamDeckFullInstall.md#additionals-notes) for some indication of install times on Steam Deck.)
 
@@ -146,29 +146,29 @@ Unlike on Windows, the Wabbajack Installation process is only part of what is ne
 
 Click the "Add a Non-Steam Game to My Library" option from the Games menu in Steam:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddNonSteamGame.png" width="600">
 
 Click Browse:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-BrowseNonSteamGame.png" width="600">
 
 and browse to the path for Tuxborn, which if you are following my recommendations, should be `/home/deck/Games/Skyrim/Tuxborn`. SDCard users should navigate to, for example `/run/media/mmcblk0p1/Games/Skyrim/Tuxborn`.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-AddMO2NonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn-AddMO2NonSteamGame.png" width="600">
 
 Lastly for this step, click "Add Selected Program"
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-AddSelectedMO2NonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn-AddSelectedMO2NonSteamGame.png" width="600">
 
 #### 3.2 Properties of Tuxborn Steam Entry
 
 When you add ModOrganizer.exe to Steam, it will be added with the name "ModOrganizer.exe" which is both not very helpful, and also won't be detected by my post-install automation script. Right click the "ModOrganizer.exe" entry, and click properties:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_WabbajackProton_AddNonSteamPropertiesClick.png" width="300">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_WabbajackProton_AddNonSteamPropertiesClick.png" width="300">
 
 In the properties window, give it a more sensible name, I recommend "Skyrim - Tuxborn" - the "Skyrim - " part is particularly important to allow my Script to detect things correctly, so please just go with my recommendation unless you know what you are doing.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-PropertiesNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn-PropertiesNonSteamGame.png" width="600">
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the ModOrganizer.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -177,12 +177,12 @@ STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
 ```
 Like so:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-STEAM_COMPAT_MOUNTS.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-STEAM_COMPAT_MOUNTS.png" width="600">
 
 
 Switch to the Compatibility tab, tick the box for "Force the use of a specific Steam Play compatibility tool", and select "Proton Experimental":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-ProtonNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn-ProtonNonSteamGame.png" width="600">
 
 #### 3.3 Run once and reboot
 
@@ -194,25 +194,25 @@ To run the required post-install steps automatically, you can run my automation 
 
 `bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-Linux/main/binaries/omni-guides.sh)`
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_RunScript.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_RunScript.png" width="600">
 
 A banner and a short note will be displayed, and a request to press any key to continue:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_BannerContinue.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_BannerContinue.png" width="600">
 
 The script will then attempt to detect any Wabbajack Modlists you have installed and added to Steam - in this case, Tuxborn. Type the corresponding number next to Tuxborn (e.g. 1) and hit enter:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_SelectModlist.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_SelectModlist.png" width="600">
 
 You will be asked to confirm you want to continue, and the script will move on to detecting the Modlist Install directory - if you are using my recommended directory names and paths, this should be detected automatically. However, if you have called the directory something else, or if multiple possible directories are found, you'll be asked to select the right one. If nothing can be found automatically, you'll be asked to manually input the path to the Modlist directory.
 
 You will be prompted for your *sudo* password so that various permissions can be set correctly, and the script will continue through more automated tasks:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_SudoPassword.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_SudoPassword.png" width="600">
 
 Lastly, you will be asked if you want to set the resolution. This is optional but I'm trying to reduce the manual steps as much as I can. If you're running this on a Steam Deck, it will assume the desired resolution is 1280x800 (If you are going to be playing while docked, you will have to manually alter the resolution via MO2 in the "Tuxborn - Settings" -> INI Files -> SSEDisplayTweaks.ini file. See [Additional Notes](https://github.com/Omni-guides/Tuxborn/blob/main/TuxbornSteamDeckFullInstall.md#additionals-notes) below for more information). If you are not running this script on a Steam Deck, you will be asked to input your desired resolution, in the format 1920x1080.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_SetResolution.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_SetResolution.png" width="600">
 
 #### 3.5 With the post-install automation script complete, you now need to REBOOT YOUR STEAM DECK, and then switch back to Desktop Mode for the final part.
 
@@ -252,7 +252,7 @@ Regardless of which profile you want to use you should now, finally, be ready to
 
 First point to note is the 'Unlock' button that will appear shortly after you click Play. Never, ever (ever) click the Unlock button.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_UnlockButton.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_UnlockButton.png" width="600">
 
 ⚠️ ❗ UNDER NO CIRCUMSTANCES PRESS THE “UNLOCK” BUTTON WHEN YOU HAVE LOADED SOMETHING THROUGH MOD-ORGANIZER.
 YOU WILL BREAK MANY MANY THINGS. DO NOT PRESS THE BUTTON! ⚠️ ❗
@@ -265,7 +265,7 @@ The very first launch will likely crash fairly early, during the shader compilat
 
 Finally, though, things will start to smooth out. However, while the game is loading, the main menu background may be incredibly weird colours, e.g:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn_MainMenuCorruptColours.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn_MainMenuCorruptColours.png" width="600">
 
 This is caused by a different shader building process, and it will sort itself out when the game fully launches, and hopefully will stop happening after the first few launches.
 
@@ -305,11 +305,11 @@ It would be interesting to see if anyone has vastly different timings from the a
 
 If you are not playing on Steam Deck and wish to change the configured resolution, you can do this from MO2. Filter for the entry for "Tuxborn - Settings", and double-click it:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-SSEDisplayTweaks.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn-SSEDisplayTweaks.png" width="600">
 
 Switch to the INI Tab, highlight the "SSEDisplayTweaks.ini" file on the left, and then scroll down on the right side of the window until you see the line that reads something like "Resolution=1280x800". Remove the # at the start of the line if one exists, and then set the resolution to be your desired resolution, e.g. "Resolution=1920x1080":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Tuxborn/Tuxborn-SetResolution.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Tuxborn/Tuxborn-SetResolution.png" width="600">
 
 Similarly, the FrameLimit (FPS limit) can be adjusted by editing the line:
 

@@ -1,4 +1,4 @@
-![IMAGE General Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/General/General-Banner.png)
+![IMAGE General Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/General/General-Banner.png)
 
 ENB, Reshade and Community Shaders all work on Linux, and by extension, the Steam Deck. Reshade and Community Shaders run pretty well through Proton, with only a relatively small impact to performance. So, if the modlist you are running comes with a Reshade or Community Shaders option - or you add one yourself - it should hopefully 'just work' when run via Proton. ENB on the other hand, requires a few additional packages installed into the Proton Prefix via protontricks. While there is a native Linux version of ENB, I have not found any scenario where it is beneficial to use it versus just running the Windows ENB binary via Proton.
 

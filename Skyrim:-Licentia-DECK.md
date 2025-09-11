@@ -1,4 +1,4 @@
-![Licentia Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-Logo.png)
+![Licentia Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-Logo.png)
 
 From the Author: [Licentia DECK](https://github.com/cacophony-wj/licentia_black/blob/main/README.md) _is the FIRST Wabbajack modlist designed to run NATIVELY on the Steam Deck as its primary platform. Solid 40 - 50 FPS is possible in all exteriors at the Deck's native resolution of 1280x800, unfortunately I have had to sacrifice a lot graphically (including ENB, SSS, and the complex lighting and weather mods), but the list still looks pretty good and all the Licentia gameplay goodness is here -- Vokriinator, CGO, TUDM, all that rot._
 
@@ -81,15 +81,15 @@ sudo chmod -R 755 /run/media/mmcblk0p1/Games/Skyrim/Licentia
 
 The stable version of Proton provided by Steam tends to end up in some random crashes when running Licentia DECK. To increase stability, it is recommended to switch to Proton-GE. You can acquire this using an application from the Discover store called ProtonUp-Qt.
 
-![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtonUpQTDiscoverSearch.png)
+![IMAGE AddNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtonUpQTDiscoverSearch.png)
 
 Once installed, run ProtonUp-Qt, ensure that Stem is selected at the top, and then click the "Add version" button:
 
-![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtonUpQT-AddVersion.png)
+![IMAGE AddNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtonUpQT-AddVersion.png)
 
 Keep the defaults for Compatibility Tool and Version (Currently GE-Proton8-25 is the latest version), and click Install:
 
-![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtonUpQT-InstallVersion.png)
+![IMAGE AddNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtonUpQT-InstallVersion.png)
 
 Once complete, fully exit and restart Steam, so that ProtonGE will become an option later in the guide.
 
@@ -100,27 +100,27 @@ Once complete, fully exit and restart Steam, so that ProtonGE will become an opt
 The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library". The latest version of Steam should use the regular File Browser from your system, older versions of Steam had a built-in file browser.
 
 
-![IMAGE AddNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png)
+![IMAGE AddNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddNonSteamGame.png)
 
 Click Browse:
 
-![IMAGE BrowseNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png)
+![IMAGE BrowseNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-BrowseNonSteamGame.png)
 
 Browse to the path of your modlist. e.g. /home/deck/Games/Skyrim/Licentia, select ModOrganizer.exe, and click Open.
 
-![IMAGE SearchNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-SearchNonSteamGame.png)
+![IMAGE SearchNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-SearchNonSteamGame.png)
 
 Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Program.
 
-![IMAGE AddMO2NonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddMO2NonSteamGame.png)
+![IMAGE AddMO2NonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddMO2NonSteamGame.png)
 
 Once added, search for the new ModOrganizer.exe entry in your Steam Library and edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Licentia":
 
-![IMAGE PropertiesNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-PropertiesNonSteamGame.png)
+![IMAGE PropertiesNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-PropertiesNonSteamGame.png)
 
 Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I use Proton 8.0-4 which was the latest stable Proton version provided by Valve at time of writing.. IF you have crashing issues with some animations, it has been suggested that switching from Proton 8 from Valve to Proton-GE can help. Proton-GE can be acquired by using the ProtonUp-QT application available in the Discover store on deck. Some more information and steps can be found [here](https://www.rockpapershotgun.com/how-to-install-proton-ge-on-the-steam-deck).
 
-![IMAGE ProtonNonSteamGame](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-ProtonNonSteamGame.png)
+![IMAGE ProtonNonSteamGame](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-ProtonNonSteamGame.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the ModOrganizer.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -129,7 +129,7 @@ STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
 ```
 Like so:
 
-![IMAGE STEAM_COMPAT_MOUNTS](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-STEAM_COMPAT_MOUNTS.png)
+![IMAGE STEAM_COMPAT_MOUNTS](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-STEAM_COMPAT_MOUNTS.png)
 
 ---
 
@@ -137,9 +137,9 @@ Like so:
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
-![IMAGE ProtontricksSearch](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscover.png)
+![IMAGE ProtontricksSearch](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtontricksDiscover.png)
 
-![IMAGE ProtontricksInstall](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscoverInstall.png)
+![IMAGE ProtontricksInstall](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtontricksDiscoverInstall.png)
 
 To enable the use of protontricks via the command line, open a Konsole terminal and run the following command to add an alias:
 
@@ -163,7 +163,7 @@ That should be protontricks installed and ready to use later in the guide.
 Click play on this new entry "Skyrim - Licentia" (or whatever you renamed it to) in Steam - Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
 
-![IMAGE MO2DownloadsError](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2DownloadsError.png)
+![IMAGE MO2DownloadsError](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2DownloadsError.png)
 
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in  Konsole terminal, run:
 
@@ -175,7 +175,7 @@ then re-run "Skyrim - Licentia" from Steam.
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![IMAGE MO2PortableError](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2PortableError.png)
+![IMAGE MO2PortableError](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
@@ -183,25 +183,25 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 Z:\home\deck\Games\Skyrim\Licentia\Stock Game
 ```
 
-![IMAGE BrowseLocalBlur](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-BrowseLocalBlur.png)
+![IMAGE BrowseLocalBlur](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-BrowseLocalBlur.png)
 
 If you installed vanilla Skyrim to an SD Card or a different Library location, then you will have to browse to that location, or the equivalent SD Card path in /run/media/mmcblk0p1, which will be mounted inside Proton as the E: Drive.
 
 Click Open, and the splash screen for Licentia should hopefully now appear:
 
-![IMAGE MO2Splash](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-MO2Splash.png)
+![IMAGE MO2Splash](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-MO2Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
 
-![IMAGE HandleNXMLinks](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2RegisterNXMLinks.png)
+![IMAGE HandleNXMLinks](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2RegisterNXMLinks.png)
 
 I usually just hit "Yes" and move on with my life.
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little Arrow icon at the top, which will bring up the Modify Executables window:
 
 
-![IMAGE MO2ExecutableCog](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-MO2ExecutablesCog.png)
+![IMAGE MO2ExecutableCog](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-MO2ExecutablesCog.png)
 
 For the SKSE executable, we need to point MO2 to the skse64_loader.exe file contained within the Stock Game folder. The path you need will be:
 
@@ -209,7 +209,7 @@ For the SKSE executable, we need to point MO2 to the skse64_loader.exe file cont
 Z:\home\deck\Games\Skyrim\Licentia\Stock Game\skse64_loader.exe
 ```
 
-![IMAGE MO2Executables](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-MO2Executables.png)
+![IMAGE MO2Executables](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-MO2Executables.png)
 
 If you installed vanilla Skyrim to an SD Card, then you will have to replace with the above with the equivalent path in /run/media/mmcblk0p1.
 
@@ -245,11 +245,11 @@ APPID=`protontricks -l | grep -i "Skyrim - Licentia" | awk {'print $NF'} | sed '
 
 Next, we should set the resolution so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. To do this in MO2, filter for the entry for "SSE Display Tweaks", and double-click it:
 
-![IMAGE IniEditor](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-SSEDisplayTweaks.png)
+![IMAGE IniEditor](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-SSEDisplayTweaks.png)
 
 Switch to the INI Tab, highlight the INI File on the left, and then scroll down until you see the line that reads "#Resolution=1920x1080". Remove the # at the start of the line, and then set the resolution to be 1280x800:
 
-![IMAGE SetResolution](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-SetResolution.png)
+![IMAGE SetResolution](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-SetResolution.png)
 
 Finally, click the Close button and select "Yes" to save the changes.
 
@@ -271,7 +271,7 @@ If you've read this far, then well done! I'd very much appreciate a Star for thi
 
 With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Run button in Mod Organizer, and wait.... 
 
-![IMAGE Licentia-MO2Play.png](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-MO2Play.png)
+![IMAGE Licentia-MO2Play.png](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-MO2Play.png)
 
 This takes quite a bit of time to start. Once it had loaded though, performance was as expected in the menus.
 
@@ -287,7 +287,7 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![IMAGE LicentiaMenu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Licentia/Licentia-Menu.png)
+![IMAGE LicentiaMenu](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Licentia/Licentia-Menu.png)
 
 
 
@@ -307,11 +307,11 @@ If you prefer to install vcredist manually instead of using my one-liner, you ca
 APPID=`protontricks -l | grep -i "Skyrim - Licentia" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
-![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallStart.png)
+![IMAGE AdditionalVCRedistStart](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![IMAGE AdditionalComplate](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallComplete.png)
+![IMAGE AdditionalComplate](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallComplete.png)
 
 Alternatively, **If you prefer to run this manually, step-by-step**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
@@ -333,13 +333,13 @@ Finally, run the installer:
 wine vc_redist.x64.exe
 ```
 
-![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-WineShell.png)
+![IMAGE AdditionalVCRedistStart](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-WineShell.png)
 
-![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallStart.png)
+![IMAGE AdditionalVCRedistStart](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![IMAGE AdditionalComplate](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallComplete.png)
+![IMAGE AdditionalComplate](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallComplete.png)
 
 When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 

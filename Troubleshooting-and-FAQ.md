@@ -1,4 +1,4 @@
-![Omni-guides Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackModlistsBanner2.png)
+![Omni-guides Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackModlistsBanner2.png)
 
 
 Here, I will try to document issues that regularly come up from  users getting support, in case they help others in future.

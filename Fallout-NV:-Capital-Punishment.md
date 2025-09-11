@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_banner.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_banner.png" width="800">
 </p>
 
 [Capital Punishment](https://www.nexusmods.com/newvegas/mods/80042) _is a hardcore survival oriented list which seeks to fully overhaul most elements of the Capital & Mojave world spaces. Utilizing Tale of Two Wastelands as the framework of the list, we have curated the following overhaul mods below to hopefully create a unique, fun, and challenging experience._
@@ -30,7 +30,7 @@ There are many ways to get the same end result for Fallout New Vegas lists, but 
 
 Install Fallout New Vegas on your Steam Deck/Linux system and set the Proton compatibility to Proton Experimental. You can of course use alternative Proton versions such as ProtonGE, ultimately it won't matter as we will be changing this again later in the guide.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_ProtonVer.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_ProtonVer.png" width="600">
 
 Next, start Fallout New Vegas and from Steam, click Play in the Launcher to load into the Main Menu of the game, and then exit. This is required to generate some necessary files in the background.
 
@@ -87,9 +87,9 @@ sudo chmod -R 755 /run/media/mmcblk0p1/Games/Fallout/CapitalPunishment
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
-![IMAGE ProtontricksSearch](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscover.png)
+![IMAGE ProtontricksSearch](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtontricksDiscover.png)
 
-![IMAGE ProtontricksInstall](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscoverInstall.png)
+![IMAGE ProtontricksInstall](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtontricksDiscoverInstall.png)
 
 If this is the first time you have used protontricks or installed a Wabbajack Modlist, you may need to enable the use of protontricks via the command line. Open a Konsole terminal and run the following command to add an alias:
 
@@ -113,15 +113,15 @@ That should be protontricks installed and ready to use later in the guide.
 
 This method of running a Fallout New Vegas modlist uses steamtinkerlaunch. To get steamtinkerlaunch installed and available in Steam, we can use a program called ProtonUp-QT. If you don't already have this installed, you can install it via the Discover store on Steam Deck, or likely from your package manager on general Linux systems.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-QTSearch.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared_ProtonUp-QTSearch.png" width="600">
 
 Once installed, open up ProtonUp-QT from the applications menu, ensure Steam is selected at the top, and then click Add Version:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-AddVersion.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared_ProtonUp-AddVersion.png" width="600">
 
 In the "Compatibility tool" drop down, select steamtinkerlaunch if you are on Steam Deck, or steamtinkerlaunch-git if you are on a general Linux system, and then click Install:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_ProtonUp-QTsteamtinkerlaunch.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared_ProtonUp-QTsteamtinkerlaunch.png" width="600">
 
 Once the download completes, you can close ProtonUp-QT.
 
@@ -188,7 +188,7 @@ cd /home/deck/.local/share/Steam/steamapps/common/Fallout\ New\ Vegas\ ; ./Fallo
 ```
 It should output that the file was patched successfully:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_4GBPatcher.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_4GBPatcher.png" width="600">
 
 ---
 
@@ -197,35 +197,35 @@ It should output that the file was patched successfully:
 
 With the above component install complete, we can now switch Fallout: New Vegas to use steamtinkerlaunch instead of Proton Experimental, in the properties of the game in Steam:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_ProtonSTL.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_ProtonSTL.png" width="600">
 
 Close the properties window and launch the game from steam. However, instead of loading Fallout: New Vegas, this will load a SteamTinkerLaunch window, and you'll have to **quickly** click on "Main Menu" down the bottom:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_STLMainMenu.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_STLMainMenu.png" width="600">
 
 On the next screen, click "Game Menu":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_STLGameMenu.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_STLGameMenu.png" width="600">
 
 There are only a few changes needed to get things working. Firstly, ensure 'custom commands' is ticked, and then click the executable to change it, bringing up a file Browser:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_STLExecutable.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_STLExecutable.png" width="600">
 
 Browse to your Capital Punishment modlist directory, and select ModOrganizer.exe:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_STLBrowseToMO2.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_STLBrowseToMO2.png" width="600">
 
 Additionally, tick the checkbox next to "Only custom command". The window should now look like this:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared_STL-CustomCommand.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared_STL-CustomCommand.png" width="600">
 
 Lastly, scroll down in the Steam Tinker Launch window until you see 'Proton Version', and change it to be "Proton Experimental":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_STLProtonVer.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_STLProtonVer.png" width="600">
 
 Click Save and Play, and all being well, you should see the Capital Punishment splash screen, and then MO2 will be displayed:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_MO2Splash.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_MO2Splash.png" width="400">
 
 
 ---
@@ -241,7 +241,7 @@ sed -i "/download_directory/c\download_directory =" /home/deck/Games/Fallout/Cap
 
 At this stage, finally, ModOrganizer2 should now be loaded successfully. We need to check the executable path is correct for the Capital Punishment entry in MO2. To do so, click the "Configure Executables" button:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_MO2ExecutablesCog.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_MO2ExecutablesCog.png" width="400">
 
 Ensure that the executable paths for the "Capital Punishment"" entry to match the following. If you are on a general Linux system, adjust the paths as necessary to your Steam Library location.
 
@@ -257,7 +257,7 @@ with a "Start in" path:
 Z:\home\deck\.local\share\Steam\steamapps\common\Fallout New Vegas
 ```
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_MO2ExecutablePath.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_MO2ExecutablePath.png" width="400">
 
 If Fallout New Vegas is installed on the SDCard, the Binary Path should be:
 
@@ -272,7 +272,7 @@ with a "Start in" path:
 D:\SteamLibrary\steamapps\common\Fallout New Vegas\
 ```
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_MO2ExecutablesPathSD.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_MO2ExecutablesPathSD.png" width="400">
 
 Lastly for this step, click the Apply button, followed by OK.
 
@@ -284,13 +284,13 @@ Lastly for this step, click the Apply button, followed by OK.
 
 You may get a warning about some missing ini files:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_MissingINI.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_MissingINI.png" width="400">
 
 This is expected and you can just click OK.
 
 You **must also disable** the 'dxvk' mod in MO2 otherwise the game will crash when you try to launch it:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_DisableDXVKMod.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_DisableDXVKMod.png" width="400">
 
 Lastly, copy the supplied save games into the right place, as detailed in the Capital Punishment installation guide. You may need to adjust the paths shown if you used something different, and remember to copy the right save games for your preference of Casual or Hardcore:
 
@@ -303,7 +303,7 @@ cp -r /home/deck/Games/Fallout/CapitalPunishment/Game\ Folder\ Files/2.\)\ Casua
 
 It's finally time to play! Set the Launch option in MO2 back to Capital Punishment, and click Play:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_ClickPlay.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_ClickPlay.png" width="400">
 
 If you're not playing on Steam Deck, that should be things complete, and you can move to the Conclusion section.
 
@@ -341,4 +341,4 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/CapitalPunishment/CapitalPunishment_GameMenu.png">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/CapitalPunishment/CapitalPunishment_GameMenu.png">

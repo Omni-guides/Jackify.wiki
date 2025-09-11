@@ -1,4 +1,4 @@
-![Game Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/RedoranBanner.png)
+![Game Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/RedoranBanner.png)
 
 "This is House Redoran territory. You'd do well to remember that."
 
@@ -138,15 +138,15 @@ instance_download_path.txt
 
 Next step is to add mo-redirect.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library".
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/AddNonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/AddNonSteamGame.png)
 
 Click Browse, and then adjust the "Look in" and "File type" drop-down menus as in the image below, then click Open:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_NonSteamGameBrowseLookin.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_NonSteamGameBrowseLookin.png)
 
 Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Skyrim - Redoran" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-5 which was the latest stable Proton version at time of writing..
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/RedoranProtonCompatibility.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/RedoranProtonCompatibility.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the mo-redirect.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -155,7 +155,7 @@ STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
 ```
 Like so:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/STEAM_COMPAT_MOUNTS.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/STEAM_COMPAT_MOUNTS.png)
 
 
 **Click Start on this new Non-Steam Game entry** - it **_will_** fail to load correctly, but we need to launch the entry once so that it registers fully in Steam, and allow Protontricks to interact with it in the next Step. 
@@ -171,9 +171,9 @@ Redoran requires MO2 to point to the vanilla Skyrim install in Steam. To enable 
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtontricksDiscover.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/ProtontricksDiscover.png)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtontricksDiscoverInstall.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/ProtontricksDiscoverInstall.png)
 
 To enable the use of protontricks via the command line, open Konsole if it isn't open already, and run the following command to add an alias:
 
@@ -197,15 +197,15 @@ APPID=`protontricks -l | grep "Redoran" | awk {'print $NF'} | sed 's:^.\(.*\).$:
 
 Keep the 'default' selection highlighted, and click Next:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtonTricks_wincfg_select_default.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/ProtonTricks_wincfg_select_default.png)
  
 Select the 'winecfg' entry, and click Next. 
  
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ProtonTricks_GUI_winecfg.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/ProtonTricks_GUI_winecfg.png)
        
 This should open up a little windows style Properties box. From there, click the Drives tab at the top, and then check the box for showing 'dot files':
  
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Protontricks_GUI-dotfiles.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Protontricks_GUI-dotfiles.png)
  
 Click Apply and then OK. To exit winecfg, click Cancel, and then cancel again. With this setting now in place, MO2 will have visibility of the required .local directory path to point MO2 at when you first launch it. When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 
@@ -215,11 +215,11 @@ Click Apply and then OK. To exit winecfg, click Cancel, and then cancel again. W
 
 Click play on Non-steam game - "Skyrim - Redoran" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/Redoran/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-5 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_MOTerminal.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_MOTerminal.png)
 
 Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/MO2DownloadsError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/MO2DownloadsError.png)
 
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
 
@@ -231,7 +231,7 @@ If you had this error, fix as above and then re-run "Skyrim - Redoran" from Stea
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_MO2PortableError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_MO2PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
@@ -239,21 +239,21 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 /home/deck/.local/share/Steam/steamapps/common/Skyrim Special Edition
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_BrowseToSkyrimBlur.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_BrowseToSkyrimBlur.png)
 
 The splash screen for Redoran should hopefully now display:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_MO2_Splash.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_MO2_Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/MO2RegisterNXMLinks.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/MO2RegisterNXMLinks.png)
 
 I usually just hit "No, don't ask again" as I wont be downloading any new mods via this version of MO2.
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/MO2_Executables_Cog.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/MO2_Executables_Cog.png)
 
 For the Redoran executable, we need to point MO2 at a file that doesn't actually exist (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
  
@@ -269,7 +269,7 @@ with a 'start in' path of:
 Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/RedoranModifyExecutables.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/RedoranModifyExecutables.png)
 
 If you installed vanilla Skyrim to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1.
 
@@ -281,11 +281,11 @@ While ENB can work under Linux, it is likely going to badly impact performance o
 
 To disable ENB for Redoran, we just need to disable all the mods under the 'ENB - Options' category in MO2:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/RedoranDisableENBMods.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/RedoranDisableENBMods.png)
 
 It's also a good plan to make sure that there are no Game Root leftovers. Click the Tools menu at the top of MO2, then select Tool Plugins, Root Builder, then Clear:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/ClearRootBuilder.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/ClearRootBuilder.png)
 
 ---
 
@@ -328,11 +328,11 @@ Next up is the requirement of vcredist2022. Unfortunately this isn't available d
 APPID=`protontricks -l | grep "Redoran" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/VCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/VCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/VCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/VCRedistInstallComplete.png)
 
 Alternatively, **If you prefer to run this manually**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
@@ -354,13 +354,13 @@ Finally, run the installer:
 wine vc_redist.x64.exe
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/WineShell.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/WineShell.png)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/VCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/VCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/VCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/VCRedistInstallComplete.png)
 
 Again here, when running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 
@@ -370,15 +370,15 @@ Again here, when running wine commands in Konsole, it usually mangles the termin
 ### Step 9 - Set Resolution
 Next, we should set the resolution and desired Max FPS so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. You can also decide to lock the FPS here, or you can leave it and lock the FPS/Refresh via the Steam Deck itself. To do this in MO2, we can double-click the "SSE Display Tweaks - Config File"  mod entry in MO2:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_SSEDisplayTweaks.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_SSEDisplayTweaks.png)
 
 Select the "INI Files" tab, click the entry under Ini Files, and then edit in the right pane for your desired resolution and Frame Limit:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_INI_Files.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_INI_Files.png)
 
 Finally, click close and then Yes to accept the changes:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_AcceptResolution.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_AcceptResolution.png)
 
 ---
 
@@ -400,7 +400,7 @@ With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click
 
 You may see an error pop-up regarding bink2w64.dll. This is safe to ignore and can also appear on Windows. 
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/Redoran_bink2w64dllError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/Redoran_bink2w64dllError.png)
 
 The game does take quite a bit of time to start. So long, in fact, that I thought it had crashed and I started killing processes etc. But just wait... It took my Steam Deck approximately 3 minutes and 45 seconds before I could interact with the in-game menu. Once it had loaded though, performance was as expected in the menus.
 
@@ -416,4 +416,4 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Redoran/RedoranMenuSuccess.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Redoran/RedoranMenuSuccess.png)

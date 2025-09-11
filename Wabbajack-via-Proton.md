@@ -1,4 +1,4 @@
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackLinux/WabbajackLinuxBanner.png" width="1000">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackLinux/WabbajackLinuxBanner.png" width="1000">
 
 ## Introduction
 
@@ -52,17 +52,17 @@ Alternatively, just download it from [wabbajack.org](https://www.wabbajack.org/)
 
 Add Wabbajack.exe to Steam by using the "Add a Non-Steam Game to My Library" function from Steam:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddNonSteamGame.png" width="600">
 
 Once added, right click the new entry and go to Properties. Change the name to simply "Wabbajack", followed by clicking the Compatibility tab, and set it to use "Proton - Experimental":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_SteamProperties.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_SteamProperties.png" width="600">
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_SteamCompatibility.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_SteamCompatibility.png" width="600">
 
 With that set, close the properties window and click Play for the Wabbajack entry in Steam. This will start Wabbajack for the first time, which is when the application downloads and installs the latest version of Wabbajack for you. It'll take a little time to download and install, just let it complete.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_WabbajackInstalling.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_WabbajackInstalling.png" width="600">
 
 Once done, the Wabbajack application itself should open up - **Close it down** before trying to use the application, and move on to Step 3.
 
@@ -79,7 +79,7 @@ bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-L
 
 e.g:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_RunWabbajackProton.sh.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_RunWabbajackProton.sh.png" width="600">
 
 ---
 
@@ -87,7 +87,7 @@ e.g:
 
 All being well, that should really be all that is needed. Start Wabbajack from Steam again, and log in to nexus using the little cog in the top right. Once ready, browse the gallery or add a .wabbajack file manually, as you would do even on Windows. Fill in the Install and Downloads directories using their Z:\ paths. For example:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/WabbajackProton/WabbajackProton_WabbajackInstallPaths.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/WabbajackProton/WabbajackProton_WabbajackInstallPaths.png" width="600">
 
 ---
 

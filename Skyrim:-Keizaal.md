@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/keizaal_banner.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/keizaal_banner.png" width="800">
 </p>
 
 [Keizaal](https://www.nexusmods.com/skyrimspecialedition/mods/68997) _is a simple modlist that seeks to enhance and expand on Skyrim without compromising Bethesda’s original vision that we all fell in love with back in 2011._
@@ -65,27 +65,27 @@ sudo chmod -R 755 /home/omni/Games/Skyrim/Keizaal
 
 The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddNonSteamGame.png" width="600">
 
 Click Browse:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-BrowseNonSteamGame.png" width="600">
 
 Browse to the path of your modlist. e.g. /home/omni/Games/Skyrim/Keizaal, select ModOrganizer.exe, and click Open.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-AddMO2NonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-AddMO2NonSteamGame.png" width="600">
 
 Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Program.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-AddSelectedNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-AddSelectedNonSteamGame.png" width="600">
 
 Once added, edit the properties of the new ModOrganizer.exe entry. You can give it a more sensible name - I used "Skyrim - Keizaal":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-PropertiesNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-PropertiesNonSteamGame.png" width="600">
 
 Then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - It's important to pick Proton Experimental here so that it uses Proton 9. If for whatever reason Proton Experimental is still utilising Proton 8 for you, you should also have an entry for Proton 9 (Beta) that you can select.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-ProtonNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-ProtonNonSteamGame.png" width="600">
 
 
 ---
@@ -96,11 +96,11 @@ Then in the Compatibility tab tick the box for 'Force the use of a specific Stea
 
 If you don't already have it installed, ProtonTricks can be installed via the Discover store as a flatpak, and is likely also available from your distribution's package manager. Personally I use the version from flatpak/Discover Store:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscover.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtontricksDiscover.png" width="600">
 
 Click the Protontricks entry, and then click the Install button in the top right.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-ProtontricksDiscoverInstall.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-ProtontricksDiscoverInstall.png" width="600">
 
 To enable the use of protontricks via the command line, open a Konsole terminal and run the following command to add an alias(If you use a shell other than bash, you will have to adapt the following for your own login script location):
 
@@ -124,7 +124,7 @@ That should be protontricks installed and ready to use later in the guide.
 
 Click play on this new entry "Skyrim - Keizaal" (or whatever you renamed it to) in Steam - Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2DownloadsError.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2DownloadsError.png" width="600">
 
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file. in Konsole terminal, run:
 
@@ -136,7 +136,7 @@ then re-run "Skyrim - Keizaal" from Steam.
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2PortableError.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2PortableError.png" width="600">
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is:
 
@@ -145,21 +145,21 @@ Z:\home\omni\Games\Skyrim\Keizaal\Game Root
 ```
 
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-BrowseLocalBlur.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-BrowseLocalBlur.png" width="600">
 
 The splash screen for Keizaal should hopefully now appear:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-MO2Splash.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-MO2Splash.png" width="600">
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-MO2RegisterNXMLinks.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-MO2RegisterNXMLinks.png" width="600">
 
 I usually just hit "Yes" and move on with my life.
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-MO2ExecutablesCog.png" width="400">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-MO2ExecutablesCog.png" width="400">
 
 For the Keizaal executable, we need to point MO2 at a file that may not actually exist yet (but it will exist, once Rootbuilder does it's thing when you click launch - and is then removed again when the game closes).
 
@@ -169,7 +169,7 @@ The path you need for the Keizaal executable will be:
 Z:\home\omni\Games\Skyrim\Keizaal\mods\Skyrim Script Extender (SKSE64)\Root\skse64_loader.exe
 ```
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-MO2Executables.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-MO2Executables.png" width="800">
 
 
 ---
@@ -197,11 +197,11 @@ Alternatively, **If you prefer to run this manually**, see an alternative step-b
 
 Next, we should set the resolution to match your monitor resolution. To do this in MO2, filter for the entry for "SSE Display Tweaks", and double-click it:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-SSEDisplayTweaks.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-SSEDisplayTweaks.png" width="600">
 
 Switch to the INI Tab, highlight the INI File on the left, and then scroll down until you see the line that reads "#Resolution=1920x1080". Remove the # at the start of the line, and then set the resolution to be what you need:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-SetResolution.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-SetResolution.png" width="600">
 
 Finally, click the Close button and select "Yes" to save the changes. Optionally, you can also set an FPS limit by editing the FramerateLimit line, e.g "FramerateLimit = 60", or whatever your target FPS is.
 
@@ -217,7 +217,7 @@ If you've read this far, then well done! I'd very much appreciate a Star for thi
 
 With NPC Voices fixed, and vcredist2022 installed, we should now be ready! Click the Play button in Mod Organizer, and wait.... This takes quite a bit of time to start. Once it had loaded though, performance should be as expected once you're in the menus.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-MO2Play.png" width="300">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-MO2Play.png" width="300">
 
 As an addition to the disclaimer at the top of this guide, I have no visibility of longer term stability, so save often, and maybe even make backups of your save-games, just in case ;)
 
@@ -227,7 +227,7 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Keizaal/Keizaal-GameMenu.png" width="1000">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Keizaal/Keizaal-GameMenu.png" width="1000">
 
 ---
 
@@ -245,11 +245,11 @@ If you prefer to install vcredist manually instead of using my one-liner, you ca
 APPID=`protontricks -l | grep -i "Skyrim - Keizaal" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/omni/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
-![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallStart.png)
+![IMAGE AdditionalVCRedistStart](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![IMAGE AdditionalComplate](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallComplete.png)
+![IMAGE AdditionalComplate](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallComplete.png)
 
 Alternatively, **If you prefer to run this manually, step-by-step**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
@@ -271,13 +271,13 @@ Finally, run the installer:
 wine vc_redist.x64.exe
 ```
 
-![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-WineShell.png)
+![IMAGE AdditionalVCRedistStart](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-WineShell.png)
 
-![IMAGE AdditionalVCRedistStart](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallStart.png)
+![IMAGE AdditionalVCRedistStart](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![IMAGE AdditionalComplate](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-VCRedistInstallComplete.png)
+![IMAGE AdditionalComplate](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-VCRedistInstallComplete.png)
 
 When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 

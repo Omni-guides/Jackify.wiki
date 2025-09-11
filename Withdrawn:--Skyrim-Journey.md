@@ -126,7 +126,7 @@ instance_download_path.txt
 
 Next step is to add mo-redirect.exe to Steam as a non-steam game. Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Skyrim - Journey" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-4 which was the latest stable Proton version at time of writing..
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SteamCompatibilityProton.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SteamCompatibilityProton.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the mo-redirect.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -143,11 +143,11 @@ Like so:
 
 Click play on this new entry "Skyrim - Journey" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/Journey/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-4 (or whatever the latest Steam-supplied stable version is).
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4MORedirectTerminal.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4MORedirectTerminal.png)
 
 Depending on the path on Windows that you copied the ModList files from, you may see an error pop-up about your account lacking permission:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/MO2DownloadsError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/MO2DownloadsError.png)
 
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
 
@@ -159,7 +159,7 @@ If you had this error, fix as above and then re-run "Skyrim - Journey" from Stea
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4PortableError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse:
 
@@ -167,11 +167,11 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 
 A GUI file browser will appear, and we need to expand the directories path to reveal the 'Root Game' directory:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4GameRoot.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4GameRoot.png)
 
 With that done, the custom Modlist splashscreen for MO2 should appear, followed by ModOrganizer2 itself. 
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4Splash.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
@@ -197,7 +197,7 @@ Z:\home\deck\Games\Skyrim\Journey\Journey-WJ\Stock Game\
 
 You can copy and paste the path, or use the three dots beside the "Binary" and "Start In" entries to manually locate via GUI.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4MO2Executables.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4MO2Executables.png)
 
 ---
 
@@ -211,7 +211,7 @@ TODO ENB RENAME
 
 disable the 'ENB - Binaries' entry in MO2
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4DisableENB.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4DisableENB.png)
 
 ---
 
@@ -287,13 +287,13 @@ Finally, run the installer:
 wine vc_redist.x64.exe
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4WineShell.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4WineShell.png)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallComplete.png)
 
 ---
 
@@ -323,4 +323,4 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4-GoodLuck.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4-GoodLuck.png)

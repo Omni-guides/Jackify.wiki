@@ -1,4 +1,4 @@
-![Septimus4 Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusBanner.png)
+![Septimus4 Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusBanner.png)
 
 [Septimus](https://github.com/Lost-Outpost/septimus) _is an extensive modlist full of carefully chosen new gear, spells, quests, and personal touches, all designed to fit seamlessly into the game. It contains optional lightweight survival gameplay and full anniversary edition creation club integration. It is designed to look beautiful while maintaining a stable 60+ framerate on almost any machine._
 
@@ -136,15 +136,15 @@ instance_download_path.txt
 
 Next step is to add mo-redirect.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library".
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/AddNonSteamGame.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/AddNonSteamGame.png)
 
 Click Browse, and then adjust the "Look in" and "File type" drop-down menus as in the image below, then click Open:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/AddNonSteamGameBrowse.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/AddNonSteamGameBrowse.png)
 
 Once added, edit the properties of the new mo-redirect.exe entry. You can give it a more sensible name - I used "Skyrim - Septimus" for example, and then in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select the Proton version - I chose Proton 7.0-6 which was the latest stable Proton version at time of writing..
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusProtonCompatibility.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusProtonCompatibility.png)
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the mo-redirect.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -191,15 +191,15 @@ APPID=`protontricks -l | grep "Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$
 
 Keep the 'default' selection highlighted, and click Next:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/ProtonTricks_GUI_winecfg.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/ProtonTricks_GUI_winecfg.png)
  
 Select the 'winecfg' entry, and click Next. 
  
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/ProtonTricks_GUI_winecfg2.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/ProtonTricks_GUI_winecfg2.png)
        
 This should open up a little windows style Properties box. From there, click the Drives tab at the top, and then check the box for showing 'dot files':
  
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Protontricks_GUI-dotfiles.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Protontricks_GUI-dotfiles.png)
  
 Click Apply and then OK. To exit winecfg, click Cancel, and then Cancel again. With this setting now in place, MO2 will have visibility of the required .local directory path to point MO2 at when you first launch it.
 
@@ -209,11 +209,11 @@ Click Apply and then OK. To exit winecfg, click Cancel, and then Cancel again. W
 
 Click play on this new entry "Skyrim - Septimus" (or whatever you renamed it to) in Steam, and all being well, a little terminal window will appear - this is the steam-redirector doing it's job. If the terminal window just pops up for a second and vanishes, double check the contents of the instance_path.txt and instance_download_path.txt files as above, and that they are present in the correct directory - e.g. /home/deck/Games/Skyrim/Septimus/modorganizer2/instances_path.txt, or check that the Proton version you have selected is 7.0-6 (or whatever the latest Steam-supplied stable version is) and make sure that there are no spaces in the path - for some reason mo-redirect.exe doesn't like that, even if you escape the spaces in the text files.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusMOTerminal.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusMOTerminal.png)
 
 Depending on the path on Windows that you copied the Modlist files from, you may see an error pop-up about your account lacking permission:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/MO2DownloadsError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/MO2DownloadsError.png)
 
 To fix this, we just need to strip the now incorrect download directory from the ModOrganizer.ini file:
 
@@ -225,7 +225,7 @@ If you had this error, fix as above and then re-run "Skyrim - Septimus" from Ste
 
 Another error box will appear, complaining that it "Cannot open instance 'Portable'. This is because we copied the Modlist directory (inclusive of the built-in MO2) from Windows, so the path has changed:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusMO2PortableError.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusMO2PortableError.png)
 
 To fix this, we need to point MO2 to our new location. Click OK, and then Browse. The path we are looking for is: 
 
@@ -233,11 +233,11 @@ To fix this, we need to point MO2 to our new location. Click OK, and then Browse
 Z:\hom\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Dragonborn/DragonbornBrowsetoLocalBlur.png)
 
 The splash screen for Septimus should hopefully now display:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusMO2Splash.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusMO2Splash.png)
 
 You may also get a pop-up asking if you want to Register for handling nxm links, like so:
 
@@ -247,7 +247,7 @@ I usually just hit "No, don't ask again" as I wont be downloading any new mods v
 
 Getting close now. Next, we have to ensure that ModOrganizer2 is pointing to the correct **new** location for the required executable. In MO2, click the little two-cog icon at the top, which will bring up the Modify Executables window (please note that this icon may differ for some Modlists that use custom icon sets):
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusModifyExecutablesCog.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusModifyExecutablesCog.png)
 
 For the Septimus executable, we need to point MO2 at a file that doesn't actually exist (but it will exist, once GameRoot does it's thing when you click launch - and is then removed again when the game closes).
  
@@ -263,7 +263,7 @@ with a 'start in' path of:
 Z:\home\deck\.local\share\Steam\steamapps\common\Skyrim Special Edition
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusModifyExecutables.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusModifyExecutables.png)
 
 If you installed vanilla Skyrim to an SD Card, then you will have to replace with the equivalent path in /run/media/mmcblk0p1.
 
@@ -275,11 +275,11 @@ While ENB can work under Linux, it is likely going to badly impact performance o
 
 To disable ENB for Septimus, we just need to disable the mods under the 'ENB - Options' category in MO2:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusDisableENB.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusDisableENB.png)
 
 It's also a good plan to make sure that there are no Game Root leftovers. Click the Tools menu at the top of MO2, then select Tool Plugins, Root Builder, then Clear:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusClearRootBuilder.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusClearRootBuilder.png)
 
 ---
 
@@ -321,11 +321,11 @@ Next up is the requirement of vcredist2022. Unfortunately this isn't available d
 APPID=`protontricks -l | grep "Septimus" | awk {'print $NF'} | sed 's:^.\(.*\).$:\1:' | tail -1` ; wget https://aka.ms/vs/17/release/vc_redist.x64.exe -O '/home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' ; protontricks --no-bwrap -c 'wine /home/deck/.local/share/Steam/steamapps/compatdata/'"$APPID"'/pfx/drive_c/vc_redist.x64.exe' $APPID
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallComplete.png)
 
 Alternatively, **If you prefer to run this manually**, you can do the following. Firstly, we need to download the vc_redist.x64.exe installer inside the Proton prefix. Run the following command, replacing my Game ID (3595949753) with your own which you can get by running protontricks -l in Konsole:
 
@@ -347,13 +347,13 @@ Finally, run the installer:
 wine vc_redist.x64.exe
 ```
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus4WineShell.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus4WineShell.png)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallStart.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallStart.png)
 
 Check the box to agree, and then click install. It should complete quickly.
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/SeptimusVCRedistInstallComplete.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/SeptimusVCRedistInstallComplete.png)
 
 When running wine commands in Konsole, it usually mangles the terminal a bit - text you type wont be shown (though it technically is still being printed in the terminal) - to get out of that state, either close and reopen Konsole, or just type 'reset' and hit enter, even if you can't see the characters.
 
@@ -363,15 +363,15 @@ When running wine commands in Konsole, it usually mangles the terminal a bit - t
 
 Next, we should set the resolution and desired Max FPS so that the deck isn't doing more work than it needs to. There's no point in asking Skyrim to render at 1440p, and then have the game squeezed into an 800p screen on the deck. You can also decide to lock the FPS here, or you can leave it and lock the FPS/Refresh via the Steam Deck itself. To do this in MO2, we can double-click the "SSE Display Tweaks"  mod entry in MO2:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/SSEDisplayEditINI.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/SSEDisplayEditINI.png)
 
 Select the "INI Files" tab, click the entry under Ini Files, and then edit in the right pane for your desired resolution and Frame Limit:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/SSEDisplayEditResolution.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/SSEDisplayEditResolution.png)
 
 Finally, click close and then Yes to accept the changes:
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusAcceptResolution.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusAcceptResolution.png)
 
 ---
 
@@ -401,4 +401,4 @@ Enjoy!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
 
-![image](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/Septimus/SeptimusMenuSuccess.png)
+![image](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/Septimus/SeptimusMenuSuccess.png)

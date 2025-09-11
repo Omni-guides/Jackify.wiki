@@ -1,4 +1,4 @@
-![Begin Again Banner](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_banner.png)
+![Begin Again Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain_banner.png)
 
 # Begin Again
 
@@ -28,19 +28,19 @@ With Fallout New Vegas installed on your system, and the whole Wabbajack and TTW
 
 The next step is to add ModOrganizer.exe to Steam as a non-steam game. In Steam, click Games, then "Add a Non-Steam Game to My Library":
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-AddNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-AddNonSteamGame.png" width="600">
 
 Click Browse:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-BrowseNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-BrowseNonSteamGame.png" width="600">
 
 Browse to the path of your modlist. e.g. /home/deck/Games/Fallout/BeginAgain, select ModOrganizer.exe, and click Open.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-AddMO2NonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain-AddMO2NonSteamGame.png" width="600">
 
 Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Program.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-AddSelectedNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain-AddSelectedNonSteamGame.png" width="600">
 
 
 ---
@@ -50,11 +50,11 @@ Ensure ModOrganizer.exe is present and ticked, and then click Add Selected Progr
 
 Once added, edit the properties of the new ModOrganizer.exe entry. Rename the new Steam entry to be "FNV - Begin Again" (for my automated post-install script that you will use later to function, the Steam entry must start "FNV - " to be picked up correctly):
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-PropertiesNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain-PropertiesNonSteamGame.png" width="600">
 
 Then, in the Compatibility tab tick the box for 'Force the use of a specific Steam Play compatibility tool', then select "Proton - Experimental". 
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-ProtonNonSteamGame.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain-ProtonNonSteamGame.png" width="600">
 
 **IMPORTANT FOR SD CARD USERS** - You must add the following to the Launch Options for the ModOrganizer.exe Non-Steam game, otherwise the Proton environment won't have access to your SD Card contents:
 
@@ -64,7 +64,7 @@ STEAM_COMPAT_MOUNTS=/run/media/mmcblk0p1 %command%
 
 Like so:
 
-![IMAGE STEAM_COMPAT_MOUNTS](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/shared/Shared-STEAM_COMPAT_MOUNTS.png)
+![IMAGE STEAM_COMPAT_MOUNTS](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/shared/Shared-STEAM_COMPAT_MOUNTS.png)
 
 
 Close the properties window, and click play on FNV - Begin Again entry in Steam. This should start Mod Organizer. Once it opens, CLOSE IT DOWN AGAIN. This step is critical as it creates the prefix for the modlist entry, but we're not ready to play the modlist just yet.
@@ -126,7 +126,7 @@ cd "/home/deck/.local/share/Steam/steamapps/common/Fallout New Vegas"
 
 It should output that the file was patched successfully.
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-4GBPatchSuccess.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain-4GBPatchSuccess.png" width="600">
 
 
 ---
@@ -154,7 +154,7 @@ STEAM_COMPAT_DATA_PATH="/run/media/mmcblk0p1/steamapps/compatdata/22380" STEAM_C
 
 It should look something like so:
 
-<img src="https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain-CompatDataPath.png" width="600">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain-CompatDataPath.png" width="600">
 
 ## Step 6 - Click Play!
 
@@ -182,4 +182,4 @@ If you need help with any of the above, or better yet have another fix, tweak or
 
 **Enjoy!**
 
-![Begin Again Game Menu](https://github.com/Omni-guides/Wabbajack-Modlist-Linux/blob/main/images/BeginAgain/BeginAgain_GameMenu.png)
+![Begin Again Game Menu](https://raw.githubusercontent.com/Omni-guides/Jackify/main/Legacy/images/BeginAgain/BeginAgain_GameMenu.png)
