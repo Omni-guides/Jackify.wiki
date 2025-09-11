@@ -10,7 +10,7 @@
 
 # Jackify - User Guide
 
-> **New to Jackify?** Read our [Introduction](JackifyWikiIntro.md) to understand what Jackify is and why it exists.
+> **New to Jackify?** Read our [Introduction](Home) to understand what Jackify is and why it exists.
 
 This guide provides step-by-step instructions for using Jackify to install, configure, and manage Wabbajack modlists on Linux and Steam Deck.
 
@@ -385,4 +385,4 @@ When you encounter issues that aren't covered by basic troubleshooting:
 
 ---
 
-*For more information about Jackify's history, philosophy, and technical details, see the [Introduction](JackifyWikiIntro.md).*
+*For more information about Jackify's history, philosophy, and technical details, see the [Introduction](Home).*
