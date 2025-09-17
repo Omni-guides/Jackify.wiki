@@ -4,6 +4,8 @@
 
 Begin Again is a modlist focused on bringing the gameplay feel of later Fallout titles into Fallout 3 and New Vegas, whilst being careful to preserve what made those games unique. Overhauled locations, textures, characters, and gunplay in a simple-to-install package thanks to Wabbajack.
 
+**WARNING: Using the touch-screen on Steam Deck in Desktop mode has been known to crash Non-Steam shortcuts, such as MO2 or even the game/modlist. You can ease this by switching to Game Mode, or by controlling the on-screen keyboard with the D-pad, or an external/bluetooth keyboard etc. Basically anything but the touchscreen**
+
 ---
 
 ## Instructions

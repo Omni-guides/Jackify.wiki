@@ -293,9 +293,9 @@ Finally, though, things will start to smooth out. However, while the game is loa
 
 This is caused by a different shader building process, and it will sort itself out when the game fully launches, and hopefully will stop happening after the first few launches.
 
-I recommend that the first time you make it to character generation, you check if you can name your character (but don't accept it) if you cannot type in the Name Character box, then restart one last time (even use this as a chance to switch back to Game Mode)
+Steam Deck users - At this stage, I would recommend exiting the game and switching back to Game Mode. Once loaded back into Tuxborn in Game mode and starting a new game, before you create your perfect character make sure you can name your character by typing in the Name Character box - this can be a pain point, especially if you spend time creating your character and then cannot continue with naming the character.
 
-Finally (finally), Tuxborn should now boot to the main menu options, no more crashes, no more nonsense. Once you reach this stage where things are settled, exit the game and switch back to Game Mode on the deck, and get playing!
+Finally (finally), Tuxborn should now boot to the main menu options, no more crashes, no more nonsense. Once you reach this stage where things are settled, you should be good to go and get playing!
 
 ### Additional Notes
 
