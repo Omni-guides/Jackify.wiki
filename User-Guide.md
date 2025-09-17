@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[Wiki](https://github.com/Omni-guides/Jackify/wiki) | [Nexus](https://www.nexusmods.com/site/mods/1427) | [Download](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=5807&game_id=2295) | [Wabbajack Discord](https://discord.gg/wabbajack) | [Jackify Issues](https://github.com/Omni-guides/Jackify/issues) | [Legacy Guides](https://github.com/Omni-guides/Jackify/tree/master/Legacy) | [Ko-fi](https://ko-fi.com/omni1)
+[Wiki](https://github.com/Omni-guides/Jackify/wiki) | [Nexus](https://www.nexusmods.com/site/mods/1427) | [Download](https://www.nexusmods.com/site/mods/1427?tab=files) | [Wabbajack Discord](https://discord.gg/wabbajack) | [Jackify Issues](https://github.com/Omni-guides/Jackify/issues) | [Legacy Guides](https://github.com/Omni-guides/Jackify/tree/master/Legacy) | [Ko-fi](https://ko-fi.com/omni1)
 
 </div>
   
@@ -100,7 +100,7 @@ Let's start with the most common scenario - installing a modlist from scratch. T
 
 ### Step 1: Accessing Installation Options
 
-Fromt he Modlist Tasks menu, click the Install a Modlist button.
+From the Modlist Tasks menu, click the Install a Modlist button.
 
 ### Step 2: Understanding the Installation Interface
 
@@ -176,7 +176,7 @@ If you already have the .wabbajack file for your desired modlist downloaded, or 
 
 This is particularly useful for:
 - Beta versions of modlists not yet in the public catalog
-- Community-created modlists no distributed through Wabbajack's ecosystem
+- Community-created modlists not distributed through Wabbajack's ecosystem
 - Personal modlist projects
 
 ### Step 5: Configuring Directories
@@ -230,7 +230,7 @@ The final configuration step involves setting display preferences:
 
 *Resolution configuration ensures your modlist is optimized for your display setup*
 
-**Resolution Settings**: Choose the resolution that matches your monitor or your preferred gaming resolution. This can be changed later, but setting it correctly now saves configuration time. jackify will remember the last resolution you set to make future modlist installs easier.
+**Resolution Settings**: Choose the resolution that matches your monitor or your preferred gaming resolution. This can be changed later, but setting it correctly now saves configuration time. Jackify will remember the last resolution you set to make future modlist installs easier.
 
 ### Step 8: Installation Process
 
