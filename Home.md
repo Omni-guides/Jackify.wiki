@@ -1,80 +1,58 @@
-<img src="https://github.com/Omni-guides/Jackify/blob/main/assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
 
 <div align="center">
 
-[Wiki](https://github.com/Omni-guides/Jackify/wiki) | [Nexus](https://www.nexusmods.com/site/mods/1427) | [Download](https://www.nexusmods.com/site/mods/1427?tab=files) | [Wabbajack Discord](https://discord.gg/wabbajack) | [Jackify Issues](https://github.com/Omni-guides/Jackify/issues) | [Legacy Guides](https://github.com/Omni-guides/Jackify/tree/master/Legacy) | [Ko-fi](https://ko-fi.com/omni1)
+[Nexus](https://www.nexusmods.com/site/mods/1427) | [Download](https://www.nexusmods.com/site/mods/1427?tab=files) | [Wabbajack Discord](https://discord.gg/wabbajack) | [Jackify Issues](https://github.com/Omni-guides/Jackify/issues) | [Ko-fi](https://ko-fi.com/omni1)
 
 </div>
-  
----
-
-# WIKI UNDER COMPLETE REWORK
 
 ---
 
-# Jackify - Linux Modlist Management
+# Jackify
 
-Welcome to Jackify, a Linux and Steam Deck solution for Wabbajack modlist management!
+Jackify is a Linux application for installing and configuring Wabbajack modlists on Linux and Steam Deck. It automates the entire process — downloading, installing, Steam shortcut creation, Proton prefix setup, and post-install configuration — through both a GUI and a full-featured CLI.
 
-## What is Jackify?
-
-Jackify is a native Linux application that automates the entire process of installing, configuring, and managing Wabbajack modlists on Linux systems and Steam Deck. Gone are the days of fighting with WINE, WebView issues, or manual setup scripts - Jackify handles all the technical complexity for you.
-
-Jackify is hobby project - keep that in mind when asking for support or reporting issues. It is currently in early development with the first public alpha release now available. The WILL BE BUGS and improvements made over time - for example the GUI is functional, but needs work.
-
-### The Journey from bash scripts to full automation
-
-If you're coming from the world of my previous Wabbajack-on-Linux scripts, you'll hopefully appreciate what Jackify brings to the table. For those familiar with the old process, you'll remember the pain points: Inconsistent success rates of running Wabbajack via Proton or WINE, UI bugs, Steam Library detection issues and more. Jackify aims to eliminate all of them.
-
-I've taken all that I have experienced in the last couple of years, worked closely with long-standing regular members of the "Wabbajack on Linux" community to create an application that, hopefully, "just works". A huge thanks to the community members that have helped in brainstorming and testing the application throughout development so far.
-
-### Key Benefits
-
-- **Simple Modlist Installation**: Install modlists with minimal user input - just select your modlist, set your directories, and let Jackify handle the rest
-- **Automatic Steam Integration**: Creates and configures Steam shortcuts automatically with proper Proton settings, launch options, and even custom artwork where available
-- **Interface Options**: Both GUI and CLI options available, designed with usability in mind rather than just functionality
-- **Game Support**: Works with modlists for Skyrim, Fallout 4, New Vegas, Oblivion, Enderal, and more, with ongoing expansion of supported games
-
-## Quick Start
-
-**New to Jackify?** Start here:
-
-1. **[User Guide](User-Guide)** - Complete step-by-step instructions for installing and using Jackify
-2. **[System Requirements](User-Guide#installation-and-first-run)** - What you need before getting started
-
-## Documentation
-
-### For Users
-- **[User Guide](User-Guide)** - Complete usage instructions, workflows, and troubleshooting
-
-### Advanced Information
-- **[Technical Guide](JackifyWikiTechnicalGuide.md)** - A deeper dive into Steam integration, architecture, and advanced features
-- **[Roadmap](JackifyWikiRoadmap.md)** - Coming soon, a roadmap of planned features.
-
-## System Requirements
-
-**Essential Requirements:**
-- Linux system (Steam Deck, Ubuntu, Fedora/Nobara, Arch/CachyOS, etc.)
-- Steam (installed and logged in)
-- Proton Experimental (via Steam)
-- Nexus Mods Premium subscription (Non-premium support coming soon)
-- 7-Zip (for AppImage extraction)
-- FUSE (pre-installed on most distributions)
-
-## Community & Support
-
-### Getting Help
-- **[User Guide Troubleshooting](User-Guide#troubleshooting-when-things-go-wrong)** - Common issues and solutions
-- **[Wabbajack Discord](https://discord.gg/wabbajack)** - #unofficial-linux-help channel
-- **[GitHub Issues](https://github.com/Omni-guides/Jackify/issues)** - Bug reports and feature requests
-
-### Contributing
-- **Feedback**: Report issues and suggest improvements
-- **Testing**: Help test new features and modlist compatibility
-- **Documentation**: Spotted an error or something that is unclear? Let me know in a [GitHub Issue](https://github.com/Omni-guides/Jackify/issues)
-- **Development**: Currently in this early stage of development, please use [GitHub Issues](https://github.com/Omni-guides/Jackify/issues) rather than PRs. This may change in future.
-
+> [!IMPORTANT]
+> Most modlists are not officially supported on Linux. A successful installation does not guarantee the modlist will work on your system. For Linux-specific help, use [#unofficial-linux-help](https://discord.gg/wabbajack) on the Wabbajack Discord — do not contact the modlist author unless they explicitly support Linux.
 
 ---
 
-*Ready to get started? Continue to the [User Guide](User-Guide) for step-by-step instructions.*
+## Getting Started
+
+| Guide | When to use |
+|---|---|
+| [[Installing a Modlist with Jackify]] | You have **Nexus Premium** — fully automated, recommended |
+| [[Installing a Modlist with Wabbajack]] | You **don't have Nexus Premium** — uses Wabbajack under Proton |
+| [[Installing Additional Tools]] | Installing Protontricks and GE-Proton before you begin |
+
+---
+
+## Other Guides
+
+| Guide | When to use |
+|---|---|
+| [[User Guide]] | Full guide to Jackify's features and workflows |
+| [[Configure New Modlist]] | Modlist already downloaded, needs Steam integration |
+| [[Configure Existing Modlist]] | Modlist already in Steam, needs reconfiguring |
+
+---
+
+## Requirements
+
+- Linux system (Steam Deck, Ubuntu, Fedora/Nobara, Arch, etc.)
+- Steam installed and configured
+- **Protontricks** — see [[Installing Additional Tools]]
+- **GE-Proton 10-14** — highly recommended, required for ENB compatibility — see [[Installing Additional Tools]]
+- **Nexus Mods Premium** (required for automated downloads — non-premium support coming in a future release)
+- **FUSE** (pre-installed on most distributions)
+- **Ubuntu/Debian-based distros only** (Ubuntu, Kubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, and others): `sudo apt install libxcb-cursor-dev`
+
+---
+
+## Legacy Guides
+
+The original bash scripts and manual installation guides are preserved in the [[Legacy Wiki Home]] for those who prefer them or need a fallback.
+
+---
+
+*For bugs and feature requests, use [GitHub Issues](https://github.com/Omni-guides/Jackify/issues).*
