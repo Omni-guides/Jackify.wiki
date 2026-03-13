@@ -31,7 +31,7 @@ From the Jackify main menu, select **Modlist Tasks**, then **Configure New Modli
 
 *Modlist Tasks menu — select Configure New Modlist (Post-Download)*
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/ConfigureNew/jackify-configure-new-blank.png" alt="Configure New Modlist - Initial" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/ConfigureNew/jackify-configure-new-blank.png" alt="Configure New Modlist - Initial" width="800">
 
 *The configuration screen for bringing an existing modlist installation into Steam*
 
@@ -41,7 +41,7 @@ From the Jackify main menu, select **Modlist Tasks**, then **Configure New Modli
 
 Browse to your existing `ModOrganizer.exe` file. This tells Jackify where your modlist is installed.
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/ConfigureNew/jackify-configure-new-browse-mo2.png" alt="Configure New Modlist - Browse to MO2" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/ConfigureNew/jackify-configure-new-browse-mo2.png" alt="Configure New Modlist - Browse to MO2" width="800">
 
 *Browse to locate your ModOrganizer.exe — Jackify will analyse the installation and configure Steam integration automatically*
 
@@ -56,7 +56,7 @@ Jackify analyses:
 
 Enter a name for the modlist and select your display resolution.
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/ConfigureNew/jackify-configure-new-filled.png" alt="Configure New Modlist - Completed" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/ConfigureNew/jackify-configure-new-filled.png" alt="Configure New Modlist - Completed" width="800">
 
 *Name, path and resolution filled in — ready to start configuration*
 

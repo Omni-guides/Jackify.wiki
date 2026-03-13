@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/shared/Jackify_Github_Banner.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/shared/Jackify_Github_Banner.png" width="800">
 
 # Installing a Modlist with Wabbajack
 
@@ -52,7 +52,7 @@ This guide covers installing a Wabbajack modlist on Linux without Nexus Premium.
    chmod +x Jackify.AppImage
    ```
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/shared/nexus-jackify-download-page.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/shared/nexus-jackify-download-page.png" width="800">
 
 *Screenshot: Jackify on Nexus Mods*
 
@@ -243,7 +243,7 @@ Jackify will automatically:
 
 1. Open Steam — your modlist will appear in your library
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/shared/steam-library-tuxborn-premium.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/shared/steam-library-tuxborn-premium.png" width="800">
 
 *Screenshot: Modlist shortcut in Steam library — your modlist will appear here; Tuxborn shown as example*
 
@@ -252,7 +252,7 @@ Jackify will automatically:
 4. In the right-hand dropdown next to the **Run** button, ensure the correct executable for your modlist is selected (this is usually the modlist name or the game launcher)
 5. Click **Run** to start the game
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/shared/mo2-run-button.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/shared/mo2-run-button.png" width="800">
 
 *Screenshot: Mod Organizer 2 — profile dropdown (top left) and Run button (top right)*
 

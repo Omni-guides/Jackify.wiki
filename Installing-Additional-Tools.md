@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/shared/Jackify_Github_Banner.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/shared/Jackify_Github_Banner.png" width="800">
 
 # Installing Additional Tools
 
@@ -174,7 +174,7 @@ GE-Proton (Proton-GE) is a community build of Proton with additional patches and
 
 1. **Install and launch ProtonPlus** — available via Flatpak (search for it in the Discover Store on Steam Deck), your distribution's package manager, or via another method. See the [ProtonPlus GitHub](https://github.com/Vysp3r/ProtonPlus) for all options.
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/AdditionalTools/protonplus-main.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/AdditionalTools/protonplus-main.png" width="800">
 
 *Screenshot: ProtonPlus main window*
 
@@ -184,7 +184,7 @@ GE-Proton (Proton-GE) is a community build of Proton with additional patches and
 
 4. **Select and install GE-Proton 10-14** — this is the recommended version for modlists. If your modlist uses ENB, do not install a newer version as it will break ENB compatibility
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/AdditionalTools/protonplus-ge-install.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/AdditionalTools/protonplus-ge-install.png" width="800">
 
 *Screenshot: ProtonPlus — GE-Proton selected for installation*
 
@@ -194,7 +194,7 @@ GE-Proton (Proton-GE) is a community build of Proton with additional patches and
 
 7. **Verify installation**: Open Steam, go to any game's Properties > Compatibility, and you should see the new GE-Proton version in the dropdown
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/AdditionalTools/steam-compatibility-ge-proton.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/AdditionalTools/steam-compatibility-ge-proton.png" width="800">
 
 *Screenshot: Steam game Properties — Compatibility tab showing GE-Proton*
 
@@ -208,7 +208,7 @@ GE-Proton (Proton-GE) is a community build of Proton with additional patches and
 
 1. **Install and launch ProtonUp-Qt** — available via Flatpak (search for it in the Discover Store on Steam Deck), your distribution's package manager, or via another method. See the [ProtonUp-Qt GitHub](https://github.com/DavidoTek/ProtonUp-Qt) for all options.
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/AdditionalTools/protonupqt-main.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/AdditionalTools/protonupqt-main.png" width="800">
 
 *Screenshot: ProtonUp-Qt main window*
 
@@ -218,7 +218,7 @@ GE-Proton (Proton-GE) is a community build of Proton with additional patches and
    - **Compatibility tool**: Select "GE-Proton"
    - **Version**: Select and install GE-Proton 10-14 — this is the recommended version for modlists. If your modlist uses ENB, do not install a newer version as it will break ENB compatibility
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/AdditionalTools/protonupqt-add-version.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/AdditionalTools/protonupqt-add-version.png" width="800">
 
 *Screenshot: ProtonUp-Qt — version selection dialog*
 
@@ -228,7 +228,7 @@ GE-Proton (Proton-GE) is a community build of Proton with additional patches and
 
 6. **Verify installation**: Open Steam, go to any game's Properties > Compatibility, and you should see the new GE-Proton version in the dropdown
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/AdditionalTools/steam-compatibility-ge-proton.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/AdditionalTools/steam-compatibility-ge-proton.png" width="800">
 
 *Screenshot: Steam game Properties — Compatibility tab showing GE-Proton*
 

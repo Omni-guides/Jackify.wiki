@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/shared/Jackify_Github_Banner.png" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/shared/Jackify_Github_Banner.png" width="800">
 
 # Manual Installation Guides
 

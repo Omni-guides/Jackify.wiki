@@ -18,11 +18,11 @@ Use this workflow if a modlist is already in your Steam library but needs (re)co
 
 From the Jackify main menu, select **Modlist Tasks**, then **Configure Existing Modlist (In Steam)**.
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/ConfigureExisting/jackify-modlist-tasks-configure-existing.png" alt="Modlist Tasks menu — Configure Existing Modlist highlighted" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/ConfigureExisting/jackify-modlist-tasks-configure-existing.png" alt="Modlist Tasks menu — Configure Existing Modlist highlighted" width="800">
 
 *Modlist Tasks menu — select Configure Existing Modlist (In Steam)*
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/ConfigureExisting/jackify-configure-existing-blank.png" alt="Configure Existing Modlist - Interface" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/ConfigureExisting/jackify-configure-existing-blank.png" alt="Configure Existing Modlist - Interface" width="800">
 
 *The reconfiguration interface lets you update settings while preserving existing Steam integration*
 
@@ -32,7 +32,7 @@ From the Jackify main menu, select **Modlist Tasks**, then **Configure Existing 
 
 Jackify detects existing modlist shortcuts in your Steam library and presents them for selection.
 
-<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/ConfigureExisting/jackify-configure-existing-select-modlist.png" alt="Configure Existing Modlist - Selection" width="800">
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/UserGuide/ConfigureExisting/jackify-configure-existing-select-modlist.png" alt="Configure Existing Modlist - Selection" width="800">
 
 *Jackify detects existing modlist shortcuts in Steam*
 
