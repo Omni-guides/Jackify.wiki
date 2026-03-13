@@ -13,7 +13,7 @@
 > [!NOTE]
 > This guide uses **Tuxborn** (a Skyrim Special Edition modlist) as a worked example throughout. The steps are identical for any Wabbajack modlist — substitute your modlist name and game wherever Tuxborn and Skyrim appear.
 
-Use this workflow if you have a modlist that was installed with another method (such as Wabbajack on Windows, or following older guides) and want to integrate it properly with Steam on Linux. See [[Installing a Modlist with Jackify]] for the full end-to-end guide if you are starting from scratch (or [[Installing a Modlist with Wabbajack]] if you do not have Nexus Premium).
+Use this workflow if you have a modlist that was installed with another method (such as Wabbajack on Windows, or following older guides) and want to integrate it properly with Steam on Linux. See [[Installing a Modlist with Jackify]] for the full end-to-end guide if you are starting from scratch.
 
 This workflow will:
 - Create a proper Steam shortcut

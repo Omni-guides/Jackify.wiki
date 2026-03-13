@@ -5,15 +5,12 @@
 > [!NOTE]
 > This guide uses **Tuxborn** (a Skyrim Special Edition modlist) as a worked example throughout. The steps are identical for any Wabbajack modlist — substitute your modlist name and game wherever Tuxborn and Skyrim appear.
 
-> [!NOTE]
-> This guide is for Linux/Steam Deck users **without** Nexus Premium. If you have Premium, [Installing a Modlist with Jackify](Installing-a-Modlist-with-Jackify) is faster and fully automated. Nexus Mods offers a [3-day free trial](https://www.nexusmods.com/users/myaccount?tab=subscriptions) if you want to try the automated route.
-
 > [!IMPORTANT]
 > A successful installation **_does not_** guarantee the modlist will work on your system. Linux modding involves too many hardware, driver, and system-specific variables for any guarantee to be made. If something does not work after a successful install, seek help in [#unofficial-linux-help](https://discord.gg/wabbajack) on the Wabbajack Discord.
 
 ## Introduction
 
-This guide covers installing a Wabbajack modlist on Linux without Nexus Premium. The workflow is:
+This guide covers installing a Wabbajack modlist on Linux. The workflow is:
 
 1. **Download Jackify** — used to install and configure Wabbajack on Linux
 2. **Install Wabbajack via Jackify** — automated setup of Wabbajack under Proton
@@ -304,5 +301,3 @@ Bethesda distributes Rare Curios in two versions — one via Steam (uppercase fi
 - For Wabbajack issues on Linux, ask in #unofficial-linux-help on the [Wabbajack Discord](https://discord.gg/wabbajack)
 
 ---
-
-*For fully automated installation with Nexus Premium, see [Installing a Modlist with Jackify](Installing-a-Modlist-with-Jackify).*

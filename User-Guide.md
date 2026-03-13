@@ -22,11 +22,8 @@ Jackify automates the installation, configuration, and Steam integration of Wabb
 
 | Guide | When to use |
 |---|---|
-| [[Installing a Modlist with Jackify]] | You have **Nexus Premium** — fully automated, recommended |
-| [[Installing a Modlist with Wabbajack]] | You **don't have Nexus Premium** — uses Wabbajack under Proton |
-
-> [!NOTE]
-> Native non-Premium support is coming to Jackify in a future release — automated downloads without Nexus Premium, no Wabbajack required. A [3-day free trial](https://www.nexusmods.com/users/myaccount?tab=subscriptions) is available if you want to use the fully automated route in the meantime.
+| [[Installing a Modlist with Jackify]] | Recommended for most users — install and configure modlists with Jackify |
+| [[Installing a Modlist with Wabbajack]] | Alternative route using Wabbajack under Proton |
 
 ## Configuration Guides
 

@@ -6,9 +6,6 @@
 > This guide uses **Tuxborn** (a Skyrim Special Edition modlist) as a worked example throughout. The steps are identical for any Wabbajack modlist — substitute your modlist name and game wherever Tuxborn and Skyrim appear.
 
 > [!IMPORTANT]
-> A Nexus Mods Premium subscription is currently required for automated downloads. Non-Premium support is coming in a future release. A [3-day free trial](https://www.nexusmods.com/users/myaccount?tab=subscriptions) is available if you want to try it out.
-
-> [!IMPORTANT]
 > A successful installation **_does not_** guarantee the modlist will work on your system. Linux modding involves too many hardware, driver, and system-specific variables for any guarantee to be made. If something does not work after a successful install, seek help in [#unofficial-linux-help](https://discord.gg/wabbajack) on the Wabbajack Discord.
 
 ## Introduction
@@ -24,7 +21,7 @@ Jackify provides fully automated modlist installation and configuration for Linu
 - **Proton GE 10-14** (highly recommended, maximum for ENB compatibility)
   - See [Installing GE-Proton](Installing-Additional-Tools#installing-ge-proton) for installation instructions
   - Alternatively, Proton 10 or Proton Experimental will work for non-ENB modlists
-- Nexus Mods Premium subscription
+- Nexus Mods account
 - 7-Zip (for AppImage extraction)
 - FUSE (pre-installed on most distributions)
 - **Ubuntu/Debian-based distros only** (Ubuntu, Kubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, and others): Qt platform plugin library
@@ -241,5 +238,3 @@ Bethesda distributes Rare Curios in two versions — one via Steam (uppercase fi
 - Report Jackify issues on [GitHub Issues](https://github.com/Omni-guides/Jackify/issues)
 
 ---
-
-*For installation without Nexus Premium, see [Installing a Modlist with Wabbajack](Installing-a-Modlist-with-Wabbajack).*

@@ -10,7 +10,6 @@ Manual installation guides cover per-modlist setup for cases where automated ins
 In the meantime:
 
 - For fully automated installation: [[Installing a Modlist with Jackify]]
-- For installation without Nexus Premium: [[Installing a Modlist with Wabbajack]]
 - For help: [#unofficial-linux-help](https://discord.gg/wabbajack) on the Wabbajack Discord
 
 ---
