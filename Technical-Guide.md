@@ -283,15 +283,6 @@ Jackify is actively developed with regular updates planned:
 
 **Community Features**: Better integration with modlist communities, including rating systems and user reviews.
 
-### Non-Premium Nexus Support
-
-One of the most requested features is support for non-premium Nexus users. This is technically challenging since it requires different download strategies, but it's being actively researched.
-
-**Potential Approaches**:
-- Semi-automated downloads where users manually download critical files
-- Integration with alternative mod distribution platforms
-- Hybrid approaches that minimize manual intervention while respecting Nexus policies
-
 ### Community Involvement
 
 The Linux modding community has always been collaborative, and Jackify continues this tradition:
