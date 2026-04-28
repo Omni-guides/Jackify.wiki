@@ -43,16 +43,11 @@ Jackify is a Linux application for installing and configuring Wabbajack modlists
 - Steam installed and configured
 - **Protontricks** — see [[Installing Additional Tools]]
 - **GE-Proton 10-14** — highly recommended, required for ENB compatibility — see [[Installing Additional Tools]]
-- **Nexus Mods account** (Premium required for automated downloads)
+- **Nexus Mods account** (Premium recommended; non-premium also supported)
 - **FUSE** (pre-installed on most distributions)
 - **Ubuntu/Debian-based distros only** (Ubuntu, Kubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, and others): `sudo apt install libxcb-cursor-dev`
 
 ---
 
-## Legacy Guides
-
-The original bash scripts and manual installation guides are preserved in the [[Legacy Wiki Home]] for those who prefer them or need a fallback.
-
----
 
 *For bugs and feature requests, use [GitHub Issues](https://github.com/Omni-guides/Jackify/issues).*

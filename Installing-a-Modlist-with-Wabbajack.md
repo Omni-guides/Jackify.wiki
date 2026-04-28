@@ -2,6 +2,9 @@
 
 # Installing a Modlist with Wabbajack
 
+> [!TIP]
+> Most users should use [[Installing a Modlist with Jackify]] instead. Jackify's native engine installs modlists directly without requiring Wabbajack under Proton. This guide is for users who specifically want to run Wabbajack themselves.
+
 > [!NOTE]
 > This guide uses **Tuxborn** (a Skyrim Special Edition modlist) as a worked example throughout. The steps are identical for any Wabbajack modlist — substitute your modlist name and game wherever Tuxborn and Skyrim appear.
 

@@ -1,8 +1,5 @@
-# omni-guides.sh — Guide Superseded
+# Automation Script - Superseded
 
-The omni-guides.sh script has been superseded by Jackify, which handles the full installation and configuration process natively on Linux without any manual scripting.
+The omni-guides.sh automation script has been replaced by Jackify, which handles modlist installation and configuration automatically without requiring any scripts.
 
-**Please use the appropriate guide below:**
-
-- **Nexus Mods Premium**: [[Installing a Modlist with Jackify]] — fully automated, no manual steps required
-- **Alternative route**: [[Installing a Modlist with Wabbajack]] — Wabbajack under Proton, with Jackify handling post-install configuration
+Please use [[Installing a Modlist with Jackify]] instead.

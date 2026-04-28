@@ -1,5 +1,8 @@
 ![Begin Again Banner](https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/wiki/ModlistGuides/BeginAgain/BeginAgain_banner.png)
 
+> [!NOTE]
+> Begin Again installation and configuration is fully automated by Jackify. This guide covers the manual process and will be replaced with a Jackify-based guide in a future update. For automated installation, use [[Installing a Modlist with Jackify]].
+
 # Begin Again
 
 Begin Again is a modlist focused on bringing the gameplay feel of later Fallout titles into Fallout 3 and New Vegas, whilst being careful to preserve what made those games unique. Overhauled locations, textures, characters, and gunplay in a simple-to-install package thanks to Wabbajack.
