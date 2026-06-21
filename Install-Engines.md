@@ -1,5 +1,3 @@
-# Install Engines
-
 Jackify supports multiple install engines. All engines download and install the same mod files, but they differ in approach, speed, and maturity. You can switch engines using the **Use Experimental Engine** checkbox on the Install Modlist screen, or permanently via the Tools Hub.
 
 ---
