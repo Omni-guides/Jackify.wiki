@@ -1,4 +1,4 @@
-Jackify supports multiple install engines. All engines download and install the same mod files, but they differ in approach, speed, and maturity. You can switch engines using the **Use Experimental Engine** checkbox on the Install Modlist screen, or permanently via the Tools Hub.
+Jackify supports multiple install engines. All engines download and install the same mod files, but they differ in approach, speed, and maturity. You can switch engines using the **Use Experimental Engine** checkbox on the Install Modlist screen, or permanently via the Tools Hub or Settings Menu.
 
 ---
 
@@ -6,7 +6,7 @@ Jackify supports multiple install engines. All engines download and install the 
 
 **Default engine. Recommended for most users.**
 
-jackify-engine is Jackify's primary engine. It follows Wabbajack's own installation behaviour: archives are downloaded, hash-verified against the Wabbajack manifest, and extracted. It has been tested across a wide range of modlists and is the most battle-hardened option as things stand.
+jackify-engine is Jackify's primary engine. It follows Wabbajack's own installation behaviour: archives are downloaded, hash-verified against the Wabbajack manifest, and extracted. It has been tested across a wide range of modlists and is the most tested option as things stand.
 
 - Hash-verified at each step, matching Wabbajack's own output exactly
 - Well-covered edge cases across a wide range of modlists
@@ -18,7 +18,7 @@ jackify-engine is Jackify's primary engine. It follows Wabbajack's own installat
 
 **Faster installs. Less real-world coverage.**
 
-CLF3 (by SulfurNitride) uses a streaming pipeline that downloads and extracts archives concurrently. On large modlists this can be significantly faster than jackify-engine.
+[CLF3](https://github.com/SulfurNitride/CLF3) (by SulfurNitride) uses a streaming pipeline that downloads and extracts archives concurrently. On large modlists this can be significantly faster than jackify-engine.
 
 - Concurrent download and extraction — substantially faster on large modlists
 - Does **not** hash-match against the Wabbajack manifest; produces a visually-equivalent working install but not a byte-for-byte identical one
