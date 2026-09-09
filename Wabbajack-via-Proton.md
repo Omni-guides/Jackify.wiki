@@ -1,4 +1,4 @@
-# Wabbajack via Proton
+<img src="https://raw.githubusercontent.com/Omni-guides/Jackify/main/assets/images/readme/Jackify_Github_Banner.png" alt="Jackify Banner">
 
 This guide has been superseded. If you followed a link here expecting a guide for running Wabbajack.exe directly under Proton, that guide is now part of Jackify.
 
