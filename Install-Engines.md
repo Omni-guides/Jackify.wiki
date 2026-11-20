@@ -1,4 +1,6 @@
-Jackify supports multiple install engines. All engines download and install the same mod files, but they differ in approach, speed, and maturity. You can switch engines using the **Use Experimental Engine** checkbox on the Install Modlist screen, or permanently via the Tools Hub or Settings Menu.
+Jackify supports more than one install engine. All engines download and install the same mod files, but they differ in approach, speed, and maturity. You can switch engines with the **Use Wabbajack Linux Beta** checkbox on the Install Modlist screen, or set a default in **Settings** (Install Engine tab) or the Tools Hub.
+
+Whichever engine installs the modlist, Jackify still creates the Proton prefix, configures the modlist, adds the Steam shortcut and applies the Linux fixes.
 
 ---
 
@@ -6,40 +8,71 @@ Jackify supports multiple install engines. All engines download and install the 
 
 **Default engine. Recommended for most users.**
 
-jackify-engine is Jackify's primary engine. It follows Wabbajack's own installation behaviour: archives are downloaded, hash-verified against the Wabbajack manifest, and extracted. It has been tested across a wide range of modlists and is the most tested option as things stand.
+jackify-engine was created before a native Linux version of Wabbajack was available. It follows Wabbajack's own installation behaviour: archives are downloaded, hash-verified against the Wabbajack manifest, and extracted. For texture conversion it runs `texconv.exe` through Proton, which gives output that hash-matches Wabbajack on Windows. It has been tested across a wide range of modlists and is the most stable option as things stand, being the engine used for over a year of Jackify's development and use by thousands of players.
 
 - Hash-verified at each step, matching Wabbajack's own output exactly
 - Well-covered edge cases across a wide range of modlists
 - Modlist updates use hash-matching to ensure only changed files are updated
+- Works on most major Linux distributions
+- Currently the best option for Steam Deck and other handheld users, because of texture conversion (see below)
+
+---
+
+## Wabbajack Linux Beta
+
+**Wabbajack's own Linux install engine. Beta.**
+
+The Wabbajack team have released a version of Wabbajack that runs natively on Linux. Jackify can use its command line install engine for the modlist installation phase. Jackify downloads it from the Tools Hub (**Wabbajack Linux CLI (Beta)**) the first time you need it.
+
+You can use it in two ways:
+- Tick **Use Wabbajack Linux Beta** on the Install Modlist screen for a single install
+- Tick **Use Wabbajack Linux Beta as default install engine** in **Settings**, on the **Install Engine** tab, to use it for all installs. The checkbox on the Install screen still overrides this per install
+
+Things to know:
+- Made by the Wabbajack project, so installs behave like upstream Wabbajack
+- Jackify adds a few small improvements to its install progress output
+- Beta, both for the Wabbajack project and for Jackify. Please report anything odd and say which engine you were using
+- Texture conversion needs a GPU driver. See below
+
+### Slow texture conversion
+
+Many modlists include textures that must be converted during install. The Wabbajack Linux Beta does this on your GPU, but only if it can use a GPU compute driver: CUDA (NVIDIA) or OpenCL (AMD, Intel and others).
+
+If neither is available, it converts textures on the CPU instead. On a texture-heavy modlist that can take hours instead of minutes, in some cases per texture.
+
+Jackify shows **NOT RECOMMENDED ON THIS SYSTEM** next to the option when it cannot find CUDA or OpenCL.
+
+**Who is affected**
+- Steam Deck. SteamOS has no OpenCL driver.
+- Systems with a weaker integrated GPU, or an AMD or Intel GPU where no OpenCL driver is installed.
+- Other handheld Linux systems, depending on whether an OpenCL driver is installed.
+
+Having a GPU is not enough. The driver has to be present.
+
+**What to do**
+
+Use jackify-engine. Making the Wabbajack Linux client usable on the Steam Deck needs work by the Wabbajack project.
 
 ---
 
 ## CLF3 (Experimental)
 
-**Faster installs. Less real-world coverage.**
+CLF3 (by SulfurNitride) is still available from the Tools Hub.
 
-[CLF3](https://github.com/SulfurNitride/CLF3) (by SulfurNitride) uses a streaming pipeline that downloads and extracts archives concurrently. On large modlists this can be significantly faster than jackify-engine.
-
-- Concurrent download and extraction — substantially faster on large modlists
-- Does **not** hash-match against the Wabbajack manifest; produces a visually-equivalent working install but not a byte-for-byte identical one
-- Newer — may have edge cases on some modlists that haven't been encountered yet
-- Modlist updates are essentially just reinstalling the list in full. This is balanced against a faster overall install time.
-
-If CLF3 fails or produces an unexpected result, uncheck **Use Experimental Engine** and re-run, this will re-install the list using jackify-engine instead.
-
-**Support note**: CLF3 is an independent project. If you encounter a problem that only occurs with CLF3, please report it via [GitHub Issues](https://github.com/Omni-guides/Jackify/issues) and note which engine you were using - though do note that the issue may need to be passed to the CLF3 project and fixed upstream. Community help is available in [#unofficial-linux-help](https://discord.gg/wabbajack) on the Wabbajack Discord.
+CLF3 is an independent project. If you hit a problem that only occurs with CLF3, report it via [GitHub Issues](https://github.com/Omni-guides/Jackify/issues) and say which engine you were using. It may need to be passed to the CLF3 project.
 
 ---
 
 ## Which should I use?
 
-Use **jackify-engine** if you want the currently most reliable option, or are troubleshooting an installation issue.
+Use **jackify-engine** if you want the most reliable option, are on a Steam Deck or other handheld, or are troubleshooting an installation problem.
 
-Use **CLF3** if you want faster installs and are happy to report any issues you encounter while using the experimental install engine.
+Use the **Wabbajack Linux Beta** if you want to try Wabbajack's own Linux engine on a system with CUDA or OpenCL, and are happy to report anything odd.
 
 ---
 
 ## Switching engines
 
-- **Per install**: use the **Use Experimental Engine** checkbox on the Install Modlist screen
-- **Permanently**: open the **Tools Hub** from Additional Tasks, select an engine, and choose **Set as active engine**
+- **Per install**: use the **Use Wabbajack Linux Beta** checkbox on the Install Modlist screen
+- **Default for all installs**: tick **Use Wabbajack Linux Beta as default install engine** in **Settings**, on the **Install Engine** tab
+- **Tools Hub**: open it from Additional Tasks, select an engine, and choose **Set Active**
